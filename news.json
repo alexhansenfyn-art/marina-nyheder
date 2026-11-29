@@ -1,18 +1,27 @@
 {
- "generated": "2026-11-29T02:41:24+00:00",
- "count": 1217,
+ "generated": "2026-11-29T11:01:55+00:00",
+ "count": 1219,
  "arkiv": "news-arkiv.json",
- "arkiv_antal": 917,
+ "arkiv_antal": 919,
  "errors": [],
  "items": [
   {
-   "key": "ny-spinlock-redningsvest-med-3d-lunge-holder-munden-hoejere-over-vandet",
+   "key": "svenske-artemis-skriver-sailgp-historie-sejler-om-to-millioner-dollar-i-abu-dhabi",
    "source": "Minbåd.dk",
-   "date": "2026-11-28",
-   "title": "Ny Spinlock redningsvest med 3D-lunge holder munden højere over vandet",
-   "url": "https://minbaad.dk/nyhed/archive/2026/28/november/article/ny-spinlock-redningsvest-med-3d-lunge-holder-munden-hoejere-over-vandet/",
-   "img": "https://minbaad.dk/fileadmin/_processed_/2/4/csm_spinlock_114014961392310_8409203127165323850_n_e179270977.jpg",
-   "cat": "Udstyr & både"
+   "date": "2026-11-29",
+   "title": "Svenske Artemis skriver SailGP-historie – sejler om to millioner dollar i Abu Dhabi",
+   "url": "https://minbaad.dk/nyhed/archive/2026/29/november/article/svenske-artemis-skriver-sailgp-historie-sejler-om-to-millioner-dollar-i-abu-dhabi/",
+   "img": "https://minbaad.dk/fileadmin/_processed_/5/8/csm_sa_rrrrb6666_32135040_1494997322810954_10858485451758598_n_7128255faa.jpg",
+   "cat": "Kapsejlads"
+  },
+  {
+   "key": "baadmagasinet-34592",
+   "source": "Bådmagasinet",
+   "date": "2026-11-29",
+   "title": "Bogen, der sejlede sin egen historie gennem Nordvestpassagen",
+   "url": "https://www.baadmagasinet.dk/nyheder/kortnyt/34592-bogen-der-sejlede-sin-egen-historie",
+   "img": "https://www.baadmagasinet.dk/images/-----nov26/bog_nordvestpassagen.jpeg",
+   "cat": "Kultur & folk"
   },
   {
    "key": "dansk-stroemvagt-til-449-kroner-viser-batteriets-stroem",
@@ -21,6 +30,15 @@
    "title": "Dansk StrømVagt til 449 kroner viser batteriets strøm",
    "url": "https://motorbaadsnyt.dk/nyhed/archive/2026/28/november/article/dansk-stroemvagt-til-449-kroner-viser-batteriets-stroem/",
    "img": "https://minbaad.dk/fileadmin/_processed_/8/2/csm_stroem_000041272_21746111a4.jpg",
+   "cat": "Udstyr & både"
+  },
+  {
+   "key": "ny-spinlock-redningsvest-med-3d-lunge-holder-munden-hoejere-over-vandet",
+   "source": "Minbåd.dk",
+   "date": "2026-11-28",
+   "title": "Ny Spinlock redningsvest med 3D-lunge holder munden højere over vandet",
+   "url": "https://minbaad.dk/nyhed/archive/2026/28/november/article/ny-spinlock-redningsvest-med-3d-lunge-holder-munden-hoejere-over-vandet/",
+   "img": "https://minbaad.dk/fileadmin/_processed_/2/4/csm_spinlock_114014961392310_8409203127165323850_n_b1d71b4696.jpg",
    "cat": "Udstyr & både"
   },
   {
@@ -47,7 +65,7 @@
    "date": "2026-11-27",
    "title": "Kastrup-sejlere på Atlanten: 570 sømil på tre døgn og friskfanget fisk til aftensmad",
    "url": "https://minbaad.dk/nyhed/archive/2026/27/november/article/kastrup-sejlere-paa-atlanten-570-soemil-paa-tre-doegn-og-friskfanget-fisk-til-aftensmad/",
-   "img": "https://minbaad.dk/fileadmin/_processed_/2/a/csm_arc_hmage1__6__5f7447a8eb.jpeg",
+   "img": "https://minbaad.dk/fileadmin/_processed_/2/a/csm_arc_hmage1__6__d0676acd3d.jpeg",
    "cat": "Tursejlads"
   },
   {
@@ -259,15 +277,6 @@
    "sum": "Sirena Yachts præsenterede deres 36 meter lange Sirena 118 på Cannes Yachting Festival. Rundvisning viste imponerende interiør med karbad, jacuzzi og madelevator."
   },
   {
-   "key": "dansketursejlere-aarets-havn-2026-er-fundet",
-   "source": "Danske Tursejlere",
-   "date": "2026-11-24",
-   "title": "Årets Havn 2026 er fundet!",
-   "url": "https://dansketursejlere.dk/aarets-havn-2026-er-fundet/",
-   "img": "https://dansketursejlere.dk/wp-content/uploads/2026/11/DSC09939-2x1-1-1024x512.jpg",
-   "cat": "Jubilæum / priser"
-  },
-  {
    "key": "baadmagasinet-34583",
    "source": "Bådmagasinet",
    "date": "2026-11-24",
@@ -284,6 +293,15 @@
    "url": "https://www.baadmagasinet.dk/nyheder/kortnyt/34575-nordsjaellands-brandvaesen-styrker-beredskabet-med-lille-men-hardfor-redningsbad",
    "img": "https://www.baadmagasinet.dk/images/-----nov26/esrum_beredskabet.jpg",
    "cat": "Sikkerhed"
+  },
+  {
+   "key": "dansketursejlere-aarets-havn-2026-er-fundet",
+   "source": "Danske Tursejlere",
+   "date": "2026-11-24",
+   "title": "Årets Havn 2026 er fundet!",
+   "url": "https://dansketursejlere.dk/aarets-havn-2026-er-fundet/",
+   "img": "https://dansketursejlere.dk/wp-content/uploads/2026/11/DSC09939-2x1-1-1024x512.jpg",
+   "cat": "Jubilæum / priser"
   },
   {
    "key": "baadmagasinet-34582",
@@ -578,16 +596,6 @@
    "tjek": "2026-11-29"
   },
   {
-   "key": "dansketursejlere-der-har-vaeret-gang-i-den-hos-danske-tursejlere",
-   "source": "Danske Tursejlere",
-   "date": "2026-11-18",
-   "title": "Der har været gang i den hos Danske Tursejlere",
-   "url": "https://dansketursejlere.dk/der-har-vaeret-gang-i-den-hos-danske-tursejlere/",
-   "img": "https://dansketursejlere.dk/wp-content/uploads/2026/11/20261112_154121-scaled-e1795010004592-1024x510.jpg",
-   "cat": "Foreninger",
-   "tjek": "2026-11-29"
-  },
-  {
    "key": "dansksejlunion.dk/nyheder/2025/klubkonference-2026",
    "source": "Dansk Sejlunion",
    "date": "2026-11-18",
@@ -615,6 +623,16 @@
    "title": "Dansk Sejlunion: World Sailing mangler retning i afgørende spørgsmål om sejlsportens OL-fremtid",
    "url": "https://dansksejlunion.dk/nyheder/2026/dansk-sejlunion-world-sailing-mangler-retning-i-afgoerende-spoergsmaal-om-sejlsportens-ol-fremtid",
    "img": "https://dansksejlunion.dk/media/osrnivmn/image000000.jpeg?width=1200&height=630",
+   "cat": "Foreninger",
+   "tjek": "2026-11-29"
+  },
+  {
+   "key": "dansketursejlere-der-har-vaeret-gang-i-den-hos-danske-tursejlere",
+   "source": "Danske Tursejlere",
+   "date": "2026-11-18",
+   "title": "Der har været gang i den hos Danske Tursejlere",
+   "url": "https://dansketursejlere.dk/der-har-vaeret-gang-i-den-hos-danske-tursejlere/",
+   "img": "https://dansketursejlere.dk/wp-content/uploads/2026/11/20261112_154121-scaled-e1795010004592-1024x510.jpg",
    "cat": "Foreninger",
    "tjek": "2026-11-29"
   },
@@ -906,7 +924,8 @@
    "title": "Bekendtgørelsen om nye prøvekrav til fritidssejlerbeviser er nu i høring",
    "url": "https://dansksejlunion.dk/nyheder/2026/bekendtgoerelsen-om-nye-proevekrav-til-fritidssejlerbeviser-er-nu-i-hoering",
    "img": "https://dansksejlunion.dk/media/wrtlt4ib/dsc_1300-2.png?width=1200&height=630",
-   "cat": "Regler & takster"
+   "cat": "Regler & takster",
+   "tjek": "2026-11-29"
   },
   {
    "key": "ralph-jensen-har-paa-10-aar-brugt-8000-timer-og-700000-kroner-paa-sin-thuroe-33",
@@ -955,7 +974,8 @@
    "title": "Le Cléac’h frygtede for sit liv da 32 meter trimaran væltede om natten i 40 knobs vindstød",
    "url": "https://minbaad.dk/nyhed/archive/2026/12/november/article/le-cleach-frygtede-for-sit-liv-da-32-meter-trimaran-vaeltede-om-natten-i-40-knobs-vindstoed/",
    "cat": "Kapsejlads",
-   "img": "https://minbaad.dk/fileadmin/_processed_/e/c/csm_kaentr42be-ba1d-6e6de68e42c2_6040f6311e.png"
+   "img": "https://minbaad.dk/fileadmin/_processed_/e/c/csm_kaentr42be-ba1d-6e6de68e42c2_6040f6311e.png",
+   "tjek": "2026-11-29"
   },
   {
    "key": "fransk-topsejler-risikerer-to-aars-betinget-faengsel-for-seksuelle-overgreb",
@@ -964,7 +984,8 @@
    "title": "Fransk topsejler risikerer to års betinget fængsel for seksuelle overgreb",
    "url": "https://minbaad.dk/nyhed/archive/2026/12/november/article/fransk-topsejler-risikerer-to-aars-betinget-faengsel-for-seksuelle-overgreb/",
    "cat": "Sikkerhed",
-   "img": "https://minbaad.dk/fileadmin/_processed_/2/a/csm_team_holcim_skipper_f201c154904_brasilien_e0ae771f8f.jpg"
+   "img": "https://minbaad.dk/fileadmin/_processed_/2/a/csm_team_holcim_skipper_f201c154904_brasilien_e0ae771f8f.jpg",
+   "tjek": "2026-11-29"
   },
   {
    "key": "baadmagasinet-34554",
@@ -2846,25 +2867,6 @@
    "img": "https://www.baadmagasinet.dk/images/-----oktober26/baade_sejlmotor.jpg",
    "cat": "Udstyr & både",
    "tjek": "2026-10-21"
-  },
-  {
-   "key": "baadmagasinet-34484",
-   "source": "Bådmagasinet",
-   "date": "2026-10-08",
-   "title": "Golden Globe Race: \"Mere Instagram, ellers stopper jeg\"",
-   "url": "https://www.baadmagasinet.dk/nyheder/kapsejlads-2/34484-golden-globe-race-mere-instagram-ellers-stopper-jeg",
-   "img": "https://www.baadmagasinet.dk/images/-----oktober26/srf09663.jpeg",
-   "cat": "Kapsejlads",
-   "tjek": "2026-10-15"
-  },
-  {
-   "key": "saadan-goer-du-din-baad-vinterklar-sejler-deler-tips-ud",
-   "source": "Motorbådsnyt",
-   "date": "2026-10-07",
-   "title": "Sådan gør du din båd vinterklar - Kolding-sejler deler tips ud",
-   "url": "https://motorbaadsnyt.dk/nyhed/archive/2026/07/october/article/saadan-goer-du-din-baad-vinterklar-sejler-deler-tips-ud/",
-   "img": "https://motorbaadsnyt.dk/fileadmin/_processed_/c/c/csm_Vintersejler_i_havn__Torben_Jensen_2_bec06b0189.jpg",
-   "cat": "Udstyr & både"
   }
  ]
 }
