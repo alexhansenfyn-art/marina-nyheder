@@ -1,20 +1,36 @@
 {
- "generated": "2026-12-01T12:19:13+00:00",
- "count": 1235,
+ "generated": "2026-12-02T11:22:08+00:00",
+ "count": 1240,
  "arkiv": "news-arkiv.json",
- "arkiv_antal": 935,
- "errors": [
-  "https://marinaguide.dk/marinanyheder: HTTPSConnectionPool(host='marinaguide.dk', port=443): Max retries exceeded with url: /marinanyheder (Caused by NameResolutionError(\"HTTPSConnection(host='marinaguide.dk', port=443): Failed to resolve 'marinaguide.dk' ([Errno -3] Temporary failure in name resolution)\"))"
- ],
+ "arkiv_antal": 940,
+ "errors": [],
  "items": [
   {
-   "key": "elvstroem-sails-indgaar-femaarig-aftale-med-sejlsportsligaen-klubber-faar-adgang-til-naesten-nye-sejl",
+   "key": "paer-nyman-sejler-mod-durban-med-noedrig-af-to-spilerbomme",
    "source": "Minbåd.dk",
-   "date": "2026-12-01",
-   "title": "Elvstrøm Sails indgår femårig aftale med Sejlsportsligaen – klubber får adgang til næsten nye sejl",
-   "url": "https://minbaad.dk/nyhed/archive/2026/01/december/article/elvstroem-sails-indgaar-femaarig-aftale-med-sejlsportsligaen-klubber-faar-adgang-til-naesten-nye-sejl/",
-   "img": "https://minbaad.dk/fileadmin/_processed_/1/1/csm_elvstroem_20220119_132810_acb68930c4.jpg",
+   "date": "2026-12-02",
+   "title": "Pär Nyman sejler mod Durban med nødrig af to spilerbomme - topfarten er 3,8 knob",
+   "url": "https://minbaad.dk/nyhed/archive/2026/02/december/article/paer-nyman-sejler-mod-durban-med-noedrig-af-to-spilerbomme/",
+   "img": "https://minbaad.dk/fileadmin/_processed_/5/2/csm_jury_rrriririrr_8b2-3475-4241-85ab-1ed64ad7d4f5_ff5d5bdf3e.jpg",
+   "cat": "Sikkerhed"
+  },
+  {
+   "key": "baadmagasinet-34599",
+   "source": "Bådmagasinet",
+   "date": "2026-12-02",
+   "title": "Vegvisir: Den lange bane trækker flest sejlere",
+   "url": "https://www.baadmagasinet.dk/nyheder/kapsejlads-2/34599-vegvisir-den-lange-bane-traekker-flest-sejlere",
+   "img": "https://www.baadmagasinet.dk/images/-----december26/veg_forside.jpg",
    "cat": "Kapsejlads"
+  },
+  {
+   "key": "baadmagasinet-34596",
+   "source": "Bådmagasinet",
+   "date": "2026-12-02",
+   "title": "'Cuttede' fortøjningerne - skader for flere hundredtusinder",
+   "url": "https://www.baadmagasinet.dk/nyheder/kortnyt/34596-fjernede-fortojninger-skader-for-flere-hundredtusinder",
+   "img": "https://www.baadmagasinet.dk/images/-----december26/logo_på_politibil_foto_kim_matthai_leland.jpg",
+   "cat": "Sikkerhed"
   },
   {
    "key": "europas-bedste-motorbaade-kaaret-i-berlin-sirena-og-marex-blandt-bob-vinderne",
@@ -24,6 +40,24 @@
    "url": "https://motorbaadsnyt.dk/nyhed/archive/2026/01/december/article/europas-bedste-motorbaade-kaaret-i-berlin-sirena-og-marex-blandt-bob-vinderne/",
    "img": "https://minbaad.dk/fileadmin/_processed_/0/c/csm_bob_L5_6743_8e2ccfdf94.jpg",
    "cat": "Udstyr & både"
+  },
+  {
+   "key": "morten-har-hjulpet-sejlere-med-master-og-rig-i-40-aar-hos-john-mast",
+   "source": "Minbåd.dk",
+   "date": "2026-12-01",
+   "title": "Morten har hjulpet sejlere med master og rig i 40 år hos John Mast",
+   "url": "https://minbaad.dk/nyhed/archive/2026/01/december/article/morten-har-hjulpet-sejlere-med-master-og-rig-i-40-aar-hos-john-mast/",
+   "img": "https://minbaad.dk/fileadmin/_processed_/7/9/csm_john_m_261201_091024547_iOS_c91eda4371.png",
+   "cat": "Jubilæum / priser"
+  },
+  {
+   "key": "elvstroem-sails-indgaar-femaarig-aftale-med-sejlsportsligaen-klubber-faar-adgang-til-naesten-nye-sejl",
+   "source": "Minbåd.dk",
+   "date": "2026-12-01",
+   "title": "Elvstrøm Sails indgår femårig aftale med Sejlsportsligaen – klubber får adgang til næsten nye sejl",
+   "url": "https://minbaad.dk/nyhed/archive/2026/01/december/article/elvstroem-sails-indgaar-femaarig-aftale-med-sejlsportsligaen-klubber-faar-adgang-til-naesten-nye-sejl/",
+   "img": "https://minbaad.dk/fileadmin/_processed_/1/1/csm_elvstroem_20220119_132810_acb68930c4.jpg",
+   "cat": "Kapsejlads"
   },
   {
    "key": "test-af-hempels-silic-one-efter-to-aar-i-vandet-var-bunden-stadig-naesten-fri-for-begroning",
@@ -67,7 +101,7 @@
    "date": "2026-11-30",
    "title": "Sejler omkom efter slag fra bommen på danskbygget båd – skipper sprang i havet",
    "url": "https://minbaad.dk/nyhed/archive/2026/30/november/article/sejler-omkom-efter-slag-fra-bommen-paa-danskbygget-baad-skipper-sprang-i-havet/",
-   "img": "https://minbaad.dk/fileadmin/_processed_/2/5/csm_redning_top__4158431_4009622228675754920_n_1527d8d1a1.jpg",
+   "img": "https://minbaad.dk/fileadmin/_processed_/2/5/csm_redning_top__4158431_4009622228675754920_n_9f4836750d.jpg",
    "cat": "Sikkerhed"
   },
   {
@@ -125,15 +159,6 @@
    "cat": "Kapsejlads"
   },
   {
-   "key": "baadmagasinet-34593",
-   "source": "Bådmagasinet",
-   "date": "2026-11-30",
-   "title": "Russell Coutts & Co. vil gøre det mere underholdene – men hvor går grænsen?",
-   "url": "https://www.baadmagasinet.dk/nyheder/kapsejlads-2/671-sailgp-2020/34593-couttss-vil-gore-det-mere-underholdene-men-hvor-gar-graensen",
-   "img": "https://www.baadmagasinet.dk/images/-----feb26/rsz_1jg5_6496-1.jpg",
-   "cat": "Kapsejlads"
-  },
-  {
    "key": "dansksejlunion.dk/nyheder/2026/aarets-havn-2026-er-fundet",
    "source": "Dansk Sejlunion",
    "date": "2026-11-30",
@@ -141,6 +166,15 @@
    "url": "https://dansksejlunion.dk/nyheder/2026/aarets-havn-2026-er-fundet",
    "img": "https://dansksejlunion.dk/media/actf2q0d/a-rets-havn.jpg?width=1200&height=630",
    "cat": "Jubilæum / priser"
+  },
+  {
+   "key": "baadmagasinet-34593",
+   "source": "Bådmagasinet",
+   "date": "2026-11-30",
+   "title": "Russell Coutts & Co. vil gøre det mere underholdene – men hvor går grænsen?",
+   "url": "https://www.baadmagasinet.dk/nyheder/kapsejlads-2/671-sailgp-2020/34593-couttss-vil-gore-det-mere-underholdene-men-hvor-gar-graensen",
+   "img": "https://www.baadmagasinet.dk/images/-----feb26/rsz_1jg5_6496-1.jpg",
+   "cat": "Kapsejlads"
   },
   {
    "key": "ds-formand-jens-rask-efter-aarsmoede-i-kina-world-sailing-mangler-mod-til-at-vaelge-fremtidens-ol-klasser",
@@ -161,21 +195,21 @@
    "cat": "Udstyr & både"
   },
   {
+   "key": "sponsorindhold-efter-en-dag-paa-vandet-saadan-kobler-sejlere-af-i-havnen-og-derhjemme",
+   "source": "Minbåd.dk",
+   "date": "2026-11-29",
+   "title": "Sponsorindhold: Efter en dag på vandet: Sådan kobler sejlere af i havnen og derhjemme",
+   "url": "https://minbaad.dk/nyhed/archive/2026/29/november/article/sponsorindhold-efter-en-dag-paa-vandet-saadan-kobler-sejlere-af-i-havnen-og-derhjemme/",
+   "img": "https://minbaad.dk/fileadmin/_processed_/3/2/csm_sp_76373_915592569527898_1179793958296592627_n_27ae434efd.jpg",
+   "cat": "Havneliv"
+  },
+  {
    "key": "svenske-artemis-skriver-sailgp-historie-sejler-om-to-millioner-dollar-i-abu-dhabi",
    "source": "Minbåd.dk",
    "date": "2026-11-29",
    "title": "Svenske Artemis skriver SailGP-historie – sejler om to millioner dollar i Abu Dhabi",
    "url": "https://minbaad.dk/nyhed/archive/2026/29/november/article/svenske-artemis-skriver-sailgp-historie-sejler-om-to-millioner-dollar-i-abu-dhabi/",
-   "img": "https://minbaad.dk/fileadmin/_processed_/5/8/csm_sa_rrrrb6666_32135040_1494997322810954_10858485451758598_n_81916db31b.jpg",
-   "cat": "Kapsejlads"
-  },
-  {
-   "key": "baadmagasinet-34589",
-   "source": "Bådmagasinet",
-   "date": "2026-11-29",
-   "title": "Artemis og Nathan Outteridge vinder The Gran Final og to mio. US$",
-   "url": "https://www.baadmagasinet.dk/nyheder/kapsejlads-2/671-sailgp-2020/34589-live-fra-abu-dhabi-kl-11-hvem-lober-med-de-2-mio-us",
-   "img": "https://www.baadmagasinet.dk/images/-----nov26/artemis_2.jpg",
+   "img": "https://minbaad.dk/fileadmin/_processed_/5/8/csm_sa_rrrrb6666_32135040_1494997322810954_10858485451758598_n_7128255faa.jpg",
    "cat": "Kapsejlads"
   },
   {
@@ -188,12 +222,21 @@
    "cat": "Kultur & folk"
   },
   {
+   "key": "baadmagasinet-34589",
+   "source": "Bådmagasinet",
+   "date": "2026-11-29",
+   "title": "Artemis og Nathan Outteridge vinder The Gran Final og to mio. US$",
+   "url": "https://www.baadmagasinet.dk/nyheder/kapsejlads-2/671-sailgp-2020/34589-live-fra-abu-dhabi-kl-11-hvem-lober-med-de-2-mio-us",
+   "img": "https://www.baadmagasinet.dk/images/-----nov26/artemis_2.jpg",
+   "cat": "Kapsejlads"
+  },
+  {
    "key": "ny-spinlock-redningsvest-med-3d-lunge-holder-munden-hoejere-over-vandet",
    "source": "Minbåd.dk",
    "date": "2026-11-28",
    "title": "Ny Spinlock redningsvest med 3D-lunge holder munden højere over vandet",
    "url": "https://minbaad.dk/nyhed/archive/2026/28/november/article/ny-spinlock-redningsvest-med-3d-lunge-holder-munden-hoejere-over-vandet/",
-   "img": "https://minbaad.dk/fileadmin/_processed_/2/4/csm_spinlock_114014961392310_8409203127165323850_n_b1d71b4696.jpg",
+   "img": "https://minbaad.dk/fileadmin/_processed_/2/4/csm_spinlock_114014961392310_8409203127165323850_n_edb6ff572c.jpg",
    "cat": "Udstyr & både"
   },
   {
@@ -238,7 +281,7 @@
    "date": "2026-11-27",
    "title": "Rimini54: Elvstrøm SailWear giver 20 år gammelt Bavaria-sejl nyt liv i sneakers",
    "url": "https://minbaad.dk/nyhed/archive/2026/27/november/article/rimini54-elvstroem-sailwear-giver-20-aar-gammelt-bavaria-sejl-nyt-liv-i-sneakers/",
-   "img": "https://minbaad.dk/fileadmin/_processed_/0/b/csm_ELVSTROeM_SHOES__rig_3A_1_-_Kopi_ccd344d7-60bb-4916-91c9-680156736d60_89addc0eac.jpg",
+   "img": "https://minbaad.dk/fileadmin/_processed_/0/b/csm_ELVSTROeM_SHOES__rig_3A_1_-_Kopi_ccd344d7-60bb-4916-91c9-680156736d60_38325fd73b.jpg",
    "cat": "Udstyr & både"
   },
   {
@@ -247,7 +290,7 @@
    "date": "2026-11-27",
    "title": "Rindom nomineret til ny pris for kampen for kvinders vilkår i eliteidrætten",
    "url": "https://minbaad.dk/nyhed/archive/2026/27/november/article/rindom-nomineret-til-ny-pris-for-kampen-for-kvinders-vilkaar-i-eliteidraetten/",
-   "img": "https://minbaad.dk/fileadmin/_processed_/9/b/csm_rind_pris_G_20260502_134937_8fe1505609.jpg",
+   "img": "https://minbaad.dk/fileadmin/_processed_/9/b/csm_rind_pris_G_20260502_134937_0af35830be.jpg",
    "cat": "Jubilæum / priser"
   },
   {
@@ -296,15 +339,6 @@
    "cat": "Udstyr & både"
   },
   {
-   "key": "hoest-solens-energi-i-soegelaenderet-uden-at-optage-plads-paa-daekket",
-   "source": "Minbåd.dk",
-   "date": "2026-11-26",
-   "title": "Høst solens energi i søgelænderet – uden at optage plads på dækket",
-   "url": "https://minbaad.dk/nyhed/archive/2026/26/november/article/hoest-solens-energi-i-soegelaenderet-uden-at-optage-plads-paa-daekket/",
-   "img": "https://minbaad.dk/fileadmin/_processed_/1/2/csm_fl4_topnunnamed_6513fd70b9.jpg",
-   "cat": "Udstyr & både"
-  },
-  {
    "key": "test-yamarin-aura-cabin-med-700-hk-44-knob-var-rigeligt",
    "source": "Minbåd.dk",
    "date": "2026-11-26",
@@ -320,6 +354,15 @@
    "title": "Trådløs motorlanterne fra Scanstrut vinder stor DAME Award",
    "url": "https://minbaad.dk/nyhed/archive/2026/26/november/article/traadloes-motorlanterne-fra-scanstrut-vinder-stor-dame-award/",
    "img": "https://minbaad.dk/fileadmin/_processed_/6/1/csm_Mand_peger_ved_oplyst_messepael_84015889b3.png",
+   "cat": "Udstyr & både"
+  },
+  {
+   "key": "hoest-solens-energi-i-soegelaenderet-uden-at-optage-plads-paa-daekket",
+   "source": "Minbåd.dk",
+   "date": "2026-11-26",
+   "title": "Høst solens energi i søgelænderet – uden at optage plads på dækket",
+   "url": "https://minbaad.dk/nyhed/archive/2026/26/november/article/hoest-solens-energi-i-soegelaenderet-uden-at-optage-plads-paa-daekket/",
+   "img": "https://minbaad.dk/fileadmin/_processed_/1/2/csm_fl4_topnunnamed_d8f509fe5a.jpg",
    "cat": "Udstyr & både"
   },
   {
@@ -347,7 +390,8 @@
    "title": "Svensk solosejler mister masten – bygger nødrig med tre spilerstager og kan have 3.500 sømil til Australien",
    "url": "https://minbaad.dk/nyhed/archive/2026/25/november/article/svensk-solosejler-mister-masten-bygger-noedrig-med-tre-spilerstager-og-kan-have-3500-soemil-til-australien/",
    "img": "https://minbaad.dk/fileadmin/_processed_/2/d/csm_per_IMG_7431-2048x1534_054d56169d.jpg",
-   "cat": "Kapsejlads"
+   "cat": "Kapsejlads",
+   "tjek": "2026-12-02"
   },
   {
    "key": "nyt-redningsvestlys-kan-finde-noedstedte-sejlere-paa-fem-kilometers-afstand",
@@ -356,7 +400,8 @@
    "title": "Nyt redningsvestlys W4-VIR kan finde nødstedte sejlere på fem kilometers afstand",
    "url": "https://minbaad.dk/nyhed/archive/2026/25/november/article/nyt-redningsvestlys-kan-finde-noedstedte-sejlere-paa-fem-kilometers-afstand/",
    "img": "https://minbaad.dk/fileadmin/_processed_/e/a/csm_redning_Designer-11_2ab758b865.jpg",
-   "cat": "Udstyr & både"
+   "cat": "Udstyr & både",
+   "tjek": "2026-12-02"
   },
   {
    "key": "flid-havne-kommunerne-skal-investere-i-lystbaadehavnene",
@@ -365,7 +410,8 @@
    "title": "FLID-havne: Kommunerne skal investere i lystbådehavnene",
    "url": "https://minbaad.dk/nyhed/archive/2026/25/november/article/flid-havne-kommunerne-skal-investere-i-lystbaadehavnene/",
    "img": "https://minbaad.dk/fileadmin/_processed_/f/5/csm_rungsted_feb_25__95720_10164158446715000_5336690795811058004_n_c240a1e211.jpg",
-   "cat": "Foreninger"
+   "cat": "Foreninger",
+   "tjek": "2026-12-02"
   },
   {
    "key": "baadmagasinet-34578",
@@ -374,7 +420,8 @@
    "title": "Dansk bådebyggerkunst når det er smukkest – 25 år gammel Olsen-yacht til salg",
    "url": "https://www.baadmagasinet.dk/nyheder/kortnyt/34578-dansk-badebyggerkunst-nar-det-er-smukkest-25-ar-gammel-olsen-yacht-til-salg",
    "img": "https://www.baadmagasinet.dk/images/-----nov26/olsen1.jpg",
-   "cat": "Udstyr & både"
+   "cat": "Udstyr & både",
+   "tjek": "2026-12-02"
   },
   {
    "key": "baadmagasinet-34584",
@@ -383,7 +430,8 @@
    "title": "34 år siden sidst – to sejlere i spil til Årets Sportsnavn",
    "url": "https://www.baadmagasinet.dk/nyheder/kortnyt/34584-34-ar-siden-sidst-to-sejlere-i-spil-til-arets-sportsnavn",
    "img": "https://www.baadmagasinet.dk/images/-----nov26/anna_soe.jpg",
-   "cat": "Jubilæum / priser"
+   "cat": "Jubilæum / priser",
+   "tjek": "2026-12-02"
   },
   {
    "key": "baadmagasinet-34572",
@@ -392,7 +440,8 @@
    "title": "Øget pres for international godkendelse af elektroniske nødblus som afløser for pyroteknik",
    "url": "https://www.baadmagasinet.dk/nyheder/branchenyt/34572-oget-pres-for-international-godkendelse-af-elektroniske-nodblus-som-afloser-for-pyroteknik",
    "img": "https://www.baadmagasinet.dk/images/-----nov26/ocean_signal_2.jpg",
-   "cat": "Regler & takster"
+   "cat": "Regler & takster",
+   "tjek": "2026-12-02"
   },
   {
    "key": "shipman-28-bygget-om-til-langtursbaad-for-12000-kroner",
@@ -400,9 +449,9 @@
    "date": "2026-11-24",
    "title": "Shipman 28 bygget om til langtursbåd for 12.000 kroner",
    "url": "https://minbaad.dk/nyhed/archive/2026/24/november/article/shipman-28-bygget-om-til-langtursbaad-for-12000-kroner/",
-   "img": "https://minbaad.dk/fileadmin/_processed_/2/2/csm_p_bomstol__1__09bb86cf97.jpg",
+   "img": "https://minbaad.dk/fileadmin/_processed_/2/2/csm_p_bomstol__1__9339f1c15e.jpg",
    "cat": "Udstyr & både",
-   "tjek": "2026-12-01"
+   "tjek": "2026-12-02"
   },
   {
    "key": "oeer-maritime-havn-vinder-paa-venlighed-og-kaares-til-aarets-havn-2026",
@@ -412,7 +461,7 @@
    "url": "https://minbaad.dk/nyhed/archive/2026/24/november/article/oeer-maritime-havn-vinder-paa-venlighed-og-kaares-til-aarets-havn-2026/",
    "img": "https://minbaad.dk/fileadmin/_processed_/8/d/csm_aaDSC09935_1a8e0a70cf.jpg",
    "cat": "Jubilæum / priser",
-   "tjek": "2026-12-01"
+   "tjek": "2026-12-02"
   },
   {
    "key": "danskere-til-vm-i-drage-i-hongkong-96-baade-paa-startlinjen",
@@ -420,9 +469,9 @@
    "date": "2026-11-24",
    "title": "Danskere til VM i Drage i Hongkong - 96 både på startlinjen",
    "url": "https://minbaad.dk/nyhed/archive/2026/24/november/article/danskere-til-vm-i-drage-i-hongkong-96-baade-paa-startlinjen/",
-   "img": "https://minbaad.dk/fileadmin/_processed_/e/c/csm_dra_07724_10244207681464467_1095116981151708062_n_b510b64f9a.jpg",
+   "img": "https://minbaad.dk/fileadmin/_processed_/e/c/csm_dra_07724_10244207681464467_1095116981151708062_n_2241cd1fbb.jpg",
    "cat": "Kapsejlads",
-   "tjek": "2026-12-01"
+   "tjek": "2026-12-02"
   },
   {
    "key": "vi-blev-slaaet-bagover-af-interioeret-i-150-mio-kroners-sirena-118",
@@ -433,7 +482,7 @@
    "img": "https://motorbaadsnyt.dk/fileadmin/_processed_/7/5/csm_IMG_20260908_180452_4c8e07aa23.jpg",
    "cat": "Udstyr & både",
    "sum": "Sirena Yachts præsenterede deres 36 meter lange Sirena 118 på Cannes Yachting Festival. Rundvisning viste imponerende interiør med karbad, jacuzzi og madelevator.",
-   "tjek": "2026-12-01"
+   "tjek": "2026-12-02"
   },
   {
    "key": "dansketursejlere-aarets-havn-2026-er-fundet",
@@ -443,7 +492,7 @@
    "url": "https://dansketursejlere.dk/aarets-havn-2026-er-fundet/",
    "img": "https://dansketursejlere.dk/wp-content/uploads/2026/11/DSC09939-2x1-1-1024x512.jpg",
    "cat": "Jubilæum / priser",
-   "tjek": "2026-12-01"
+   "tjek": "2026-12-02"
   },
   {
    "key": "baadmagasinet-34583",
@@ -453,7 +502,7 @@
    "url": "https://www.baadmagasinet.dk/nyheder/tema/havne/34583-arets-havn-samt-skulderklap-er-karet",
    "img": "https://www.baadmagasinet.dk/images/-----nov26/flid.jpg",
    "cat": "Jubilæum / priser",
-   "tjek": "2026-12-01"
+   "tjek": "2026-12-02"
   },
   {
    "key": "baadmagasinet-34575",
@@ -463,7 +512,7 @@
    "url": "https://www.baadmagasinet.dk/nyheder/kortnyt/34575-nordsjaellands-brandvaesen-styrker-beredskabet-med-lille-men-hardfor-redningsbad",
    "img": "https://www.baadmagasinet.dk/images/-----nov26/esrum_beredskabet.jpg",
    "cat": "Sikkerhed",
-   "tjek": "2026-12-01"
+   "tjek": "2026-12-02"
   },
   {
    "key": "baadmagasinet-34582",
@@ -483,7 +532,7 @@
    "url": "https://minbaad.dk/nyhed/archive/2026/23/november/article/tine-og-allan-hansen-har-solgt-huset-nu-sejler-de-over-atlanten-i-arc-sejlads/",
    "img": "https://minbaad.dk/fileadmin/_processed_/1/b/csm_arc_sjov_image0__11__80047421ed.jpeg",
    "cat": "Tursejlads",
-   "tjek": "2026-12-01"
+   "tjek": "2026-12-02"
   },
   {
    "key": "sejlbaad-mistede-masten-under-kapsejlads-i-nordsoeen-fem-sejlere-reddet",
@@ -493,7 +542,7 @@
    "url": "https://minbaad.dk/nyhed/archive/2026/23/november/article/sejlbaad-mistede-masten-under-kapsejlads-i-nordsoeen-fem-sejlere-reddet/",
    "img": "https://minbaad.dk/fileadmin/_processed_/0/0/csm_mast1-16-at-12-10-33-recherche-zum-mastbruch_2b2d19f14a.png",
    "cat": "Sikkerhed",
-   "tjek": "2026-12-01"
+   "tjek": "2026-12-02"
   },
   {
    "key": "vegvisir-race-open-return-i-2027-sejlerne-faar-frit-valg-af-rute-hjem-til-nyborg",
@@ -501,9 +550,9 @@
    "date": "2026-11-23",
    "title": "Vegvisir Race Open Return i 2027: Sejlerne får frit valg af rute hjem til Nyborg",
    "url": "https://minbaad.dk/nyhed/archive/2026/23/november/article/vegvisir-race-open-return-i-2027-sejlerne-faar-frit-valg-af-rute-hjem-til-nyborg/",
-   "img": "https://minbaad.dk/fileadmin/_processed_/7/d/csm_vegtop_Kort_over_Danmark_med_Barsoe_a9e6f93d8f.png",
+   "img": "https://minbaad.dk/fileadmin/_processed_/7/d/csm_vegtop_Kort_over_Danmark_med_Barsoe_b0ae0bd693.png",
    "cat": "Kapsejlads",
-   "tjek": "2026-12-01"
+   "tjek": "2026-12-02"
   },
   {
    "key": "moeller-og-hancke-saelger-70-procent-af-lopolight-til-svenske-ernstroemgruppen",
@@ -513,7 +562,7 @@
    "url": "https://minbaad.dk/nyhed/archive/2026/23/november/article/moeller-og-hancke-saelger-70-procent-af-lopolight-til-svenske-ernstroemgruppen/",
    "img": "https://minbaad.dk/fileadmin/_processed_/b/5/csm_lopoligt_kolleger_i_messehalens_lys_704c14744c.png",
    "cat": "Udstyr & både",
-   "tjek": "2026-12-01"
+   "tjek": "2026-12-02"
   },
   {
    "key": "baadmagasinet-34563",
@@ -523,7 +572,7 @@
    "url": "https://www.baadmagasinet.dk/nyheder/tema/havne/34563-obs-pas-pa-kulden-gor-bade-og-broer-livsfarligt-glatte",
    "img": "https://www.baadmagasinet.dk/images/-----nov26/rungsted_havn.jpeg",
    "cat": "Sikkerhed",
-   "tjek": "2026-12-01"
+   "tjek": "2026-12-02"
   },
   {
    "key": "baadmagasinet-34576",
@@ -533,7 +582,7 @@
    "url": "https://www.baadmagasinet.dk/nyheder/kortnyt/34576-vi-har-jo-tiden-birthe-og-finn-byttede-arbejdslivet-ud-med-livet-om-bord",
    "img": "https://www.baadmagasinet.dk/images/-----nov26/vi_har_jo_tiden.jpeg",
    "cat": "Kultur & folk",
-   "tjek": "2026-12-01"
+   "tjek": "2026-12-02"
   },
   {
    "key": "baadmagasinet-34581",
@@ -551,9 +600,9 @@
    "date": "2026-11-22",
    "title": "Peer Bonnemann advarer mod falsk sikkerhed - sejlede i 28 m/sek. og mistede sit rulleforsejl",
    "url": "https://minbaad.dk/nyhed/archive/2026/22/november/article/peer-bonnemann-advarer-mod-falsk-sikkerhed-sejlede-i-28-m-sek-og-mistede-sit-rulleforsejl/",
-   "img": "https://minbaad.dk/fileadmin/_processed_/0/8/csm_Udblaest_top_rulle_forsejl_222701d8bc.jpg",
+   "img": "https://minbaad.dk/fileadmin/_processed_/0/8/csm_Udblaest_top_rulle_forsejl_bc0e23c40e.jpg",
    "cat": "Sikkerhed",
-   "tjek": "2026-12-01"
+   "tjek": "2026-12-02"
   },
   {
    "key": "jv43-red-2-ekstrem-kapsejler-paa-43-fod-bruges-ogsaa-til-langturssejlads",
@@ -561,9 +610,9 @@
    "date": "2026-11-22",
    "title": "JV43: Ekstrem kapsejler bruges også til langturssejlads",
    "url": "https://minbaad.dk/nyhed/archive/2026/22/november/article/jv43-red-2-ekstrem-kapsejler-paa-43-fod-bruges-ogsaa-til-langturssejlads/",
-   "img": "https://minbaad.dk/fileadmin/_processed_/2/5/csm_02_Rendering_Judel-Vrolijk-JV43-racer_b3ca15a636.jpg",
+   "img": "https://minbaad.dk/fileadmin/_processed_/2/5/csm_02_Rendering_Judel-Vrolijk-JV43-racer_0e505d8294.jpg",
    "cat": "Udstyr & både",
-   "tjek": "2026-12-01"
+   "tjek": "2026-12-02"
   },
   {
    "key": "dog-up-hundestige-til-baaden",
@@ -573,7 +622,7 @@
    "url": "https://motorbaadsnyt.dk/nyhed/archive/2026/22/november/article/dog-up-hundestige-til-baaden/",
    "img": "https://motorbaadsnyt.dk/fileadmin/_processed_/c/1/csm_dog_0261118_170100_965ac5c7dd.jpg",
    "cat": "Udstyr & både",
-   "tjek": "2026-12-01"
+   "tjek": "2026-12-02"
   },
   {
    "key": "baadmagasinet-34579",
@@ -593,7 +642,7 @@
    "url": "https://minbaad.dk/nyhed/archive/2026/21/november/article/jpk-1150-med-fyldig-scow-staevn-skal-vinde-kapsejladser/",
    "img": "https://minbaad.dk/fileadmin/_processed_/f/5/csm_jpk_11_fron_download_fbbbe65551.png",
    "cat": "Kapsejlads",
-   "tjek": "2026-12-01"
+   "tjek": "2026-12-02"
   },
   {
    "key": "baadmagasinet-34571",
@@ -603,7 +652,7 @@
    "url": "https://www.baadmagasinet.dk/nyheder/kortnyt/34571-dansk-sejlunion-og-nick-jacobsen-vil-have-born-helt-ned-til-fem-ar-pa-windsurfboard",
    "img": "https://www.baadmagasinet.dk/images/-----nov26/ds_surf_boern.jpeg",
    "cat": "Foreninger",
-   "tjek": "2026-12-01"
+   "tjek": "2026-12-02"
   },
   {
    "key": "baadmagasinet-34577",
@@ -641,9 +690,9 @@
    "date": "2026-11-20",
    "title": "John Mast og Solbian præsenterer integrerede solpaneler på sejlbådsmaster",
    "url": "https://minbaad.dk/nyhed/archive/2026/20/november/article/john-mast-og-solbian-praesenterer-integrerede-solpaneler-paa-sejlbaadsmaster/",
-   "img": "https://minbaad.dk/fileadmin/_processed_/2/8/csm_john_to20261117_160217_3467fce4b4.jpg",
+   "img": "https://minbaad.dk/fileadmin/_processed_/2/8/csm_john_to20261117_160217_95ab74c047.jpg",
    "cat": "Udstyr & både",
-   "tjek": "2026-12-01"
+   "tjek": "2026-12-02"
   },
   {
    "key": "kendt-kitesurfer-nick-jacobsen-og-sejlunionen-vil-have-boern-ned-til-fem-aar-ud-at-windsurfe",
@@ -651,9 +700,9 @@
    "date": "2026-11-20",
    "title": "Kendt kitesurfer Nick Jacobsen og Sejlunionen vil have børn ned til fem år ud at windsurfe",
    "url": "https://minbaad.dk/nyhed/archive/2026/20/november/article/kendt-kitesurfer-nick-jacobsen-og-sejlunionen-vil-have-boern-ned-til-fem-aar-ud-at-windsurfe/",
-   "img": "https://minbaad.dk/fileadmin/_processed_/e/4/csm_unnamed_-_2026-11-20T163536.883_7fdfff3b9f.jpg",
+   "img": "https://minbaad.dk/fileadmin/_processed_/e/4/csm_unnamed_-_2026-11-20T163536.883_729179a774.jpg",
    "cat": "Foreninger",
-   "tjek": "2026-12-01"
+   "tjek": "2026-12-02"
   },
   {
    "key": "syv-doede-besaetningen-kendte-ikke-til-kritisk-risiko-da-bayesian-kaentrede",
@@ -663,7 +712,7 @@
    "url": "https://minbaad.dk/nyhed/archive/2026/20/november/article/syv-doede-besaetningen-kendte-ikke-til-kritisk-risiko-da-bayesian-kaentrede/",
    "img": "https://minbaad.dk/fileadmin/_processed_/9/c/csm_Taranto-MarineTraffic-copy_5d869cf6e8.jpg",
    "cat": "Sikkerhed",
-   "tjek": "2026-12-01"
+   "tjek": "2026-12-02"
   },
   {
    "key": "test-ukrainsk-grand-d600-overrasker-med-masser-af-koereglaede-med-blot-100-hk",
@@ -673,7 +722,7 @@
    "url": "https://motorbaadsnyt.dk/nyhed/archive/2026/20/november/article/test-ukrainsk-grand-d600-overrasker-med-masser-af-koereglaede-med-blot-100-hk/",
    "img": "https://motorbaadsnyt.dk/fileadmin/_processed_/8/1/csm_a_IMG_20261021_114825_ba49d6c1d9.jpg",
    "cat": "Udstyr & både",
-   "tjek": "2026-12-01"
+   "tjek": "2026-12-02"
   },
   {
    "key": "baadmagasinet-34568",
@@ -696,24 +745,24 @@
    "tjek": "2026-11-27"
   },
   {
-   "key": "ny-x46-mkii-sejler-74-knob-paa-kryds-i-lillebaelt-40-procent-af-vaegt-er-i-koelen",
-   "source": "Minbåd.dk",
-   "date": "2026-11-19",
-   "title": "Ny X4⁶ MkII sejler 7,4 knob på kryds i Lillebælt - 40 procent af vægt er i kølen",
-   "url": "https://minbaad.dk/nyhed/archive/2026/19/november/article/ny-x46-mkii-sejler-74-knob-paa-kryds-i-lillebaelt-40-procent-af-vaegt-er-i-koelen/",
-   "img": "https://minbaad.dk/fileadmin/_processed_/4/d/csm_x_2026-11-17-X_4.6_MkII-LWMC-DJI_20261030134147_0235_D_7b5f6e92dd.jpg",
-   "cat": "Udstyr & både",
-   "tjek": "2026-12-01"
-  },
-  {
    "key": "seks-maaneder-til-verdens-mest-prestigefulde-kapsejlads-americas-cup",
    "source": "Minbåd.dk",
    "date": "2026-11-19",
    "title": "Seks måneder til verdens mest prestigefulde kapsejlads, America's Cup",
    "url": "https://minbaad.dk/nyhed/archive/2026/19/november/article/seks-maaneder-til-verdens-mest-prestigefulde-kapsejlads-americas-cup/",
-   "img": "https://minbaad.dk/fileadmin/_processed_/9/3/csm_prada3877_18353222929270360_2255033658883396841_n_45bb4bbc62.jpg",
    "cat": "Kapsejlads",
-   "tjek": "2026-12-01"
+   "img": "https://minbaad.dk/fileadmin/_processed_/9/3/csm_prada3877_18353222929270360_2255033658883396841_n_45bb4bbc62.jpg",
+   "tjek": "2026-12-02"
+  },
+  {
+   "key": "ny-x46-mkii-sejler-74-knob-paa-kryds-i-lillebaelt-40-procent-af-vaegt-er-i-koelen",
+   "source": "Minbåd.dk",
+   "date": "2026-11-19",
+   "title": "Ny X4⁶ MkII sejler 7,4 knob på kryds i Lillebælt - 40 procent af vægt er i kølen",
+   "url": "https://minbaad.dk/nyhed/archive/2026/19/november/article/ny-x46-mkii-sejler-74-knob-paa-kryds-i-lillebaelt-40-procent-af-vaegt-er-i-koelen/",
+   "cat": "Udstyr & både",
+   "img": "https://minbaad.dk/fileadmin/_processed_/4/d/csm_x_2026-11-17-X_4.6_MkII-LWMC-DJI_20261030134147_0235_D_7b5f6e92dd.jpg",
+   "tjek": "2026-12-02"
   },
   {
    "key": "baadmagasinet-34567",
@@ -731,9 +780,9 @@
    "date": "2026-11-18",
    "title": "Skipper afviste hjælp i fire meter høje bølger – måtte senere reddes med helikopter",
    "url": "https://minbaad.dk/nyhed/archive/2026/18/november/article/skipper-afviste-hjaelp-i-fire-meter-hoeje-boelger-maatte-senere-reddes-med-helikopter/",
-   "img": "https://minbaad.dk/fileadmin/_processed_/e/a/csm_herrenlose-segelyacht-2048x1153_a1409734c8.jpg",
    "cat": "Sikkerhed",
-   "tjek": "2026-12-01"
+   "img": "https://minbaad.dk/fileadmin/_processed_/e/a/csm_herrenlose-segelyacht-2048x1153_a1409734c8.jpg",
+   "tjek": "2026-12-02"
   },
   {
    "key": "shipshape-overtager-viknes-forhandlingen-i-danmark-groenland-og-paa-faeroeerne",
@@ -743,7 +792,7 @@
    "url": "https://motorbaadsnyt.dk/nyhed/archive/2026/18/november/article/shipshape-overtager-viknes-forhandlingen-i-danmark-groenland-og-paa-faeroeerne/",
    "img": "https://motorbaadsnyt.dk/fileadmin/_processed_/a/7/csm_V10_-_nominasjoner_og_priser_V2_-_26_5a64284fb1.jpg",
    "cat": "Udstyr & både",
-   "tjek": "2026-12-01"
+   "tjek": "2026-12-02"
   },
   {
    "key": "dansketursejlere-der-har-vaeret-gang-i-den-hos-danske-tursejlere",
@@ -753,7 +802,7 @@
    "url": "https://dansketursejlere.dk/der-har-vaeret-gang-i-den-hos-danske-tursejlere/",
    "img": "https://dansketursejlere.dk/wp-content/uploads/2026/11/20261112_154121-scaled-e1795010004592-1024x510.jpg",
    "cat": "Foreninger",
-   "tjek": "2026-12-01"
+   "tjek": "2026-12-02"
   },
   {
    "key": "dansksejlunion.dk/nyheder/2025/klubkonference-2026",
@@ -764,7 +813,7 @@
    "img": "https://dansksejlunion.dk/media/ub5iizdl/skaermbillede-2025-12-02-kl-115622.png?width=1200&height=630",
    "cat": "Foreninger",
    "sum": "Artiklen annoncerer årets klubkonference i Aarhus Int. Sejlsportscenter den 14. november 2026 med program for sejlklubber, netværk og foredrag.",
-   "tjek": "2026-12-01"
+   "tjek": "2026-12-02"
   },
   {
    "key": "dansksejlunion.dk/nyheder/2026/windsurfing-til-de-yngste",
@@ -774,7 +823,7 @@
    "url": "https://dansksejlunion.dk/nyheder/2026/windsurfing-til-de-yngste",
    "img": "https://dansksejlunion.dk/media/1cglpd4m/6.jpg?width=1200&height=630",
    "cat": "Foreninger",
-   "tjek": "2026-12-01"
+   "tjek": "2026-12-02"
   },
   {
    "key": "dansksejlunion.dk/nyheder/2026/dansk-sejlunion-world-sailing-mangler-retning-i-afgoerende-spoergsmaal-om-sejlsportens-ol-fremtid",
@@ -784,7 +833,7 @@
    "url": "https://dansksejlunion.dk/nyheder/2026/dansk-sejlunion-world-sailing-mangler-retning-i-afgoerende-spoergsmaal-om-sejlsportens-ol-fremtid",
    "img": "https://dansksejlunion.dk/media/osrnivmn/image000000.jpeg?width=1200&height=630",
    "cat": "Foreninger",
-   "tjek": "2026-12-01"
+   "tjek": "2026-12-02"
   },
   {
    "key": "nu-kan-riggens-belastning-aflaeses-direkte-paa-kortplotteren-med-smart-rig-manager",
@@ -844,7 +893,7 @@
    "url": "https://minbaad.dk/nyhed/archive/2026/17/november/article/torqeedo-lancerer-letvaegtsbatteri-og-kraftig-elmotor-paa-12-kw/",
    "cat": "Udstyr & både",
    "img": "https://minbaad.dk/fileadmin/_processed_/2/d/csm_torqeedo_mets_nnamed__24__4d142a01fa.png",
-   "tjek": "2026-12-01"
+   "tjek": "2026-12-02"
   },
   {
    "key": "jobe-gravix-goer-det-lettere-at-laere-at-foile-bag-en-motorbaad",
@@ -854,7 +903,7 @@
    "url": "https://motorbaadsnyt.dk/nyhed/archive/2026/17/november/article/jobe-gravix-goer-det-lettere-at-laere-at-foile-bag-en-motorbaad/",
    "img": "https://motorbaadsnyt.dk/fileadmin/_processed_/c/f/csm_foil_jO4UmxeCyCG7SM57kl8FmgRCed82lQtXS1fhAwLHjCvfO3nof9Pk5sAXNeFmpVGiZCMSdKqxuUMUg4pZVmr7rAR_pF56MV_cQSSRDeXbEeRVawbVx7HuoS65VBi1N2229029tqA-XWMf_d_xVGCqTUgnXUfSQMxH6312zuibmahxxfPy1Aj_7ae8f68bab.jpg",
    "cat": "Udstyr & både",
-   "tjek": "2026-12-01"
+   "tjek": "2026-12-02"
   },
   {
    "key": "ny-fender-med-fem-liter-vand-holder-sig-paa-plads-i-blaesevejr",
@@ -914,7 +963,7 @@
    "url": "https://minbaad.dk/nyhed/archive/2026/16/november/article/johan-soee-tog-aarets-sejlsportspraestation-efter-em-soelv-og-vm-bronze-i-iqfoil/",
    "cat": "Jubilæum / priser",
    "img": "https://minbaad.dk/fileadmin/_processed_/9/7/csm_unnamed__23__ee6e1fb482.png",
-   "tjek": "2026-12-01"
+   "tjek": "2026-12-02"
   },
   {
    "key": "29er-vm-guldvindere-fra-hellerup-sejlklub-kaaret-til-aarets-sejlsportstalenter-2026",
@@ -924,27 +973,7 @@
    "url": "https://minbaad.dk/nyhed/archive/2026/16/november/article/29er-vm-guldvindere-fra-hellerup-sejlklub-kaaret-til-aarets-sejlsportstalenter-2026/",
    "cat": "Jubilæum / priser",
    "img": "https://minbaad.dk/fileadmin/_processed_/9/4/csm_emilie_nnamed__22__a994124d2e.png",
-   "tjek": "2026-12-01"
-  },
-  {
-   "key": "sune-og-amalie-fik-18-tons-staalbaad-gratis-nu-har-de-brugt-500000-kr-se-4-husbaade",
-   "source": "Minbåd.dk",
-   "date": "2026-11-16",
-   "title": "Sune og Amalie fik 18 tons stålbåd gratis – nu har de brugt 500.000 kr. - se 4 husbåde",
-   "url": "https://minbaad.dk/nyhed/archive/2026/16/november/article/sune-og-amalie-fik-18-tons-staalbaad-gratis-nu-har-de-brugt-500000-kr-se-4-husbaade/",
-   "cat": "Kultur & folk",
-   "img": "https://minbaad.dk/fileadmin/_processed_/f/4/csm_staal_csm_b2_86d3299cb1_61dcfe86b8.jpeg",
-   "tjek": "2026-12-01"
-  },
-  {
-   "key": "sponsorindhold-skibe-og-skatte-maritime-temaer-i-moderne-spilleautomater",
-   "source": "Minbåd.dk",
-   "date": "2026-11-16",
-   "title": "Sponsorindhold: Skibe og skatte - maritime temaer i moderne spilleautomater",
-   "url": "https://minbaad.dk/nyhed/archive/2026/16/november/article/sponsorindhold-skibe-og-skatte-maritime-temaer-i-moderne-spilleautomater/",
-   "cat": "Kultur & folk",
-   "img": "https://minbaad.dk/fileadmin/_processed_/1/e/csm_vikinge_IMG_20260714_122654_c3360ce9d6.jpg",
-   "tjek": "2026-12-01"
+   "tjek": "2026-12-02"
   },
   {
    "key": "bo-albertsen-fra-frederiksvaerk-vinder-aarets-klubudviklingspris-2026-for-nyt-sejlerinitiativ",
@@ -953,8 +982,7 @@
    "title": "Bo Albertsen fra Frederiksværk vinder Årets Klubudviklingspris 2026 for nyt sejlerinitiativ",
    "url": "https://minbaad.dk/nyhed/archive/2026/16/november/article/bo-albertsen-fra-frederiksvaerk-vinder-aarets-klubudviklingspris-2026-for-nyt-sejlerinitiativ/",
    "cat": "Jubilæum / priser",
-   "img": "https://minbaad.dk/fileadmin/_processed_/1/6/csm_bo_nnamed_-_2026-11-16T115321.383_93453caf43.jpg",
-   "tjek": "2026-12-01"
+   "img": "https://minbaad.dk/fileadmin/_processed_/1/6/csm_bo_nnamed_-_2026-11-16T115321.383_93453caf43.jpg"
   },
   {
    "key": "anton-seehausen-fra-koes-sejlsport-er-kaaret-som-aarets-traener-2026",
@@ -963,8 +991,7 @@
    "title": "Anton Seehausen fra KØS Sejlsport er kåret som Årets Træner 2026",
    "url": "https://minbaad.dk/nyhed/archive/2026/16/november/article/anton-seehausen-fra-koes-sejlsport-er-kaaret-som-aarets-traener-2026/",
    "cat": "Jubilæum / priser",
-   "img": "https://minbaad.dk/fileadmin/_processed_/b/7/csm_anthon_nnamed__21__190500d61b.png",
-   "tjek": "2026-12-01"
+   "img": "https://minbaad.dk/fileadmin/_processed_/b/7/csm_anthon_nnamed__21__190500d61b.png"
   },
   {
    "key": "poul-erik-nielsen-er-aarets-frivillige-2026-har-staaet-bag-fyn-cup-i-35-aar",
@@ -992,6 +1019,26 @@
    "url": "https://dansksejlunion.dk/nyheder/2025/dansk-sejlunion-lancerer-ny-indsatsplan-frem-mod-2029",
    "img": "https://dansksejlunion.dk/media/n3jn4kma/a-rsberetning.png?width=1200&height=630",
    "cat": "Foreninger"
+  },
+  {
+   "key": "sune-og-amalie-fik-18-tons-staalbaad-gratis-nu-har-de-brugt-500000-kr-se-4-husbaade",
+   "source": "Minbåd.dk",
+   "date": "2026-11-16",
+   "title": "Sune og Amalie fik 18 tons stålbåd gratis – nu har de brugt 500.000 kr. - se 4 husbåde",
+   "url": "https://minbaad.dk/nyhed/archive/2026/16/november/article/sune-og-amalie-fik-18-tons-staalbaad-gratis-nu-har-de-brugt-500000-kr-se-4-husbaade/",
+   "cat": "Kultur & folk",
+   "img": "https://minbaad.dk/fileadmin/_processed_/f/4/csm_staal_csm_b2_86d3299cb1_61dcfe86b8.jpeg",
+   "tjek": "2026-12-01"
+  },
+  {
+   "key": "sponsorindhold-skibe-og-skatte-maritime-temaer-i-moderne-spilleautomater",
+   "source": "Minbåd.dk",
+   "date": "2026-11-16",
+   "title": "Sponsorindhold: Skibe og skatte - maritime temaer i moderne spilleautomater",
+   "url": "https://minbaad.dk/nyhed/archive/2026/16/november/article/sponsorindhold-skibe-og-skatte-maritime-temaer-i-moderne-spilleautomater/",
+   "cat": "Kultur & folk",
+   "img": "https://minbaad.dk/fileadmin/_processed_/1/e/csm_vikinge_IMG_20260714_122654_c3360ce9d6.jpg",
+   "tjek": "2026-12-01"
   },
   {
    "key": "baadmagasinet-34560",
@@ -2201,15 +2248,6 @@
    "cat": "Havneliv"
   },
   {
-   "key": "dansksejlunion.dk/nyheder/2026/sejlerglaeden-er-intakt-anne-marie-rindom-goer-comeback-paa-sejlerlandsholdet",
-   "source": "Dansk Sejlunion",
-   "date": "2026-10-25",
-   "title": "Sejlerglæden er intakt: Anne-Marie Rindom gør comeback på Sejlerlandsholdet",
-   "url": "https://dansksejlunion.dk/nyheder/2026/sejlerglaeden-er-intakt-anne-marie-rindom-goer-comeback-paa-sejlerlandsholdet",
-   "img": "https://dansksejlunion.dk/media/4xafhill/anne-marie-301-2.jpg?width=1200&height=630",
-   "cat": "Kapsejlads"
-  },
-  {
    "key": "marinaguide-boennerup-havn-udvikles-til-nyt-maritimt-kraftcenter",
    "source": "MarinaGuide",
    "date": "2026-10-25",
@@ -2217,6 +2255,15 @@
    "url": "https://marinaguide.dk/nyhed/boennerup-havn-udvikles-til-nyt-maritimt-kraftcenter",
    "img": "https://marinaguide.dk/fileadmin/_processed_/7/c/csm_MN_Isvaerket_61800de93c.jpg",
    "cat": "Havneliv"
+  },
+  {
+   "key": "dansksejlunion.dk/nyheder/2026/sejlerglaeden-er-intakt-anne-marie-rindom-goer-comeback-paa-sejlerlandsholdet",
+   "source": "Dansk Sejlunion",
+   "date": "2026-10-25",
+   "title": "Sejlerglæden er intakt: Anne-Marie Rindom gør comeback på Sejlerlandsholdet",
+   "url": "https://dansksejlunion.dk/nyheder/2026/sejlerglaeden-er-intakt-anne-marie-rindom-goer-comeback-paa-sejlerlandsholdet",
+   "img": "https://dansksejlunion.dk/media/4xafhill/anne-marie-301-2.jpg?width=1200&height=630",
+   "cat": "Kapsejlads"
   },
   {
    "key": "baadmagasinet-34518",
@@ -2816,54 +2863,6 @@
    "img": "https://www.baadmagasinet.dk/images/-----oktober26/-0r2a2505.jpg",
    "cat": "Kapsejlads",
    "tjek": "2026-10-21"
-  },
-  {
-   "key": "vi-testede-yamahas-traadloese-joystick-i-sverige-styr-350-hk-med-en-haand-uden-at-staa-ved-rattet",
-   "source": "Motorbådsnyt",
-   "date": "2026-10-12",
-   "title": "Vi testede Yamahas trådløse joystick i Sverige: Styr 350 hk med én hånd – uden at stå ved rattet",
-   "url": "https://motorbaadsnyt.dk/nyhed/archive/2026/12/october/article/vi-testede-yamahas-traadloese-joystick-i-sverige-styr-350-hk-med-en-haand-uden-at-staa-ved-rattet/",
-   "img": "https://motorbaadsnyt.dk/fileadmin/_processed_/7/2/csm_helmmaster_0260917_093952_7498face1c.jpg",
-   "cat": "Udstyr & både"
-  },
-  {
-   "key": "baadmagasinet-34491",
-   "source": "Bådmagasinet",
-   "date": "2026-10-12",
-   "title": "Første etape af Marina City står klar: Kolding inviterer til indvielse i efterårsferien",
-   "url": "https://www.baadmagasinet.dk/nyheder/tema/havne/34491-forste-etape-af-marina-city-star-klar-kolding-inviterer-til-indvielse-i-efterarsferien",
-   "img": "https://www.baadmagasinet.dk/images/-----oktober26/kolding_kommune_marina_city_2.jpg",
-   "cat": "Havneliv"
-  },
-  {
-   "key": "vikingeskibsmuseet-i-efteraarsferien-oplev-slaget-ved-nisaa",
-   "source": "Minbåd.dk",
-   "date": "2026-10-12",
-   "title": "Vikingeskibsmuseet i efterårsferien – oplev slaget ved Niså",
-   "url": "https://minbaad.dk/nyhed/archive/2026/12/october/article/vikingeskibsmuseet-i-efteraarsferien-oplev-slaget-ved-nisaa/",
-   "cat": "Kultur & folk",
-   "img": "https://minbaad.dk/fileadmin/_processed_/8/b/csm_vik_581_1519626123539231_1171493045693835142_n_23f81a35b9.jpg",
-   "tjek": "2026-10-28"
-  },
-  {
-   "key": "andreas-laegger-sejlbaad-til-alene-en-karabinhage-og-en-dobbeltblok-goer-forskellen",
-   "source": "Minbåd.dk",
-   "date": "2026-10-12",
-   "title": "Andreas lægger sejlbåd til alene – en karabinhage og en dobbeltblok gør forskellen",
-   "url": "https://minbaad.dk/nyhed/archive/2026/12/october/article/andreas-laegger-sejlbaad-til-alene-en-karabinhage-og-en-dobbeltblok-goer-forskellen/",
-   "img": "https://minbaad.dk/fileadmin/_processed_/3/b/csm_b_20261010_155750_3d123bcd91.jpg",
-   "cat": "Havneliv",
-   "tjek": "2026-10-26"
-  },
-  {
-   "key": "ny-kompakt-redningsplatform-fra-ocean-safety-til-sejlads-i-indre-farvande",
-   "source": "Minbåd.dk",
-   "date": "2026-10-12",
-   "title": "Ny kompakt redningsplatform fra Ocean Safety til sejlads i indre farvande",
-   "url": "https://minbaad.dk/nyhed/archive/2026/12/october/article/ny-kompakt-redningsplatform-fra-ocean-safety-til-sejlads-i-indre-farvande/",
-   "img": "https://minbaad.dk/fileadmin/_processed_/f/a/csm_JON_BUOY_EVAC__Fra_Taske_til_Redningsflaade_luft_ffff047386.png",
-   "cat": "Udstyr & både",
-   "tjek": "2026-10-26"
   }
  ]
 }
