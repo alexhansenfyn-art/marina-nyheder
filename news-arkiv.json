@@ -1,7 +1,16 @@
 {
- "generated": "2026-12-05T17:15:47+00:00",
- "count": 961,
+ "generated": "2026-12-05T23:18:19+00:00",
+ "count": 962,
  "items": [
+  {
+   "key": "anholt-trak-tusindvis-af-gaestesejlere-til-kattegat-i-2026-flere-end-normalt",
+   "source": "Minbåd.dk",
+   "date": "2026-10-18",
+   "title": "Anholt trak tusindvis af gæstesejlere til Kattegat i 2026 - flere end normalt",
+   "url": "https://minbaad.dk/nyhed/archive/2026/18/october/article/anholt-trak-tusindvis-af-gaestesejlere-til-kattegat-i-2026-flere-end-normalt/",
+   "cat": "Havneliv",
+   "img": "https://minbaad.dk/fileadmin/_processed_/6/d/csm_anholt_20200731_112616_b0e5d6abeb.jpg"
+  },
   {
    "key": "frygtloes-solosejler-erik-aanderaa-satte-kurs-mod-nordpolen-sejlede-3597-soemil",
    "source": "Minbåd.dk",
@@ -509,8 +518,8 @@
    "date": "2026-10-06",
    "title": "Minn Kota og Humminbird bliver ét: Nyt samlet system skal gøre fiskeriet enklere",
    "url": "https://motorbaadsnyt.dk/nyhed/archive/2026/06/october/article/minn-kota-og-humminbird-bliver-et-nyt-samlet-system-skal-goere-fiskeriet-enklere/",
-   "img": "https://motorbaadsnyt.dk/fileadmin/_processed_/8/e/csm_hum_b_pres_nload_c3a4f1629c.png",
-   "cat": "Udstyr & både"
+   "cat": "Udstyr & både",
+   "img": "https://motorbaadsnyt.dk/fileadmin/_processed_/8/e/csm_hum_b_pres_nload_c3a4f1629c.png"
   },
   {
    "key": "maaske-er-det-tid-til-at-finde-jollen-frem-igen",
@@ -1091,15 +1100,6 @@
    "tjek": "2026-10-04"
   },
   {
-   "key": "askeladden-deles-efter-konkurs-baade-polen-og-norge-foerer-maerket-videre",
-   "source": "Motorbådsnyt",
-   "date": "2026-09-26",
-   "title": "Askeladden deles efter konkurs – både Polen og Norge fører mærket videre",
-   "url": "https://motorbaadsnyt.dk/nyhed/archive/2026/26/september/article/askeladden-deles-efter-konkurs-baade-polen-og-norge-foerer-maerket-videre/",
-   "cat": "Udstyr & både",
-   "img": "https://motorbaadsnyt.dk/fileadmin/_processed_/3/d/csm_askeladden_c78_h_sejler_93c3f940cf.jpeg"
-  },
-  {
    "key": "baadmagasinet-34455",
    "source": "Bådmagasinet",
    "date": "2026-09-26",
@@ -1107,6 +1107,15 @@
    "url": "https://www.baadmagasinet.dk/mest-laeste/645-sponsor-indhold/34455-leansails-udvider-og-gar-internationalt-med-dansk-sejlkoncept",
    "img": "https://www.baadmagasinet.dk/images/-----sept26/lean.jpg",
    "cat": "Udstyr & både"
+  },
+  {
+   "key": "askeladden-deles-efter-konkurs-baade-polen-og-norge-foerer-maerket-videre",
+   "source": "Motorbådsnyt",
+   "date": "2026-09-26",
+   "title": "Askeladden deles efter konkurs – både Polen og Norge fører mærket videre",
+   "url": "https://motorbaadsnyt.dk/nyhed/archive/2026/26/september/article/askeladden-deles-efter-konkurs-baade-polen-og-norge-foerer-maerket-videre/",
+   "cat": "Udstyr & både",
+   "img": "https://motorbaadsnyt.dk/fileadmin/_processed_/3/d/csm_askeladden_c78_h_sejler_93c3f940cf.jpeg"
   },
   {
    "key": "fransk-ac40-kaentrede-fra-foeringen-i-napoli",
