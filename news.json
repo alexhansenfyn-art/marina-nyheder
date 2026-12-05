@@ -1,10 +1,28 @@
 {
- "generated": "2026-12-05T00:14:28+00:00",
- "count": 1257,
+ "generated": "2026-12-05T07:52:54+00:00",
+ "count": 1259,
  "arkiv": "news-arkiv.json",
- "arkiv_antal": 957,
+ "arkiv_antal": 959,
  "errors": [],
  "items": [
+  {
+   "key": "baadmagasinet-34605",
+   "source": "Bådmagasinet",
+   "date": "2026-12-05",
+   "title": "Dragonfly forladt på Atlanten – rejser flere spørgsmål end svar",
+   "url": "https://www.baadmagasinet.dk/nyheder/kortnyt/34605-dragonfly-forladt-pa-atlanten-frustreret-jens-quorning-soger-svar",
+   "img": "https://www.baadmagasinet.dk/images/-----december26/dragonfly-36-ngu_085-scaled_2.jpg",
+   "cat": "Sikkerhed"
+  },
+  {
+   "key": "baadmagasinet-34602",
+   "source": "Bådmagasinet",
+   "date": "2026-12-05",
+   "title": "Vejdirektoratet ville have færre broåbninger – nu overvejes endnu en klapbro",
+   "url": "https://www.baadmagasinet.dk/nyheder/kortnyt/34602-vejdirektoratet-ville-have-faerre-broabninger-nu-overvejes-endnu-en-klapbro",
+   "img": "https://www.baadmagasinet.dk/images/-----december26/caption_2.jpg",
+   "cat": "Regler & takster"
+  },
   {
    "key": "dragonfly-36-efterladt-i-atlanterhavet-to-danske-sejlere-reddet-af-tankskib",
    "source": "Minbåd.dk",
@@ -178,15 +196,6 @@
    "cat": "Kultur & folk"
   },
   {
-   "key": "baadmagasinet-34599",
-   "source": "Bådmagasinet",
-   "date": "2026-12-02",
-   "title": "Vegvisir: Den lange bane trækker flest sejlere",
-   "url": "https://www.baadmagasinet.dk/nyheder/kapsejlads-2/34599-vegvisir-den-lange-bane-traekker-flest-sejlere",
-   "img": "https://www.baadmagasinet.dk/images/-----december26/veg_forside.jpg",
-   "cat": "Kapsejlads"
-  },
-  {
    "key": "baadmagasinet-34596",
    "source": "Bådmagasinet",
    "date": "2026-12-02",
@@ -194,6 +203,15 @@
    "url": "https://www.baadmagasinet.dk/nyheder/kortnyt/34596-fjernede-fortojninger-skader-for-flere-hundredtusinder",
    "img": "https://www.baadmagasinet.dk/images/-----december26/logo_på_politibil_foto_kim_matthai_leland.jpg",
    "cat": "Sikkerhed"
+  },
+  {
+   "key": "baadmagasinet-34599",
+   "source": "Bådmagasinet",
+   "date": "2026-12-02",
+   "title": "Vegvisir: Den lange bane trækker flest sejlere",
+   "url": "https://www.baadmagasinet.dk/nyheder/kapsejlads-2/34599-vegvisir-den-lange-bane-traekker-flest-sejlere",
+   "img": "https://www.baadmagasinet.dk/images/-----december26/veg_forside.jpg",
+   "cat": "Kapsejlads"
   },
   {
    "key": "test-af-hempels-silic-one-efter-to-aar-i-vandet-var-bunden-stadig-naesten-fri-for-begroning",
@@ -991,7 +1009,8 @@
    "url": "https://dansksejlunion.dk/nyheder/2025/klubkonference-2026",
    "img": "https://dansksejlunion.dk/media/ub5iizdl/skaermbillede-2025-12-02-kl-115622.png?width=1200&height=630",
    "cat": "Foreninger",
-   "sum": "Artiklen annoncerer årets klubkonference i Aarhus Int. Sejlsportscenter den 14. november 2026 med program for sejlklubber, netværk og foredrag."
+   "sum": "Artiklen annoncerer årets klubkonference i Aarhus Int. Sejlsportscenter den 14. november 2026 med program for sejlklubber, netværk og foredrag.",
+   "tjek": "2026-12-05"
   },
   {
    "key": "dansksejlunion.dk/nyheder/2026/windsurfing-til-de-yngste",
@@ -1000,7 +1019,8 @@
    "title": "Windsurfing til de yngste",
    "url": "https://dansksejlunion.dk/nyheder/2026/windsurfing-til-de-yngste",
    "img": "https://dansksejlunion.dk/media/1cglpd4m/6.jpg?width=1200&height=630",
-   "cat": "Foreninger"
+   "cat": "Foreninger",
+   "tjek": "2026-12-05"
   },
   {
    "key": "dansksejlunion.dk/nyheder/2026/dansk-sejlunion-world-sailing-mangler-retning-i-afgoerende-spoergsmaal-om-sejlsportens-ol-fremtid",
@@ -1009,7 +1029,8 @@
    "title": "Dansk Sejlunion: World Sailing mangler retning i afgørende spørgsmål om sejlsportens OL-fremtid",
    "url": "https://dansksejlunion.dk/nyheder/2026/dansk-sejlunion-world-sailing-mangler-retning-i-afgoerende-spoergsmaal-om-sejlsportens-ol-fremtid",
    "img": "https://dansksejlunion.dk/media/osrnivmn/image000000.jpeg?width=1200&height=630",
-   "cat": "Foreninger"
+   "cat": "Foreninger",
+   "tjek": "2026-12-05"
   },
   {
    "key": "skipper-afviste-hjaelp-i-fire-meter-hoeje-boelger-maatte-senere-reddes-med-helikopter",
@@ -2847,25 +2868,6 @@
    "img": "https://minbaad.dk/fileadmin/_processed_/3/9/csm_ronstan_2026-_-Martina-Orsini-HERO_LR2_0a0e9332b1.jpg",
    "cat": "Udstyr & både",
    "tjek": "2026-10-30"
-  },
-  {
-   "key": "baadmagasinet-34499",
-   "source": "Bådmagasinet",
-   "date": "2026-10-17",
-   "title": "Fra fodboldstøvler til sejlersko – Messi bestiller luksuskatamaran",
-   "url": "https://www.baadmagasinet.dk/nyheder/kortnyt/34499-fra-fodboldstovler-til-sejlersko-messi-bestiller-luksuskatamaran",
-   "img": "https://www.baadmagasinet.dk/images/-----oktober26/5-ext1_2.jpg",
-   "cat": "Udstyr & både",
-   "tjek": "2026-10-28"
-  },
-  {
-   "key": "lystsejlere-slidt-er-ikke-altid-ok-alger-kan-faa-konsekvenser-for-sikkerheden",
-   "source": "Motorbådsnyt",
-   "date": "2026-10-16",
-   "title": "Slidt er ikke altid OK - alger kan få konsekvenser for sikkerheden",
-   "url": "https://motorbaadsnyt.dk/nyhed/archive/2026/16/october/article/lystsejlere-slidt-er-ikke-altid-ok-alger-kan-faa-konsekvenser-for-sikkerheden/",
-   "img": "https://motorbaadsnyt.dk/fileadmin/_processed_/a/f/csm_sejlbaad_i_kastrup_b35f50895f.jpg",
-   "cat": "Sikkerhed"
   }
  ]
 }
