@@ -1,24 +1,33 @@
 {
- "generated": "2026-12-06T13:33:48+00:00",
- "count": 1264,
+ "generated": "2026-12-06T21:31:59+00:00",
+ "count": 1265,
  "arkiv": "news-arkiv.json",
- "arkiv_antal": 964,
+ "arkiv_antal": 965,
  "errors": [],
  "items": [
+  {
+   "key": "trimaran-bjaerget-ud-for-irland-efter-fire-uger-i-atlanterhavet",
+   "source": "Minbåd.dk",
+   "date": "2026-12-06",
+   "title": "Trimaran bjærget ud for Irland efter fire uger i Atlanterhavet",
+   "url": "https://minbaad.dk/nyhed/archive/2026/06/december/article/trimaran-bjaerget-ud-for-irland-efter-fire-uger-i-atlanterhavet/",
+   "img": "https://minbaad.dk/fileadmin/_processed_/9/f/csm_joyon-rland_54aa14e41f.png",
+   "cat": "Kapsejlads"
+  },
   {
    "key": "nyt-dansk-saildiagram-skal-goere-onlineprotesthoeringer-lettere",
    "source": "Minbåd.dk",
    "date": "2026-12-06",
    "title": "Nyt dansk SailDiagram skal gøre onlineprotesthøringer lettere",
    "url": "https://minbaad.dk/nyhed/archive/2026/06/december/article/nyt-dansk-saildiagram-skal-goere-onlineprotesthoeringer-lettere/",
-   "img": "https://minbaad.dk/fileadmin/_processed_/7/c/csm_saildiragramage__14__8990970fcf.png",
+   "img": "https://minbaad.dk/fileadmin/_processed_/7/c/csm_saildiragramage__14__72316b939e.png",
    "cat": "Kapsejlads"
   },
   {
    "key": "baadmagasinet-34609",
    "source": "Bådmagasinet",
    "date": "2026-12-06",
-   "title": "SSL Gold Cup: Danmark klar til dynamitpuljen i Rio",
+   "title": "SSL Gold Cup: Danmark klar til dynamit-puljen i Rio",
    "url": "https://www.baadmagasinet.dk/nyheder/kapsejlads-2/34609-ssl-gold-cup-danmark-klar-til-dynamitpuljen-i-rio",
    "img": "https://www.baadmagasinet.dk/images/-----december26/ssl_gold_cup__martina_orsini-4378.jpg",
    "cat": "Kapsejlads"
@@ -33,15 +42,6 @@
    "cat": "Udstyr & både"
   },
   {
-   "key": "jesper-radich-kaldt-ind-paa-dansk-ssl-hold-til-vm-i-rio",
-   "source": "Minbåd.dk",
-   "date": "2026-12-05",
-   "title": "Jesper Radich kaldt ind på dansk SSL-hold til VM i Rio",
-   "url": "https://minbaad.dk/nyhed/archive/2026/05/december/article/jesper-radich-kaldt-ind-paa-dansk-ssl-hold-til-vm-i-rio/",
-   "img": "https://minbaad.dk/fileadmin/_processed_/f/9/csm_ssl-grandson-2026-df-1792069386_1f65e240ab.jpg",
-   "cat": "Kapsejlads"
-  },
-  {
    "key": "310-ansatte-mangler-loen-hos-bavaria-yachts-ny-investor-kan-redde-vaerftet",
    "source": "Minbåd.dk",
    "date": "2026-12-05",
@@ -49,6 +49,15 @@
    "url": "https://minbaad.dk/nyhed/archive/2026/05/december/article/310-ansatte-mangler-loen-hos-bavaria-yachts-ny-investor-kan-redde-vaerftet/",
    "img": "https://minbaad.dk/fileadmin/_processed_/f/b/csm_bava_top7rSqx5mox7EbBtjcyHDWjA1V3Z3QlenvkP9gRaks_a7e2222a87.jpg",
    "cat": "Udstyr & både"
+  },
+  {
+   "key": "jesper-radich-kaldt-ind-paa-dansk-ssl-hold-til-vm-i-rio",
+   "source": "Minbåd.dk",
+   "date": "2026-12-05",
+   "title": "Jesper Radich kaldt ind på dansk SSL-hold til VM i Rio",
+   "url": "https://minbaad.dk/nyhed/archive/2026/05/december/article/jesper-radich-kaldt-ind-paa-dansk-ssl-hold-til-vm-i-rio/",
+   "img": "https://minbaad.dk/fileadmin/_processed_/f/9/csm_ssl-grandson-2026-df-1792069386_9aebe47859.jpg",
+   "cat": "Kapsejlads"
   },
   {
    "key": "baadmagasinet-34602",
@@ -83,7 +92,7 @@
    "date": "2026-12-04",
    "title": "Sådan vælger du en sejlbåd til sejlads året rundt",
    "url": "https://minbaad.dk/nyhed/archive/2026/04/december/article/saadan-vaelger-du-en-sejlbaad-til-sejlads-aaret-rundt/",
-   "img": "https://minbaad.dk/fileadmin/_processed_/9/5/csm_a-NC0A8812_bo_af13ace61a.jpg",
+   "img": "https://minbaad.dk/fileadmin/_processed_/9/5/csm_a-NC0A8812_bo_eb2f0020e2.jpg",
    "cat": "Udstyr & både"
   },
   {
@@ -259,15 +268,6 @@
    "cat": "Kapsejlads"
   },
   {
-   "key": "test-af-hempels-silic-one-efter-to-aar-i-vandet-var-bunden-stadig-naesten-fri-for-begroning",
-   "source": "Minbåd.dk",
-   "date": "2026-12-01",
-   "title": "Test af Hempels Silic One: Efter to år i vandet var bunden stadig næsten fri for begroning",
-   "url": "https://minbaad.dk/nyhed/archive/2026/01/december/article/test-af-hempels-silic-one-efter-to-aar-i-vandet-var-bunden-stadig-naesten-fri-for-begroning/",
-   "img": "https://minbaad.dk/fileadmin/_processed_/e/5/csm_bicid_hempel_dligeholdelse_i_tre_trin_22968cd849.png",
-   "cat": "Udstyr & både"
-  },
-  {
    "key": "morten-har-hjulpet-sejlere-med-master-og-rig-i-40-aar-hos-john-mast",
    "source": "Minbåd.dk",
    "date": "2026-12-01",
@@ -284,6 +284,15 @@
    "url": "https://minbaad.dk/nyhed/archive/2026/01/december/article/elvstroem-sails-indgaar-femaarig-aftale-med-sejlsportsligaen-klubber-faar-adgang-til-naesten-nye-sejl/",
    "img": "https://minbaad.dk/fileadmin/_processed_/1/1/csm_elvstroem_20220119_132810_15005a4c90.jpg",
    "cat": "Kapsejlads"
+  },
+  {
+   "key": "test-af-hempels-silic-one-efter-to-aar-i-vandet-var-bunden-stadig-naesten-fri-for-begroning",
+   "source": "Minbåd.dk",
+   "date": "2026-12-01",
+   "title": "Test af Hempels Silic One: Efter to år i vandet var bunden stadig næsten fri for begroning",
+   "url": "https://minbaad.dk/nyhed/archive/2026/01/december/article/test-af-hempels-silic-one-efter-to-aar-i-vandet-var-bunden-stadig-naesten-fri-for-begroning/",
+   "img": "https://minbaad.dk/fileadmin/_processed_/e/5/csm_bicid_hempel_dligeholdelse_i_tre_trin_ea9edab4e2.png",
+   "cat": "Udstyr & både"
   },
   {
    "key": "europas-bedste-motorbaade-kaaret-i-berlin-sirena-og-marex-blandt-bob-vinderne",
@@ -345,7 +354,7 @@
    "date": "2026-11-30",
    "title": "Christensen, Bagger og Schmidt tog 7.-plads ved VM i Drage i Hongkong",
    "url": "https://minbaad.dk/nyhed/archive/2026/30/november/article/christensen-bagger-og-schmidt-tog-7-plads-ved-vm-i-drage-i-hongkong/",
-   "img": "https://minbaad.dk/fileadmin/_processed_/4/2/csm_vm_478_122232804590500723_8505894592563292141_n_b73fbbf590.jpg",
+   "img": "https://minbaad.dk/fileadmin/_processed_/4/2/csm_vm_478_122232804590500723_8505894592563292141_n_47a274867b.jpg",
    "cat": "Kapsejlads"
   },
   {
@@ -417,7 +426,7 @@
    "date": "2026-11-29",
    "title": "DS-formand Jens Rask efter årsmøde i Kina: World Sailing mangler mod til at vælge fremtidens OL-klasser",
    "url": "https://minbaad.dk/nyhed/archive/2026/29/november/article/ds-formand-jens-rask-efter-aarsmoede-i-kina-world-sailing-mangler-mod-til-at-vaelge-fremtidens-ol-klasser/",
-   "img": "https://minbaad.dk/fileadmin/_processed_/e/a/csm_jens_rask_496-c48d-46af-ba09-872b775ddd5b_52bcd78e37.jpg",
+   "img": "https://minbaad.dk/fileadmin/_processed_/e/a/csm_jens_rask_496-c48d-46af-ba09-872b775ddd5b_0cf32bf8d4.jpg",
    "cat": "Foreninger",
    "tjek": "2026-12-06"
   },
@@ -507,7 +516,7 @@
    "date": "2026-11-27",
    "title": "Kastrup-sejlere på Atlanten: 570 sømil på tre døgn og friskfanget fisk til aftensmad",
    "url": "https://minbaad.dk/nyhed/archive/2026/27/november/article/kastrup-sejlere-paa-atlanten-570-soemil-paa-tre-doegn-og-friskfanget-fisk-til-aftensmad/",
-   "img": "https://minbaad.dk/fileadmin/_processed_/2/a/csm_arc_hmage1__6__5f7447a8eb.jpeg",
+   "img": "https://minbaad.dk/fileadmin/_processed_/2/a/csm_arc_hmage1__6__9ecca7dcb5.jpeg",
    "cat": "Tursejlads",
    "tjek": "2026-12-06"
   },
@@ -517,7 +526,7 @@
    "date": "2026-11-27",
    "title": "Datter starter indsamling: Mastehavari skal ikke stoppe Pär Nymans jordomsejling",
    "url": "https://minbaad.dk/nyhed/archive/2026/27/november/article/datter-starter-indsamling-masthavari-skal-ikke-stoppe-paer-nymans-jordomsejling/",
-   "img": "https://minbaad.dk/fileadmin/_processed_/8/d/csm_926396043_4577481625732001_7942800004383159335_n_e9a82d2fd2.jpg",
+   "img": "https://minbaad.dk/fileadmin/_processed_/8/d/csm_926396043_4577481625732001_7942800004383159335_n_82de75038f.jpg",
    "cat": "Kapsejlads",
    "tjek": "2026-12-06"
   },
@@ -587,7 +596,7 @@
    "date": "2026-11-26",
    "title": "Kastrup-sejlere på Atlanten: Vi har otte knobs fart i fire meter høje bølger",
    "url": "https://minbaad.dk/nyhed/archive/2026/26/november/article/kastrup-sejlere-paa-atlanten-vi-har-otte-knobs-fart-i-fire-meter-hoeje-boelger/",
-   "img": "https://minbaad.dk/fileadmin/_processed_/9/5/csm_arc_start_image1__5__aa05ec7a55.jpeg",
+   "img": "https://minbaad.dk/fileadmin/_processed_/9/5/csm_arc_start_image1__5__e457ce7b1e.jpeg",
    "cat": "Tursejlads",
    "tjek": "2026-12-06"
   },
@@ -647,7 +656,7 @@
    "date": "2026-11-25",
    "title": "Svensk solosejler mister masten – bygger nødrig med tre spilerstager og kan have 3.500 sømil til Australien",
    "url": "https://minbaad.dk/nyhed/archive/2026/25/november/article/svensk-solosejler-mister-masten-bygger-noedrig-med-tre-spilerstager-og-kan-have-3500-soemil-til-australien/",
-   "img": "https://minbaad.dk/fileadmin/_processed_/2/d/csm_per_IMG_7431-2048x1534_da4f31df4e.jpg",
+   "img": "https://minbaad.dk/fileadmin/_processed_/2/d/csm_per_IMG_7431-2048x1534_a390199126.jpg",
    "cat": "Kapsejlads",
    "tjek": "2026-12-06"
   },
@@ -712,16 +721,6 @@
    "tjek": "2026-12-06"
   },
   {
-   "key": "oeer-maritime-havn-vinder-paa-venlighed-og-kaares-til-aarets-havn-2026",
-   "source": "Minbåd.dk",
-   "date": "2026-11-24",
-   "title": "Øer Maritime Havn vinder Årets Havn 2026 på venlighed",
-   "url": "https://minbaad.dk/nyhed/archive/2026/24/november/article/oeer-maritime-havn-vinder-paa-venlighed-og-kaares-til-aarets-havn-2026/",
-   "img": "https://minbaad.dk/fileadmin/_processed_/8/d/csm_aaDSC09935_1a8e0a70cf.jpg",
-   "cat": "Jubilæum / priser",
-   "tjek": "2026-12-06"
-  },
-  {
    "key": "danskere-til-vm-i-drage-i-hongkong-96-baade-paa-startlinjen",
    "source": "Minbåd.dk",
    "date": "2026-11-24",
@@ -729,6 +728,16 @@
    "url": "https://minbaad.dk/nyhed/archive/2026/24/november/article/danskere-til-vm-i-drage-i-hongkong-96-baade-paa-startlinjen/",
    "cat": "Kapsejlads",
    "img": "https://minbaad.dk/fileadmin/_processed_/e/c/csm_dra_07724_10244207681464467_1095116981151708062_n_b510b64f9a.jpg",
+   "tjek": "2026-12-06"
+  },
+  {
+   "key": "oeer-maritime-havn-vinder-paa-venlighed-og-kaares-til-aarets-havn-2026",
+   "source": "Minbåd.dk",
+   "date": "2026-11-24",
+   "title": "Øer Maritime Havn vinder Årets Havn 2026 på venlighed",
+   "url": "https://minbaad.dk/nyhed/archive/2026/24/november/article/oeer-maritime-havn-vinder-paa-venlighed-og-kaares-til-aarets-havn-2026/",
+   "img": "https://minbaad.dk/fileadmin/_processed_/8/d/csm_aaDSC09935_3ddd4fe449.jpg",
+   "cat": "Jubilæum / priser",
    "tjek": "2026-12-06"
   },
   {
@@ -2860,16 +2869,6 @@
    "img": "https://minbaad.dk/fileadmin/_processed_/4/d/csm_x_79_fyn_cup_24d0a52ed7.jpg",
    "cat": "Udstyr & både",
    "tjek": "2026-11-01"
-  },
-  {
-   "key": "baadmagasinet-34504",
-   "source": "Bådmagasinet",
-   "date": "2026-10-19",
-   "title": "Hamilton nappede Poole – men denne gang på vandet!",
-   "url": "https://www.baadmagasinet.dk/world-match-racing/34504-hamilton-nappede-poole-men-denne-gang-var-det-pa-vandet",
-   "img": "https://www.baadmagasinet.dk/images/-----oktober26/rsz_hamilton_forside.jpg",
-   "cat": "Kapsejlads",
-   "tjek": "2026-10-26"
   }
  ]
 }
