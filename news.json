@@ -1,17 +1,26 @@
 {
- "generated": "2026-12-06T04:02:34+00:00",
- "count": 1262,
+ "generated": "2026-12-06T13:33:48+00:00",
+ "count": 1264,
  "arkiv": "news-arkiv.json",
- "arkiv_antal": 962,
+ "arkiv_antal": 964,
  "errors": [],
  "items": [
   {
-   "key": "jesper-radich-kaldt-ind-paa-dansk-ssl-hold-til-vm-i-rio",
+   "key": "nyt-dansk-saildiagram-skal-goere-onlineprotesthoeringer-lettere",
    "source": "Minbåd.dk",
-   "date": "2026-12-05",
-   "title": "Jesper Radich kaldt ind på dansk SSL-hold til VM i Rio",
-   "url": "https://minbaad.dk/nyhed/archive/2026/05/december/article/jesper-radich-kaldt-ind-paa-dansk-ssl-hold-til-vm-i-rio/",
-   "img": "https://minbaad.dk/fileadmin/_processed_/f/9/csm_ssl-grandson-2026-df-1792069386_9aebe47859.jpg",
+   "date": "2026-12-06",
+   "title": "Nyt dansk SailDiagram skal gøre onlineprotesthøringer lettere",
+   "url": "https://minbaad.dk/nyhed/archive/2026/06/december/article/nyt-dansk-saildiagram-skal-goere-onlineprotesthoeringer-lettere/",
+   "img": "https://minbaad.dk/fileadmin/_processed_/7/c/csm_saildiragramage__14__8990970fcf.png",
+   "cat": "Kapsejlads"
+  },
+  {
+   "key": "baadmagasinet-34609",
+   "source": "Bådmagasinet",
+   "date": "2026-12-06",
+   "title": "SSL Gold Cup: Danmark klar til dynamitpuljen i Rio",
+   "url": "https://www.baadmagasinet.dk/nyheder/kapsejlads-2/34609-ssl-gold-cup-danmark-klar-til-dynamitpuljen-i-rio",
+   "img": "https://www.baadmagasinet.dk/images/-----december26/ssl_gold_cup__martina_orsini-4378.jpg",
    "cat": "Kapsejlads"
   },
   {
@@ -24,12 +33,21 @@
    "cat": "Udstyr & både"
   },
   {
+   "key": "jesper-radich-kaldt-ind-paa-dansk-ssl-hold-til-vm-i-rio",
+   "source": "Minbåd.dk",
+   "date": "2026-12-05",
+   "title": "Jesper Radich kaldt ind på dansk SSL-hold til VM i Rio",
+   "url": "https://minbaad.dk/nyhed/archive/2026/05/december/article/jesper-radich-kaldt-ind-paa-dansk-ssl-hold-til-vm-i-rio/",
+   "img": "https://minbaad.dk/fileadmin/_processed_/f/9/csm_ssl-grandson-2026-df-1792069386_1f65e240ab.jpg",
+   "cat": "Kapsejlads"
+  },
+  {
    "key": "310-ansatte-mangler-loen-hos-bavaria-yachts-ny-investor-kan-redde-vaerftet",
    "source": "Minbåd.dk",
    "date": "2026-12-05",
    "title": "310 ansatte mangler løn hos Bavaria Yachts– ny investor kan redde værftet",
    "url": "https://minbaad.dk/nyhed/archive/2026/05/december/article/310-ansatte-mangler-loen-hos-bavaria-yachts-ny-investor-kan-redde-vaerftet/",
-   "img": "https://minbaad.dk/fileadmin/_processed_/f/b/csm_bava_top7rSqx5mox7EbBtjcyHDWjA1V3Z3QlenvkP9gRaks_3ff2cbecc9.jpg",
+   "img": "https://minbaad.dk/fileadmin/_processed_/f/b/csm_bava_top7rSqx5mox7EbBtjcyHDWjA1V3Z3QlenvkP9gRaks_a7e2222a87.jpg",
    "cat": "Udstyr & både"
   },
   {
@@ -1042,7 +1060,8 @@
    "url": "https://dansksejlunion.dk/nyheder/2025/klubkonference-2026",
    "img": "https://dansksejlunion.dk/media/ub5iizdl/skaermbillede-2025-12-02-kl-115622.png?width=1200&height=630",
    "cat": "Foreninger",
-   "sum": "Artiklen annoncerer årets klubkonference i Aarhus Int. Sejlsportscenter den 14. november 2026 med program for sejlklubber, netværk og foredrag."
+   "sum": "Artiklen annoncerer årets klubkonference i Aarhus Int. Sejlsportscenter den 14. november 2026 med program for sejlklubber, netværk og foredrag.",
+   "tjek": "2026-12-06"
   },
   {
    "key": "dansksejlunion.dk/nyheder/2026/windsurfing-til-de-yngste",
@@ -2851,25 +2870,6 @@
    "img": "https://www.baadmagasinet.dk/images/-----oktober26/rsz_hamilton_forside.jpg",
    "cat": "Kapsejlads",
    "tjek": "2026-10-26"
-  },
-  {
-   "key": "to-fiskere-kaentrede-syv-kilometer-fra-land-i-ringkoebing-fjord",
-   "source": "Motorbådsnyt",
-   "date": "2026-10-18",
-   "title": "To fiskere kæntrede syv kilometer fra land i Ringkøbing Fjord",
-   "url": "https://motorbaadsnyt.dk/nyhed/archive/2026/18/october/article/to-fiskere-kaentrede-syv-kilometer-fra-land-i-ringkoebing-fjord/",
-   "img": "https://motorbaadsnyt.dk/fileadmin/_processed_/2/f/csm_hvide_sande_6356_1057862083933207_5246968273519471442_n_cb89103052.jpg",
-   "cat": "Sikkerhed"
-  },
-  {
-   "key": "ferrari-bygger-flyvende-30-meter-rumskib-skal-udfordre-flerskrogsbaade",
-   "source": "Minbåd.dk",
-   "date": "2026-10-18",
-   "title": "Ferrari bygger flyvende 30 meter 'rumskib' - skal udfordre flerskrogsbåde",
-   "url": "https://minbaad.dk/nyhed/archive/2026/18/october/article/ferrari-bygger-flyvende-30-meter-rumskib-skal-udfordre-flerskrogsbaade/",
-   "cat": "Udstyr & både",
-   "img": "https://minbaad.dk/fileadmin/_processed_/6/8/csm_rum_mQ9i4TdFZGzDv2LreU_a4c889febf.jpg",
-   "tjek": "2026-11-04"
   }
  ]
 }
