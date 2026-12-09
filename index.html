@@ -876,5 +876,25 @@
   }
 })();
 </script>
+<script>
+(function () {
+  var filter = document.getElementById('catDd');
+  var panel = filter && filter.querySelector('.ddpanel');
+  if (!panel) return;
+  function tilpasFilterhoejde() {
+    if (!filter.open) return;
+    var viewport = window.visualViewport;
+    var bund = viewport ? viewport.offsetTop + viewport.height : window.innerHeight;
+    panel.style.maxHeight = Math.max(0, bund - panel.getBoundingClientRect().top - 12) + 'px';
+  }
+  filter.addEventListener('toggle', tilpasFilterhoejde);
+  window.addEventListener('resize', tilpasFilterhoejde);
+  window.addEventListener('scroll', tilpasFilterhoejde, {passive:true});
+  if (window.visualViewport) {
+    window.visualViewport.addEventListener('resize', tilpasFilterhoejde);
+    window.visualViewport.addEventListener('scroll', tilpasFilterhoejde);
+  }
+})();
+</script>
 </body>
 </html>
