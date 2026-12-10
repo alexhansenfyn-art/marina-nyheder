@@ -1,7 +1,75 @@
 {
- "generated": "2026-12-10T04:11:24+00:00",
- "count": 986,
+ "generated": "2026-12-10T19:45:06+00:00",
+ "count": 992,
  "items": [
+  {
+   "key": "baadmagasinet-34513",
+   "source": "Bådmagasinet",
+   "date": "2026-10-23",
+   "title": "Rindom: Der er ramen på menuen",
+   "url": "https://www.baadmagasinet.dk/nyheder/kortnyt/34513-rindom-er-tilbage-og-der-er-ramen-pa-menuen",
+   "img": "https://www.baadmagasinet.dk/images/-----oktober26/rindom_tilbage_ramen.jpeg",
+   "cat": "Kultur & folk",
+   "tjek": "2026-11-06"
+  },
+  {
+   "key": "baadmagasinet-34512",
+   "source": "Bådmagasinet",
+   "date": "2026-10-23",
+   "title": "Grønland: 70 tons sejlbåd mistede roret! Grundstødt efter jagt på det perfekte isbjerg-foto",
+   "url": "https://www.baadmagasinet.dk/nyheder/kortnyt/34512-en-noget-anderledes-aktion-i-gronland-70-tons-sejlbad-grundstodt-efter-jagt-pa-det-perfekte-isbjerg-foto",
+   "img": "https://www.baadmagasinet.dk/images/-----oktober26/856694074_1360296053840412_6737855870699448396_n_2.jpg",
+   "cat": "Sikkerhed",
+   "tjek": "2026-11-05"
+  },
+  {
+   "key": "vask-tovvaerkets-salt-og-urenheder-i-vaskemaskinen-men-brug-kun-lidt-vaskemiddel-og-lav-temperatur",
+   "source": "Minbåd.dk",
+   "date": "2026-10-23",
+   "title": "Vask tovværkets salt og urenheder i vaskemaskinen - men brug kun lidt vaskemiddel og lav temperatur",
+   "url": "https://minbaad.dk/nyhed/archive/2026/23/october/article/vask-tovvaerkets-salt-og-urenheder-i-vaskemaskinen-men-brug-kun-lidt-vaskemiddel-og-lav-temperatur/",
+   "img": "https://minbaad.dk/fileadmin/_processed_/f/d/csm_tovvaerk_vask_i_vaskemaskinen_afdc5fb98c.jpg",
+   "cat": "Udstyr & både",
+   "tjek": "2026-11-04"
+  },
+  {
+   "key": "fugt-er-en-stille-trussel-i-baaden-men-aridas-loesningen-er-enkel",
+   "source": "Motorbådsnyt",
+   "date": "2026-10-22",
+   "title": "Fugt er en stille trussel i båden – men Aridas løsningen er enkel",
+   "url": "https://motorbaadsnyt.dk/nyhed/archive/2026/22/october/article/fugt-er-en-stille-trussel-i-baaden-men-aridas-loesningen-er-enkel/",
+   "img": "https://motorbaadsnyt.dk/fileadmin/_processed_/b/1/csm_arida_affugter_4f412b6270.jpg",
+   "cat": "Udstyr & både"
+  },
+  {
+   "key": "baadmagasinet-34509",
+   "source": "Bådmagasinet",
+   "date": "2026-10-22",
+   "title": "Tre år efter stormfloden: En ny kan koste lystbådehavne livet",
+   "url": "https://www.baadmagasinet.dk/nyheder/tema/havne/34509-tre-ar-efter-stormfloden-en-ny-kan-koste-lystbadehavne-livet",
+   "img": "https://www.baadmagasinet.dk/images/-----oktober26/rsz_avernakoe_skaeve_broer_2023_foto_emil_birkemose.jpg",
+   "cat": "Sikkerhed"
+  },
+  {
+   "key": "unge-talenter-jagter-sponsorer-og-saelger-billetter-til-stor-sejlerfest-i-aarhus",
+   "source": "Minbåd.dk",
+   "date": "2026-10-22",
+   "title": "Unge talenter jagter sponsorer og sælger billetter til stor sejlerfest i Aarhus",
+   "url": "https://minbaad.dk/nyhed/archive/2026/22/october/article/unge-talenter-jagter-sponsorer-og-saelger-billetter-til-stor-sejlerfest-i-aarhus/",
+   "cat": "Foreninger",
+   "img": "https://minbaad.dk/fileadmin/_processed_/5/e/csm_loke_0R2A3579_079effab80.jpg",
+   "tjek": "2026-11-06"
+  },
+  {
+   "key": "beneteau-lancerer-billigere-udgave-af-first-36-uden-skabe-planer-ved-8-m-sek",
+   "source": "Minbåd.dk",
+   "date": "2026-10-22",
+   "title": "Beneteau lancerer billigere udgave af First 36 uden skabe - planer ved 8 m/sek.",
+   "url": "https://minbaad.dk/nyhed/archive/2026/22/october/article/beneteau-lancerer-billigere-udgave-af-first-36-uden-skabe-planer-ved-8-m-sek/",
+   "cat": "Udstyr & både",
+   "img": "https://minbaad.dk/fileadmin/_processed_/c/4/csm_first_spiriload_400543fbb7.jpg",
+   "tjek": "2026-11-05"
+  },
   {
    "key": "elon-musks-starlink-mini-til-baade-giver-internet-overalt",
    "source": "Minbåd.dk",
@@ -466,8 +534,8 @@
    "date": "2026-10-12",
    "title": "Vi testede Yamahas trådløse joystick i Sverige: Styr 350 hk med én hånd – uden at stå ved rattet",
    "url": "https://motorbaadsnyt.dk/nyhed/archive/2026/12/october/article/vi-testede-yamahas-traadloese-joystick-i-sverige-styr-350-hk-med-en-haand-uden-at-staa-ved-rattet/",
-   "img": "https://motorbaadsnyt.dk/fileadmin/_processed_/7/2/csm_helmmaster_0260917_093952_7498face1c.jpg",
-   "cat": "Udstyr & både"
+   "cat": "Udstyr & både",
+   "img": "https://motorbaadsnyt.dk/fileadmin/_processed_/7/2/csm_helmmaster_0260917_093952_7498face1c.jpg"
   },
   {
    "key": "baadmagasinet-34491",
@@ -1156,15 +1224,6 @@
    "tjek": "2026-10-07"
   },
   {
-   "key": "husky-r7-med-200-hk-mercury-raa-alubaad-med-fart-og-komfort",
-   "source": "Motorbådsnyt",
-   "date": "2026-09-29",
-   "title": "Husky R7 med 200 hk Mercury: Rå alubåd med fart og komfort",
-   "url": "https://motorbaadsnyt.dk/nyhed/archive/2026/29/september/article/husky-r7-med-200-hk-mercury-raa-alubaad-med-fart-og-komfort/",
-   "cat": "Udstyr & både",
-   "img": "https://motorbaadsnyt.dk/fileadmin/_processed_/8/c/csm_r7-3_7879c7c5a2.jpg"
-  },
-  {
    "key": "soesport-aldrig-er-faerre-druknet-i-forbindelse-med-soesport",
    "source": "Søsportens Sikkerhedsråd",
    "date": "2026-09-29",
@@ -1329,15 +1388,6 @@
    "tjek": "2026-10-04"
   },
   {
-   "key": "baadmagasinet-34455",
-   "source": "Bådmagasinet",
-   "date": "2026-09-26",
-   "title": "LeanSails udvider og går internationalt med dansk sejlkoncept",
-   "url": "https://www.baadmagasinet.dk/mest-laeste/645-sponsor-indhold/34455-leansails-udvider-og-gar-internationalt-med-dansk-sejlkoncept",
-   "img": "https://www.baadmagasinet.dk/images/-----sept26/lean.jpg",
-   "cat": "Udstyr & både"
-  },
-  {
    "key": "askeladden-deles-efter-konkurs-baade-polen-og-norge-foerer-maerket-videre",
    "source": "Motorbådsnyt",
    "date": "2026-09-26",
@@ -1345,6 +1395,15 @@
    "url": "https://motorbaadsnyt.dk/nyhed/archive/2026/26/september/article/askeladden-deles-efter-konkurs-baade-polen-og-norge-foerer-maerket-videre/",
    "cat": "Udstyr & både",
    "img": "https://motorbaadsnyt.dk/fileadmin/_processed_/3/d/csm_askeladden_c78_h_sejler_93c3f940cf.jpeg"
+  },
+  {
+   "key": "baadmagasinet-34455",
+   "source": "Bådmagasinet",
+   "date": "2026-09-26",
+   "title": "LeanSails udvider og går internationalt med dansk sejlkoncept",
+   "url": "https://www.baadmagasinet.dk/mest-laeste/645-sponsor-indhold/34455-leansails-udvider-og-gar-internationalt-med-dansk-sejlkoncept",
+   "img": "https://www.baadmagasinet.dk/images/-----sept26/lean.jpg",
+   "cat": "Udstyr & både"
   },
   {
    "key": "fransk-ac40-kaentrede-fra-foeringen-i-napoli",
