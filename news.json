@@ -1,8 +1,8 @@
 {
- "generated": "2026-12-16T16:03:39+00:00",
- "count": 1325,
+ "generated": "2026-12-16T23:05:15+00:00",
+ "count": 1326,
  "arkiv": "news-arkiv.json",
- "arkiv_antal": 1025,
+ "arkiv_antal": 1026,
  "errors": [],
  "items": [
   {
@@ -15,12 +15,21 @@
    "cat": "Kapsejlads"
   },
   {
+   "key": "fra-dubai-og-tre-ture-over-atlanten-til-baadsalg-i-ishoej-stewart-fylder-60-aar",
+   "source": "Minbåd.dk",
+   "date": "2026-12-16",
+   "title": "Fra Dubai og tre ture over Atlanten til bådsalg i Ishøj – Stewart fylder 60 år",
+   "url": "https://minbaad.dk/nyhed/archive/2026/16/december/article/fra-dubai-og-tre-ture-over-atlanten-til-baadsalg-i-ishoej-stewart-fylder-60-aar/",
+   "img": "https://minbaad.dk/fileadmin/_processed_/a/1/csm_Stewart26_bf3ad4b9c7.jpg",
+   "cat": "Jubilæum / priser"
+  },
+  {
    "key": "det-skal-der-vaere-i-vaerktoejskassen-paa-en-sejlbaad-laeserne-har-talt",
    "source": "Minbåd.dk",
    "date": "2026-12-16",
    "title": "Det skal der være i værktøjskassen på en sejlbåd - læserne har talt",
    "url": "https://minbaad.dk/nyhed/archive/2026/16/december/article/det-skal-der-vaere-i-vaerktoejskassen-paa-en-sejlbaad-laeserne-har-talt/",
-   "img": "https://minbaad.dk/fileadmin/_processed_/0/3/csm_ikea__20200503_093058_2b41fe1b27.jpg",
+   "img": "https://minbaad.dk/fileadmin/_processed_/0/3/csm_ikea__20200503_093058_cc64732b68.jpg",
    "cat": "Udstyr & både",
    "sum": "En bådejer havde kun en spisekniv som værktøj. Læsere giver råd om vigtigt værktøj til motor, el og rig, samt gaffatape og strips."
   },
@@ -377,21 +386,21 @@
    "cat": "Kapsejlads"
   },
   {
+   "key": "hallberg-rassy-44-mk-ii-se-50-minutters-film-fra-den-svenske-skaergaard",
+   "source": "Minbåd.dk",
+   "date": "2026-12-10",
+   "title": "Hallberg-Rassy 44 Mk II – se 50 minutters film fra den svenske skærgård",
+   "url": "https://minbaad.dk/nyhed/archive/2026/10/december/article/hallberg-rassy-44-mk-ii-se-50-minutters-film-fra-den-svenske-skaergaard/",
+   "img": "https://minbaad.dk/fileadmin/_processed_/1/1/csm_Hallberg-Rassy44MkIIsailing696ABylund_42ba99fe5d_fc7e7179cb.jpg",
+   "cat": "Udstyr & både"
+  },
+  {
    "key": "husky-r7-med-200-hk-mercury-raa-alubaad-med-fart-og-komfort",
    "source": "Minbåd.dk",
    "date": "2026-12-10",
    "title": "Husky R7 med 200 hk Mercury: Rå alubåd med fart og komfort",
    "url": "https://minbaad.dk/nyhed/archive/2026/10/december/article/husky-r7-med-200-hk-mercury-raa-alubaad-med-fart-og-komfort/",
    "img": "https://minbaad.dk/fileadmin/_processed_/8/c/csm_r7-3_fa52b31e29.jpg",
-   "cat": "Udstyr & både"
-  },
-  {
-   "key": "hallberg-rassy-44-mk-ii-se-50-minutters-film-fra-den-svenske-skaergaard",
-   "source": "Minbåd.dk",
-   "date": "2026-12-10",
-   "title": "Hallberg-Rassy 44 Mk II – se 50 minutters film fra den svenske skærgård",
-   "url": "https://minbaad.dk/nyhed/archive/2026/10/december/article/hallberg-rassy-44-mk-ii-se-50-minutters-film-fra-den-svenske-skaergaard/",
-   "img": "https://minbaad.dk/fileadmin/_processed_/1/1/csm_Hallberg-Rassy44MkIIsailing696ABylund_42ba99fe5d_2d65ea2d8d.jpg",
    "cat": "Udstyr & både"
   },
   {
@@ -431,22 +440,22 @@
    "cat": "Jubilæum / priser"
   },
   {
-   "key": "masteloes-svensk-solosejler-faar-diesel-fra-tankskib-naermer-sig-durban",
-   "source": "Minbåd.dk",
-   "date": "2026-12-09",
-   "title": "Masteløs svensk solosejler får diesel fra tankskib – nærmer sig Durban",
-   "url": "https://minbaad.dk/nyhed/archive/2026/09/december/article/masteloes-svensk-solosejler-faar-diesel-fra-tankskib-naermer-sig-durban/",
-   "img": "https://minbaad.dk/fileadmin/_processed_/a/e/csm_jury_f-e29d-4ebe-8f99-77947a51e393-jpg_031f0e5124.jpg",
-   "cat": "Kapsejlads",
-   "tjek": "2026-12-16"
-  },
-  {
    "key": "rasmus-taatoe-roeg-over-bord-i-rio-men-danmark-foerer-nu-gruppe-ved-nations-vm",
    "source": "Minbåd.dk",
    "date": "2026-12-09",
    "title": "Rasmus Taatø røg over bord i Rio men Danmark fører nu gruppe ved Nations-VM",
    "url": "https://minbaad.dk/nyhed/archive/2026/09/december/article/rasmus-taatoe-roeg-over-bord-i-rio-men-danmark-foerer-nu-gruppe-ved-nations-vm/",
    "img": "https://minbaad.dk/fileadmin/_processed_/f/4/csm_SSL_Gold_Cup__c__Martina_g_Orsini-6203_6387f1c170.jpg",
+   "cat": "Kapsejlads",
+   "tjek": "2026-12-16"
+  },
+  {
+   "key": "masteloes-svensk-solosejler-faar-diesel-fra-tankskib-naermer-sig-durban",
+   "source": "Minbåd.dk",
+   "date": "2026-12-09",
+   "title": "Masteløs svensk solosejler får diesel fra tankskib – nærmer sig Durban",
+   "url": "https://minbaad.dk/nyhed/archive/2026/09/december/article/masteloes-svensk-solosejler-faar-diesel-fra-tankskib-naermer-sig-durban/",
+   "img": "https://minbaad.dk/fileadmin/_processed_/a/e/csm_jury_f-e29d-4ebe-8f99-77947a51e393-jpg_2579cc46c1.jpg",
    "cat": "Kapsejlads",
    "tjek": "2026-12-16"
   },
@@ -1269,7 +1278,8 @@
    "title": "Test: Yamarin Aura Cabin med 700 hk – 44 knob var rigeligt",
    "url": "https://motorbaadsnyt.dk/nyhed/archive/2026/26/november/article/test-yamarin-aura-cabin-med-700-hk-44-knob-var-rigeligt/",
    "img": "https://motorbaadsnyt.dk/fileadmin/_processed_/1/7/csm_ya__ou26D_40e7177b60.jpg",
-   "cat": "Udstyr & både"
+   "cat": "Udstyr & både",
+   "tjek": "2026-12-16"
   },
   {
    "key": "baadmagasinet-34585",
@@ -2876,16 +2886,6 @@
    "img": "https://minbaad.dk/fileadmin/_processed_/5/e/csm_STOETTE_4b92-930e-91ac39d91efc_0f21b27e87.png",
    "cat": "Udstyr & både",
    "tjek": "2026-11-10"
-  },
-  {
-   "key": "baadmagasinet-34528",
-   "source": "Bådmagasinet",
-   "date": "2026-10-30",
-   "title": "Route du Rhum: 115 solosejlere er klar – link til live fra starten søndag",
-   "url": "https://www.baadmagasinet.dk/nyheder/kapsejlads-2/34528-115-solosejlere-klar-til-route-du-rhum-live-fra-starten-pa-sondag",
-   "img": "https://www.baadmagasinet.dk/images/-----oktober26/route_2.jpg",
-   "cat": "Kapsejlads",
-   "tjek": "2026-11-06"
   }
  ]
 }
