@@ -1,10 +1,19 @@
 {
- "generated": "2026-12-18T00:38:27+00:00",
- "count": 1332,
+ "generated": "2026-12-18T05:57:58+00:00",
+ "count": 1333,
  "arkiv": "news-arkiv.json",
- "arkiv_antal": 1032,
+ "arkiv_antal": 1033,
  "errors": [],
  "items": [
+  {
+   "key": "baadmagasinet-34634",
+   "source": "Bådmagasinet",
+   "date": "2026-12-18",
+   "title": "Tidlig julegave: 3,7 millioner til udvikling af danske lystbådehavne",
+   "url": "https://www.baadmagasinet.dk/nyheder/tema/havne/34634-tidlig-julegave-3-7-millioner-til-udvikling-af-danske-lystbadehavne",
+   "img": "https://www.baadmagasinet.dk/images/-----december26/edited-photo_3.jpg",
+   "cat": "Foreninger"
+  },
   {
    "key": "fire-100-fods-maxibaade-klar-til-sydney-hobart-tom-slingsby-goer-comeback-i-rekordbaaden",
    "source": "Minbåd.dk",
@@ -942,7 +951,8 @@
    "title": "Havnefoged søges til Marina Fredericia",
    "url": "https://flidhavne.dk/havnefoged-soeges-til-marina-fredericia/",
    "img": "https://flidhavne.dk/wp-content/uploads/2026/12/Marina-Fredericia.jpg",
-   "cat": "Havneliv"
+   "cat": "Havneliv",
+   "tjek": "2026-12-18"
   },
   {
    "key": "havnechef-til-boennerup-havn",
@@ -2878,15 +2888,6 @@
    "url": "https://minbaad.dk/nyhed/archive/2026/31/october/article/ultim-trimaraner-kan-naa-40-knob-i-route-du-rhum-i-usaedvanlig-nordlig-rute/",
    "img": "https://minbaad.dk/fileadmin/_processed_/b/d/csm_ruh_9_Stichelbaut_Gitana_190828-2_7ca375475b.jpg",
    "cat": "Kapsejlads"
-  },
-  {
-   "key": "test-poca-600-mk4-klarer-baade-to-tons-fisk-og-53-knob",
-   "source": "Motorbådsnyt",
-   "date": "2026-10-31",
-   "title": "Test: Poca 600 MK4 klarer både to tons fisk og 53 knob",
-   "url": "https://motorbaadsnyt.dk/nyhed/archive/2026/31/october/article/test-poca-600-mk4-klarer-baade-to-tons-fisk-og-53-knob/",
-   "img": "https://motorbaadsnyt.dk/fileadmin/_processed_/1/7/csm_p_0260917_101817_ec8d90124d.jpg",
-   "cat": "Udstyr & både"
   }
  ]
 }
