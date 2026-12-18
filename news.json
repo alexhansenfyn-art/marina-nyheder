@@ -1,10 +1,37 @@
 {
- "generated": "2026-12-18T05:57:58+00:00",
- "count": 1333,
+ "generated": "2026-12-18T12:51:02+00:00",
+ "count": 1337,
  "arkiv": "news-arkiv.json",
- "arkiv_antal": 1033,
+ "arkiv_antal": 1037,
  "errors": [],
  "items": [
+  {
+   "key": "shogun-50-i-kulfiber-til-start-i-vegvisir-race-62-baade-tilmeldt-i-nyborg",
+   "source": "Minbåd.dk",
+   "date": "2026-12-18",
+   "title": "Shogun 50 i kulfiber til start i Vegvisir Race – 62 både tilmeldt i Nyborg",
+   "url": "https://minbaad.dk/nyhed/archive/2026/18/december/article/shogun-50-i-kulfiber-til-start-i-vegvisir-race-62-baade-tilmeldt-i-nyborg/",
+   "img": "https://minbaad.dk/fileadmin/_processed_/9/0/csm_vegvis_med_-_2026-12-18T103442.692_543a1f2bcc.jpg",
+   "cat": "Kapsejlads"
+  },
+  {
+   "key": "bavaria-direktoer-oejner-redning-investor-fra-forsvarsindustrien-kan-overtage-vaerftet",
+   "source": "Minbåd.dk",
+   "date": "2026-12-18",
+   "title": "Bavaria-direktør øjner redning – investor fra forsvarsindustrien kan overtage værftet",
+   "url": "https://minbaad.dk/nyhed/archive/2026/18/december/article/bavaria-direktoer-oejner-redning-investor-fra-forsvarsindustrien-kan-overtage-vaerftet/",
+   "img": "https://minbaad.dk/fileadmin/_processed_/7/c/csm_bav_03-Bavaria-02_9ec4469e19.jpg",
+   "cat": "Udstyr & både"
+  },
+  {
+   "key": "nyt-projekt-skal-udvikle-danske-lystbaadehavne-som-baeredygtige-turismedrivere",
+   "source": "FLID Havne",
+   "date": "2026-12-18",
+   "title": "Nyt projekt skal udvikle danske lystbådehavne som bæredygtige turismedrivere",
+   "url": "https://flidhavne.dk/nyt-projekt-skal-udvikle-danske-lystbaadehavne-som-baeredygtige-turismedrivere/",
+   "img": "https://flidhavne.dk/wp-content/uploads/2026/12/Forsideforslag-6-scaled.jpg",
+   "cat": "Havneliv"
+  },
   {
    "key": "baadmagasinet-34634",
    "source": "Bådmagasinet",
@@ -15,13 +42,13 @@
    "cat": "Foreninger"
   },
   {
-   "key": "fire-100-fods-maxibaade-klar-til-sydney-hobart-tom-slingsby-goer-comeback-i-rekordbaaden",
-   "source": "Minbåd.dk",
-   "date": "2026-12-17",
-   "title": "Fire 100-fods maxibåde klar til Sydney Hobart – Tom Slingsby gør comeback i rekordbåden",
-   "url": "https://minbaad.dk/nyhed/archive/2026/17/december/article/fire-100-fods-maxibaade-klar-til-sydney-hobart-tom-slingsby-goer-comeback-i-rekordbaaden/",
-   "img": "https://minbaad.dk/fileadmin/_processed_/f/0/csm_syho_2412cb_26010139_62108c7be4.jpg",
-   "cat": "Kapsejlads"
+   "key": "baadmagasinet-34635",
+   "source": "Bådmagasinet",
+   "date": "2026-12-18",
+   "title": "Gammelt håndværk sikrer Aalborgs over 100 år gamle sejlskib LOA",
+   "url": "https://www.baadmagasinet.dk/nyheder/kortnyt/34635-gammelt-handvaerk-sikrer-aalborgs-over-100-ar-gamle-sejlskib-loa",
+   "img": "https://www.baadmagasinet.dk/images/-----december26/loa_aalborg.jpeg",
+   "cat": "Kultur & folk"
   },
   {
    "key": "saadan-vinterkonserverer-du-din-paahaengsmotor-undgaa-dyre-skader",
@@ -31,6 +58,15 @@
    "url": "https://motorbaadsnyt.dk/nyhed/archive/2026/17/december/article/saadan-vinterkonserverer-du-din-paahaengsmotor-undgaa-dyre-skader/",
    "img": "https://minbaad.dk/fileadmin/_processed_/5/0/csm_2bOikt6ZrQ4k2OG4zh_t5IjUZqfhoLlLbBlVDU7F0uqQSEdJR0ceu8hGnRSp9JF_77f2813600.jpg",
    "cat": "Udstyr & både"
+  },
+  {
+   "key": "fire-100-fods-maxibaade-klar-til-sydney-hobart-tom-slingsby-goer-comeback-i-rekordbaaden",
+   "source": "Minbåd.dk",
+   "date": "2026-12-17",
+   "title": "Fire 100-fods maxibåde klar til Sydney Hobart – Tom Slingsby gør comeback i rekordbåden",
+   "url": "https://minbaad.dk/nyhed/archive/2026/17/december/article/fire-100-fods-maxibaade-klar-til-sydney-hobart-tom-slingsby-goer-comeback-i-rekordbaaden/",
+   "img": "https://minbaad.dk/fileadmin/_processed_/f/0/csm_syho_2412cb_26010139_62108c7be4.jpg",
+   "cat": "Kapsejlads"
   },
   {
    "key": "the-ocean-race-fire-sejlere-paa-14000-soemil-nonstop-sejlads-fra-spanien-til-new-zealand",
@@ -47,7 +83,7 @@
    "date": "2026-12-17",
    "title": "Columbus Marine fortsætter støtten til Sejlsportsligaen og dansk klubsejlads",
    "url": "https://minbaad.dk/nyhed/archive/2026/17/december/article/columbus-marine-fortsaetter-stoetten-til-sejlsportsligaen-og-dansk-klubsejlads/",
-   "img": "https://minbaad.dk/fileadmin/_processed_/6/2/csm_columbus_marine_0261118_141930_168ae11154.jpg",
+   "img": "https://minbaad.dk/fileadmin/_processed_/6/2/csm_columbus_marine_0261118_141930_fd6675d64c.jpg",
    "cat": "Foreninger"
   },
   {
@@ -183,7 +219,7 @@
    "date": "2026-12-15",
    "title": "Alle 13 sejlere får genvalg på landsholdet – nu jagtes OL-billetter til Los Angeles",
    "url": "https://minbaad.dk/nyhed/archive/2026/15/december/article/alle-13-sejlere-faar-genvalg-paa-landsholdet-nu-jagtes-ol-billetter-til-los-angeles/",
-   "img": "https://minbaad.dk/fileadmin/_processed_/6/8/csm_rindom_unnamed_-_2026-12-15T104916.874_43a5992c2f.jpg",
+   "img": "https://minbaad.dk/fileadmin/_processed_/6/8/csm_rindom_unnamed_-_2026-12-15T104916.874_30cc3c8455.jpg",
    "cat": "Kapsejlads"
   },
   {
@@ -192,7 +228,7 @@
    "date": "2026-12-15",
    "title": "Danske sejltalenter i kamp mod verdenseliten ved U-VM i Portugal",
    "url": "https://minbaad.dk/nyhed/archive/2026/15/december/article/danske-sejltalenter-i-kamp-mod-verdenseliten-ved-u-vm-i-portugal/",
-   "img": "https://minbaad.dk/fileadmin/_processed_/0/d/csm_unge_-_2026-12-15T075837.127_34928a6f18.jpg",
+   "img": "https://minbaad.dk/fileadmin/_processed_/0/d/csm_unge_-_2026-12-15T075837.127_5881695f4a.jpg",
    "cat": "Kapsejlads"
   },
   {
@@ -260,12 +296,21 @@
    "cat": "Udstyr & både"
   },
   {
+   "key": "maa-baaden-ligge-i-vandet-hele-vinteren-pantaenius-svarer-paa-sejlernes-bekymringer",
+   "source": "Minbåd.dk",
+   "date": "2026-12-14",
+   "title": "Må båden ligge i vandet hele vinteren? Pantaenius svarer på sejlernes bekymringer",
+   "url": "https://minbaad.dk/nyhed/archive/2026/14/december/article/maa-baaden-ligge-i-vandet-hele-vinteren-pantaenius-svarer-paa-sejlernes-bekymringer/",
+   "img": "https://minbaad.dk/fileadmin/_processed_/d/6/csm_kertminde_is_IMsssG_20260203_155221_8c3e31191a.jpg",
+   "cat": "Regler & takster"
+  },
+  {
    "key": "spanien-vinder-ssl-vm-mens-danske-gps-ure-kostede-semifinalen-det-var-selvmaal-siger-radich",
    "source": "Minbåd.dk",
    "date": "2026-12-14",
    "title": "Spanien vinder SSL VM mens danske GPS-ure kostede semifinalen - Det var selvmål, siger Radich",
    "url": "https://minbaad.dk/nyhed/archive/2026/14/december/article/spanien-vinder-ssl-vm-mens-danske-gps-ure-kostede-semifinalen-det-var-selvmaal-siger-radich/",
-   "img": "https://minbaad.dk/fileadmin/_processed_/9/0/csm_ss_958153770_18657841546049615_1389554610818200247_n_5335281db0.jpg",
+   "img": "https://minbaad.dk/fileadmin/_processed_/9/0/csm_ss_958153770_18657841546049615_1389554610818200247_n_c8f235b263.jpg",
    "cat": "Kapsejlads"
   },
   {
@@ -274,17 +319,8 @@
    "date": "2026-12-14",
    "title": "Sponsorindhold: Live casino spil i havnen: Forbindelse og spilleregler",
    "url": "https://minbaad.dk/nyhed/archive/2026/14/december/article/sponsorindhold-live-casino-spil-i-havnen-forbindelse-og-spilleregler/",
-   "img": "https://minbaad.dk/fileadmin/_processed_/7/e/csm_sp_1206_105103_919df7b6b4.jpg",
+   "img": "https://minbaad.dk/fileadmin/_processed_/7/e/csm_sp_1206_105103_29295d7124.jpg",
    "cat": "Andet"
-  },
-  {
-   "key": "maa-baaden-ligge-i-vandet-hele-vinteren-pantaenius-svarer-paa-sejlernes-bekymringer",
-   "source": "Minbåd.dk",
-   "date": "2026-12-14",
-   "title": "Må båden ligge i vandet hele vinteren? Pantaenius svarer på sejlernes bekymringer",
-   "url": "https://minbaad.dk/nyhed/archive/2026/14/december/article/maa-baaden-ligge-i-vandet-hele-vinteren-pantaenius-svarer-paa-sejlernes-bekymringer/",
-   "img": "https://minbaad.dk/fileadmin/_processed_/d/6/csm_kertminde_is_IMsssG_20260203_155221_8c3e31191a.jpg",
-   "cat": "Regler & takster"
   },
   {
    "key": "det-foeltes-som-et-biluheld-foerende-solosejler-ramt-af-voldsom-boelge-i-sydhavet",
@@ -423,16 +459,6 @@
    "tjek": "2026-12-18"
   },
   {
-   "key": "test-ukrainsk-grand-d600-overrasker-med-masser-af-koereglaede-med-blot-100-hk",
-   "source": "Minbåd.dk",
-   "date": "2026-12-11",
-   "title": "Test: Ukrainsk Grand D600 overrasker med masser af køreglæde med blot 100 hk",
-   "url": "https://minbaad.dk/nyhed/archive/2026/11/december/article/test-ukrainsk-grand-d600-overrasker-med-masser-af-koereglaede-med-blot-100-hk/",
-   "img": "https://minbaad.dk/fileadmin/_processed_/8/1/csm_a_IMG_20261021_114825_c394ce3fa6.jpg",
-   "cat": "Udstyr & både",
-   "tjek": "2026-12-18"
-  },
-  {
    "key": "verdens-mest-vindende-ol-sejler-sir-ben-ainslie-vender-tilbage-som-skipper-og-rorsmand-paa-den-britiske-ac75e",
    "source": "Minbåd.dk",
    "date": "2026-12-11",
@@ -440,6 +466,16 @@
    "url": "https://minbaad.dk/nyhed/archive/2026/11/december/article/verdens-mest-vindende-ol-sejler-sir-ben-ainslie-vender-tilbage-som-skipper-og-rorsmand-paa-den-britiske-ac75e/",
    "img": "https://minbaad.dk/fileadmin/_processed_/c/e/csm_Ben-Ainslie-infront-of-GB1_s-Race-Boat-_RB4__20261208_ASG03111_45be106bd0.jpg",
    "cat": "Kapsejlads",
+   "tjek": "2026-12-18"
+  },
+  {
+   "key": "test-ukrainsk-grand-d600-overrasker-med-masser-af-koereglaede-med-blot-100-hk",
+   "source": "Motorbådsnyt",
+   "date": "2026-12-11",
+   "title": "Test: Ukrainsk Grand D600 overrasker med masser af køreglæde med blot 100 hk",
+   "url": "https://motorbaadsnyt.dk/nyhed/archive/2026/11/december/article/test-ukrainsk-grand-d600-overrasker-med-masser-af-koereglaede-med-blot-100-hk/",
+   "img": "https://motorbaadsnyt.dk/fileadmin/_processed_/8/1/csm_a_IMG_20261021_114825_659bd13c6d.jpg",
+   "cat": "Udstyr & både",
    "tjek": "2026-12-18"
   },
   {
@@ -468,7 +504,7 @@
    "date": "2026-12-10",
    "title": "Hallberg-Rassy 44 Mk II – se 50 minutters film fra den svenske skærgård",
    "url": "https://minbaad.dk/nyhed/archive/2026/10/december/article/hallberg-rassy-44-mk-ii-se-50-minutters-film-fra-den-svenske-skaergaard/",
-   "img": "https://minbaad.dk/fileadmin/_processed_/1/1/csm_Hallberg-Rassy44MkIIsailing696ABylund_42ba99fe5d_2d65ea2d8d.jpg",
+   "img": "https://minbaad.dk/fileadmin/_processed_/1/1/csm_Hallberg-Rassy44MkIIsailing696ABylund_42ba99fe5d_8cf0babcf3.jpg",
    "cat": "Udstyr & både",
    "tjek": "2026-12-18"
   },
@@ -488,7 +524,7 @@
    "date": "2026-12-10",
    "title": "Husky R7 med 200 hk Mercury: Rå alubåd med fart og komfort",
    "url": "https://motorbaadsnyt.dk/nyhed/archive/2026/10/december/article/husky-r7-med-200-hk-mercury-raa-alubaad-med-fart-og-komfort/",
-   "img": "https://motorbaadsnyt.dk/fileadmin/_processed_/8/c/csm_r7-3_90bbdcfb43.jpg",
+   "img": "https://motorbaadsnyt.dk/fileadmin/_processed_/8/c/csm_r7-3_7879c7c5a2.jpg",
    "cat": "Udstyr & både",
    "tjek": "2026-12-18"
   },
@@ -528,7 +564,7 @@
    "date": "2026-12-09",
    "title": "Rasmus Taatø røg over bord i Rio men Danmark fører nu gruppe ved Nations-VM",
    "url": "https://minbaad.dk/nyhed/archive/2026/09/december/article/rasmus-taatoe-roeg-over-bord-i-rio-men-danmark-foerer-nu-gruppe-ved-nations-vm/",
-   "img": "https://minbaad.dk/fileadmin/_processed_/f/4/csm_SSL_Gold_Cup__c__Martina_g_Orsini-6203_680c625116.jpg",
+   "img": "https://minbaad.dk/fileadmin/_processed_/f/4/csm_SSL_Gold_Cup__c__Martina_g_Orsini-6203_6387f1c170.jpg",
    "cat": "Kapsejlads",
    "tjek": "2026-12-18"
   },
@@ -558,7 +594,7 @@
    "date": "2026-12-09",
    "title": "Danish Dynamite hentede 200 meter på briter og vandt med ét sekund i Rio",
    "url": "https://minbaad.dk/nyhed/archive/2026/09/december/article/danish-dynamite-hentede-200-meter-paa-briter-og-vandt-med-et-sekund-i-rio/",
-   "img": "https://minbaad.dk/fileadmin/_processed_/9/5/csm_ssk_tio2b5b5f8-1631-693d-888d-7130de44efa7_c6191c3383.jpg",
+   "img": "https://minbaad.dk/fileadmin/_processed_/9/5/csm_ssk_tio2b5b5f8-1631-693d-888d-7130de44efa7_b3fbfb53de.jpg",
    "cat": "Kapsejlads",
    "tjek": "2026-12-18"
   },
@@ -608,7 +644,7 @@
    "date": "2026-12-08",
    "title": "Jeppe Borch før dagens sejlads i Rio: – Vi er underdogs",
    "url": "https://minbaad.dk/nyhed/archive/2026/08/december/article/jeppe-borch-foer-dagens-sejlads-i-rio-vi-er-underdogs/",
-   "img": "https://minbaad.dk/fileadmin/_processed_/1/0/csm_SSL_Gold_Cup_07-12-2026_Affonso_Dalle_Low-78_07dc3a5161.jpg",
+   "img": "https://minbaad.dk/fileadmin/_processed_/1/0/csm_SSL_Gold_Cup_07-12-2026_Affonso_Dalle_Low-78_4509bd7720.jpg",
    "cat": "Kapsejlads",
    "tjek": "2026-12-18"
   },
@@ -618,7 +654,7 @@
    "date": "2026-12-08",
    "title": "Norske Mara har været tre måneder alene på havet – trak sig fra Golden Globe",
    "url": "https://minbaad.dk/nyhed/archive/2026/08/december/article/35-aarige-norske-mara-har-vaeret-tre-maaneder-alene-paa-havet-trak-sig-fra-golden-globe/",
-   "img": "https://minbaad.dk/fileadmin/_processed_/8/f/csm_golden_straf_667930441395919_5044874238096062592_n_28d8c5d1db.jpg",
+   "img": "https://minbaad.dk/fileadmin/_processed_/8/f/csm_golden_straf_667930441395919_5044874238096062592_n_a3a9dbf7f7.jpg",
    "cat": "Tursejlads",
    "tjek": "2026-12-18"
   },
@@ -669,7 +705,7 @@
    "date": "2026-12-07",
    "title": "Dansk tredjeplads i Rio – spilerproblemer kostede for Borch og Radich",
    "url": "https://minbaad.dk/nyhed/archive/2026/07/december/article/dansk-tredjeplads-i-rio-spilerproblemer-kostede-for-borch-og-radich/",
-   "img": "https://minbaad.dk/fileadmin/_processed_/3/c/csm_ssss_1200_ssdvadf_0914d999a9.jpg",
+   "img": "https://minbaad.dk/fileadmin/_processed_/3/c/csm_ssss_1200_ssdvadf_d86daae941.jpg",
    "cat": "Kapsejlads",
    "tjek": "2026-12-18"
   },
@@ -694,16 +730,6 @@
    "tjek": "2026-12-18"
   },
   {
-   "key": "fortress-og-guardian-lav-vaegt-baaden-holder-position",
-   "source": "Minbåd.dk",
-   "date": "2026-12-07",
-   "title": "Fortress og Guardian – selv lav vægt holder bådens position",
-   "url": "https://minbaad.dk/nyhed/archive/2026/07/december/article/fortress-og-guardian-lav-vaegt-baaden-holder-position/",
-   "img": "https://minbaad.dk/fileadmin/_processed_/d/2/csm_anker09d711504906853294-PLASTIMO_39204-39206_HD_pdt_e126b5ddc6.jpg",
-   "cat": "Udstyr & både",
-   "tjek": "2026-12-18"
-  },
-  {
    "key": "minn-kota-samler-fiskebaadens-elektronik-og-motorstyring-i-et-smart-system",
    "source": "Motorbådsnyt",
    "date": "2026-12-07",
@@ -721,6 +747,16 @@
    "url": "https://www.baadmagasinet.dk/nyheder/kortnyt/34613-de-sma-protestbade-gar-digitalt-dansk-dommer-star-bag",
    "img": "https://www.baadmagasinet.dk/images/-----december26/protest_online.png",
    "cat": "Kapsejlads",
+   "tjek": "2026-12-18"
+  },
+  {
+   "key": "fortress-og-guardian-lav-vaegt-baaden-holder-position",
+   "source": "Minbåd.dk",
+   "date": "2026-12-07",
+   "title": "Fortress og Guardian – selv lav vægt holder bådens position",
+   "url": "https://minbaad.dk/nyhed/archive/2026/07/december/article/fortress-og-guardian-lav-vaegt-baaden-holder-position/",
+   "img": "https://minbaad.dk/fileadmin/_processed_/d/2/csm_anker09d711504906853294-PLASTIMO_39204-39206_HD_pdt_e126b5ddc6.jpg",
+   "cat": "Udstyr & både",
    "tjek": "2026-12-18"
   },
   {
@@ -749,8 +785,8 @@
    "date": "2026-12-06",
    "title": "Trimaran bjærget ud for Irland efter fire uger i Atlanterhavet",
    "url": "https://minbaad.dk/nyhed/archive/2026/06/december/article/trimaran-bjaerget-ud-for-irland-efter-fire-uger-i-atlanterhavet/",
-   "img": "https://minbaad.dk/fileadmin/_processed_/9/f/csm_joyon-rland_2fe210846b.png",
    "cat": "Kapsejlads",
+   "img": "https://minbaad.dk/fileadmin/_processed_/9/f/csm_joyon-rland_2fe210846b.png",
    "tjek": "2026-12-18"
   },
   {
@@ -874,16 +910,6 @@
    "tjek": "2026-12-11"
   },
   {
-   "key": "verdensberoemt-baaddesigner-manuard-sejlede-sin-egen-konstruktion-solo-rundt-om-fyn",
-   "source": "Minbåd.dk",
-   "date": "2026-12-03",
-   "title": "Verdensberømt båddesigner Manuard sejlede sin egen konstruktion solo rundt om Fyn",
-   "url": "https://minbaad.dk/nyhed/archive/2026/03/december/article/verdensberoemt-baaddesigner-manuard-sejlede-sin-egen-konstruktion-solo-rundt-om-fyn/",
-   "cat": "Kapsejlads",
-   "img": "https://minbaad.dk/fileadmin/_processed_/7/f/csm_sam_814575373_10165353154155330_500248073360791727_n_8ec65aa44b.jpg",
-   "tjek": "2026-12-18"
-  },
-  {
    "key": "cranchi-a48-gaar-all-in-med-3-x-600-hk-paa-haekken",
    "source": "Motorbådsnyt",
    "date": "2026-12-03",
@@ -902,6 +928,16 @@
    "url": "https://marinaguide.dk/nyhed/oeer-havn-vandt-titlen-aarets-havn-2026",
    "img": "https://marinaguide.dk/fileadmin/_processed_/7/5/csm_oeerhavnluftfoto_90be703fb6.jpg",
    "cat": "Jubilæum / priser",
+   "tjek": "2026-12-18"
+  },
+  {
+   "key": "verdensberoemt-baaddesigner-manuard-sejlede-sin-egen-konstruktion-solo-rundt-om-fyn",
+   "source": "Minbåd.dk",
+   "date": "2026-12-03",
+   "title": "Verdensberømt båddesigner Manuard sejlede sin egen konstruktion solo rundt om Fyn",
+   "url": "https://minbaad.dk/nyhed/archive/2026/03/december/article/verdensberoemt-baaddesigner-manuard-sejlede-sin-egen-konstruktion-solo-rundt-om-fyn/",
+   "cat": "Kapsejlads",
+   "img": "https://minbaad.dk/fileadmin/_processed_/7/f/csm_sam_814575373_10165353154155330_500248073360791727_n_8ec65aa44b.jpg",
    "tjek": "2026-12-18"
   },
   {
@@ -961,7 +997,8 @@
    "title": "Havnechef til Bønnerup Havn",
    "url": "https://flidhavne.dk/havnechef-til-boennerup-havn/",
    "img": "https://flidhavne.dk/wp-content/uploads/2026/12/Boennerup-Havn.jpg",
-   "cat": "Havneliv"
+   "cat": "Havneliv",
+   "tjek": "2026-12-18"
   },
   {
    "key": "paer-nyman-sejler-mod-durban-med-noedrig-af-to-spilerbomme",
@@ -1029,8 +1066,9 @@
    "date": "2026-12-01",
    "title": "Europas bedste motorbåde kåret i Berlin – Sirena og Marex blandt BOB-vinderne",
    "url": "https://motorbaadsnyt.dk/nyhed/archive/2026/01/december/article/europas-bedste-motorbaade-kaaret-i-berlin-sirena-og-marex-blandt-bob-vinderne/",
-   "img": "https://motorbaadsnyt.dk/fileadmin/_processed_/0/c/csm_bob_L5_6743_8e2ccfdf94.jpg",
-   "cat": "Udstyr & både"
+   "img": "https://motorbaadsnyt.dk/fileadmin/_processed_/0/c/csm_bob_L5_6743_71fbea6762.jpg",
+   "cat": "Udstyr & både",
+   "tjek": "2026-12-18"
   },
   {
    "key": "morten-har-hjulpet-sejlere-med-master-og-rig-i-40-aar-hos-john-mast",
@@ -1099,7 +1137,8 @@
    "title": "Hent præsentationerne fra Efterårsseminar og workshops 24. og 25. nov. 2026",
    "url": "https://flidhavne.dk/hent-praesentationerne-fra-efteraarsseminar-og-workshops-2026/",
    "img": "https://flidhavne.dk/wp-content/uploads/2026/11/Workshop-AI-Foto-Merete-Ettrup.jpg",
-   "cat": "Havneliv"
+   "cat": "Havneliv",
+   "tjek": "2026-12-18"
   },
   {
    "key": "dansksejlunion.dk/nyheder/2026/aarets-havn-2026-er-fundet",
@@ -1780,7 +1819,7 @@
    "date": "2026-11-18",
    "title": "ShipShape overtager Viknes-forhandlingen i Danmark, Grønland og på Færøerne",
    "url": "https://motorbaadsnyt.dk/nyhed/archive/2026/18/november/article/shipshape-overtager-viknes-forhandlingen-i-danmark-groenland-og-paa-faeroeerne/",
-   "img": "https://motorbaadsnyt.dk/fileadmin/_processed_/a/7/csm_V10_-_nominasjoner_og_priser_V2_-_26_5a64284fb1.jpg",
+   "img": "https://motorbaadsnyt.dk/fileadmin/_processed_/a/7/csm_V10_-_nominasjoner_og_priser_V2_-_26_e4ed3ebbe1.jpg",
    "cat": "Udstyr & både"
   },
   {
@@ -1876,7 +1915,7 @@
    "date": "2026-11-17",
    "title": "Jobe Gravix gør det lettere at lære at foile bag en motorbåd",
    "url": "https://motorbaadsnyt.dk/nyhed/archive/2026/17/november/article/jobe-gravix-goer-det-lettere-at-laere-at-foile-bag-en-motorbaad/",
-   "img": "https://motorbaadsnyt.dk/fileadmin/_processed_/c/f/csm_foil_jO4UmxeCyCG7SM57kl8FmgRCed82lQtXS1fhAwLHjCvfO3nof9Pk5sAXNeFmpVGiZCMSdKqxuUMUg4pZVmr7rAR_pF56MV_cQSSRDeXbEeRVawbVx7HuoS65VBi1N2229029tqA-XWMf_d_xVGCqTUgnXUfSQMxH6312zuibmahxxfPy1Aj_cecd448dc5.jpg",
+   "img": "https://motorbaadsnyt.dk/fileadmin/_processed_/c/f/csm_foil_jO4UmxeCyCG7SM57kl8FmgRCed82lQtXS1fhAwLHjCvfO3nof9Pk5sAXNeFmpVGiZCMSdKqxuUMUg4pZVmr7rAR_pF56MV_cQSSRDeXbEeRVawbVx7HuoS65VBi1N2229029tqA-XWMf_d_xVGCqTUgnXUfSQMxH6312zuibmahxxfPy1Aj_7ae8f68bab.jpg",
    "cat": "Udstyr & både"
   },
   {
@@ -2366,7 +2405,7 @@
    "date": "2026-11-09",
    "title": "Ægtepar lever af æbler og fisk fra lille jolle på Fejø – bruger kun 2.700 kr. om måneden",
    "url": "https://motorbaadsnyt.dk/nyhed/archive/2026/09/november/article/aegtepar-lever-af-aebler-og-fisk-fra-lille-jolle-paa-fejoe-bruger-kun-2700-kr-om-maaneden/",
-   "img": "https://motorbaadsnyt.dk/fileadmin/_processed_/5/7/csm_map_joe_696e17ccbf.jpg",
+   "img": "https://motorbaadsnyt.dk/fileadmin/_processed_/5/7/csm_map_joe_bf378b66de.jpg",
    "cat": "Kultur & folk"
   },
   {
@@ -2460,7 +2499,7 @@
    "date": "2026-11-06",
    "title": "Ny Sargo 32 får mere plads og kan nøjes med én motor",
    "url": "https://motorbaadsnyt.dk/nyhed/archive/2026/06/november/article/ny-sargo-32-faar-mere-plads-og-kan-noejes-med-en-motor/",
-   "img": "https://motorbaadsnyt.dk/fileadmin/_processed_/d/f/csm_sargo32-crop_a1726d8a82.jpg",
+   "img": "https://motorbaadsnyt.dk/fileadmin/_processed_/d/f/csm_sargo32-crop_66bdcf4380.jpg",
    "cat": "Udstyr & både"
   },
   {
@@ -2772,7 +2811,7 @@
    "date": "2026-11-02",
    "title": "Derfor kan en mindre batteribank være nok med litium",
    "url": "https://motorbaadsnyt.dk/nyhed/archive/2026/02/november/article/derfor-kan-en-mindre-batteribank-vaere-nok-med-litium/",
-   "img": "https://motorbaadsnyt.dk/fileadmin/_processed_/5/7/csm_lit_WWp2GobOHwOLel_e287aa62be.jpg",
+   "img": "https://motorbaadsnyt.dk/fileadmin/_processed_/5/7/csm_lit_WWp2GobOHwOLel_4be2ebeaf9.jpg",
    "cat": "Udstyr & både"
   },
   {
@@ -2839,7 +2878,7 @@
    "date": "2026-11-01",
    "title": "Regal LX2 med 250 hk V6-motor: Amerikansk luksus",
    "url": "https://motorbaadsnyt.dk/nyhed/archive/2026/01/november/article/regal-lx2-med-250-hk-v6-motor-amerikansk-luksus/",
-   "img": "https://motorbaadsnyt.dk/fileadmin/_processed_/4/4/csm_rega2000000001_2342f00252.jpg",
+   "img": "https://motorbaadsnyt.dk/fileadmin/_processed_/4/4/csm_rega2000000001_adc5b92365.jpg",
    "cat": "Udstyr & både"
   },
   {
@@ -2850,44 +2889,6 @@
    "url": "https://minbaad.dk/nyhed/archive/2026/01/november/article/kollision-i-route-du-rhum-imoca-sejlede-ind-i-trimaran-fransk-solosejler-soeger-havn/",
    "cat": "Kapsejlads",
    "img": "https://minbaad.dk/fileadmin/_processed_/d/4/csm_violtee_4_09_arrivee_1000_race_qaptur33_85f16fd2b9.jpeg"
-  },
-  {
-   "key": "tysker-fik-en-flyvende-start-i-route-du-rhum-normale-passatvinde-er-stort-set-er-forsvundet",
-   "source": "Minbåd.dk",
-   "date": "2026-11-01",
-   "title": "Tysker fik en flyvende start i Route du Rhum - normale passatvinde er stort set er forsvundet",
-   "url": "https://minbaad.dk/nyhed/archive/2026/01/november/article/tysker-fik-en-flyvende-start-i-route-du-rhum-normale-passatvinde-er-stort-set-er-forsvundet/",
-   "cat": "Kapsejlads",
-   "img": "https://minbaad.dk/fileadmin/_processed_/2/a/csm_imoca_61101_Stichelbaut_imoca_151721_b422fa41cc.jpg",
-   "tjek": "2026-11-14"
-  },
-  {
-   "key": "22-imoca-baade-klar-til-rekordfart-i-route-du-rhum-vild-start-venter-i-dag",
-   "source": "Minbåd.dk",
-   "date": "2026-11-01",
-   "title": "22 IMOCA-både klar til rekordfart i Route du Rhum – vild start venter i dag - se live",
-   "url": "https://minbaad.dk/nyhed/archive/2026/01/november/article/22-imoca-baade-klar-til-rekordfart-i-route-du-rhum-vild-start-venter-i-dag/",
-   "cat": "Kapsejlads",
-   "img": "https://minbaad.dk/fileadmin/_processed_/3/1/csm_m_DJI_0051_d0c1de5dd9.jpg",
-   "tjek": "2026-11-13"
-  },
-  {
-   "key": "svensk-aegtepars-motor-driller-paa-vej-til-korsika",
-   "source": "Minbåd.dk",
-   "date": "2026-10-31",
-   "title": "Ungt svensk ægtepars motor driller på vej til Korsika",
-   "url": "https://minbaad.dk/nyhed/archive/2026/31/october/article/svensk-aegtepars-motor-driller-paa-vej-til-korsika/",
-   "img": "https://minbaad.dk/fileadmin/_processed_/d/d/csm_linn_ogb8aa-6695-4a7b-a08d-797ad45a1b8d_8b3c9719c1.jpg",
-   "cat": "Tursejlads"
-  },
-  {
-   "key": "ultim-trimaraner-kan-naa-40-knob-i-route-du-rhum-i-usaedvanlig-nordlig-rute",
-   "source": "Minbåd.dk",
-   "date": "2026-10-31",
-   "title": "Ultim-trimaraner kan nå 40 knob i Route du Rhum i usædvanlig nordlig rute",
-   "url": "https://minbaad.dk/nyhed/archive/2026/31/october/article/ultim-trimaraner-kan-naa-40-knob-i-route-du-rhum-i-usaedvanlig-nordlig-rute/",
-   "img": "https://minbaad.dk/fileadmin/_processed_/b/d/csm_ruh_9_Stichelbaut_Gitana_190828-2_7ca375475b.jpg",
-   "cat": "Kapsejlads"
   }
  ]
 }
