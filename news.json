@@ -1,10 +1,19 @@
 {
- "generated": "2026-12-19T01:20:59+00:00",
- "count": 1339,
+ "generated": "2026-12-19T07:00:48+00:00",
+ "count": 1340,
  "arkiv": "news-arkiv.json",
- "arkiv_antal": 1039,
+ "arkiv_antal": 1040,
  "errors": [],
  "items": [
+  {
+   "key": "baadmagasinet-34638",
+   "source": "Bådmagasinet",
+   "date": "2026-12-19",
+   "title": "Bavaria indgiver insolvensbegæring – investorforhandlinger brudt sammen",
+   "url": "https://www.baadmagasinet.dk/nyheder/branchenyt/34638-bavaria-indgiver-insolvensbegaering-investorforhandlinger-brudt-sammen",
+   "img": "https://www.baadmagasinet.dk/images/-----december26/bav.jpg.png",
+   "cat": "Udstyr & både"
+  },
   {
    "key": "stoerste-swan-nogensinde-er-paa-44-meter-aluminiumsskrog-er-ankommet-til-italien",
    "source": "Minbåd.dk",
@@ -2881,15 +2890,6 @@
    "img": "https://www.baadmagasinet.dk/images/-----nov26/261031_sailingenergy_varkiza_iqfoil_yj_europeans__8222.jpg",
    "cat": "Kapsejlads",
    "tjek": "2026-11-09"
-  },
-  {
-   "key": "fire-spaekhuggere-spottet-ved-skagen-nu-er-de-tilbage",
-   "source": "Minbåd.dk",
-   "date": "2026-11-01",
-   "title": "Fire spækhuggere spottet ved Skagen – nu er de tilbage",
-   "url": "https://minbaad.dk/nyhed/archive/2026/01/november/article/fire-spaekhuggere-spottet-ved-skagen-nu-er-de-tilbage/",
-   "img": "https://minbaad.dk/fileadmin/_processed_/b/b/csm_spaekhugger-angreb_the_ocean_racev_jajo_fbd418e2e0_ab8070d716.jpg",
-   "cat": "Andet"
   }
  ]
 }
