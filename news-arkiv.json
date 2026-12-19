@@ -1,7 +1,37 @@
 {
- "generated": "2026-12-19T07:00:48+00:00",
- "count": 1040,
+ "generated": "2026-12-19T13:16:21+00:00",
+ "count": 1043,
  "items": [
+  {
+   "key": "baadmagasinet-34530",
+   "source": "Bådmagasinet",
+   "date": "2026-11-02",
+   "title": "Stjal klassisk sejlbåd – blev dræbt i skudveksling med politiet! Voldsom video!",
+   "url": "https://www.baadmagasinet.dk/nyheder/kortnyt/34530-stjal-klassisk-hinckley-sejlbad-blev-draebt-i-skudveksling-med-politiet",
+   "img": "https://www.baadmagasinet.dk/images/-----nov26/skud_episode_usa.jpeg",
+   "cat": "Sikkerhed",
+   "tjek": "2026-11-13"
+  },
+  {
+   "key": "baadmagasinet-34532",
+   "source": "Bådmagasinet",
+   "date": "2026-11-02",
+   "title": "100 år - nye æresmedlemmer, og stadig fuld fart på Korsør Sejlklub",
+   "url": "https://www.baadmagasinet.dk/mest-laeste/128-blogs/klubben/34532-100-ar-og-stadig-fuld-fart-pa-korsor-sejlklub",
+   "img": "https://www.baadmagasinet.dk/images/-----nov26/korsoer_100_aar.jpg",
+   "cat": "Jubilæum / priser",
+   "tjek": "2026-11-09"
+  },
+  {
+   "key": "baadmagasinet-34531",
+   "source": "Bådmagasinet",
+   "date": "2026-11-02",
+   "title": "iQFoil UEM: Desværre - ingen danske top-placeringer men masser af erfaring med hjem",
+   "url": "https://www.baadmagasinet.dk/nyheder/kapsejlads-2/99-surf/34531-iqfoil-uem-desvaerre-ingen-danske-top-placeringer-men-masser-af-erfaring-med-hjem",
+   "img": "https://www.baadmagasinet.dk/images/-----nov26/261031_sailingenergy_varkiza_iqfoil_yj_europeans__8222.jpg",
+   "cat": "Kapsejlads",
+   "tjek": "2026-11-09"
+  },
   {
    "key": "fire-spaekhuggere-spottet-ved-skagen-nu-er-de-tilbage",
    "source": "Minbåd.dk",
@@ -4939,15 +4969,6 @@
    "cat": "Havneliv"
   },
   {
-   "key": "svenske-gaestehavne-flere-melder-om-dobbelt-saa-mange-gaester",
-   "source": "Minbåd.dk",
-   "date": "2026-08-11",
-   "title": "Svenske gæstehavne – flere melder om dobbelt så mange gæster",
-   "url": "https://minbaad.dk/nyhed/archive/2026/11/august/article/svenske-gaestehavne-flere-melder-om-dobbelt-saa-mange-gaester/",
-   "img": "https://minbaad.dk/fileadmin/_processed_/f/b/csm_sv_0260701_142145_b97414f523.jpg",
-   "cat": "Havneliv"
-  },
-  {
    "key": "hybrid-patruljebaad-med-torqeedo-eldrift-og-yamaha-motor",
    "source": "Motorbådsnyt",
    "date": "2026-08-11",
@@ -4955,6 +4976,15 @@
    "url": "https://motorbaadsnyt.dk/nyhed/archive/2026/11/august/article/hybrid-patruljebaad-med-torqeedo-eldrift-og-yamaha-motor/",
    "cat": "Udstyr & både",
    "img": "https://motorbaadsnyt.dk/fileadmin/_processed_/c/8/csm_torqeedo_nnamed__19__d02f86d6a5.png"
+  },
+  {
+   "key": "svenske-gaestehavne-flere-melder-om-dobbelt-saa-mange-gaester",
+   "source": "Minbåd.dk",
+   "date": "2026-08-11",
+   "title": "Svenske gæstehavne – flere melder om dobbelt så mange gæster",
+   "url": "https://minbaad.dk/nyhed/archive/2026/11/august/article/svenske-gaestehavne-flere-melder-om-dobbelt-saa-mange-gaester/",
+   "img": "https://minbaad.dk/fileadmin/_processed_/f/b/csm_sv_0260701_142145_b97414f523.jpg",
+   "cat": "Havneliv"
   },
   {
    "key": "sponsorindhold-da-kapsejlads-var-et-vaeddemaal-mellem-to-baadejere-1",
