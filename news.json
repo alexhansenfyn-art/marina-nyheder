@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-20T08:47:16+00:00",
+ "generated": "2026-12-20T14:55:12+00:00",
  "count": 1346,
  "arkiv": "news-arkiv.json",
  "arkiv_antal": 1046,
@@ -18,7 +18,7 @@
    "key": "naar-det-gaar-galt-paa-havet-fx-i-korsoer-i-danmark",
    "source": "Motorbådsnyt",
    "date": "2026-12-20",
-   "title": "Når det går galt på havet - fx i Korsør i Danmark",
+   "title": "Når det går galt på havet - fx i Korsør",
    "url": "https://motorbaadsnyt.dk/nyhed/archive/2026/20/december/article/naar-det-gaar-galt-paa-havet-fx-i-korsoer-i-danmark/",
    "img": "https://minbaad.dk/fileadmin/_processed_/e/8/csm_ihuafasdffffff_2ff8-b676-40dc-93d0-16d89fdef26b_124d5d483a.jpg",
    "cat": "Sikkerhed"
@@ -146,7 +146,7 @@
    "date": "2026-12-17",
    "title": "Fire 100-fods maxibåde klar til Sydney Hobart – Tom Slingsby gør comeback i rekordbåden",
    "url": "https://minbaad.dk/nyhed/archive/2026/17/december/article/fire-100-fods-maxibaade-klar-til-sydney-hobart-tom-slingsby-goer-comeback-i-rekordbaaden/",
-   "img": "https://minbaad.dk/fileadmin/_processed_/f/0/csm_syho_2412cb_26010139_4cf0176d25.jpg",
+   "img": "https://minbaad.dk/fileadmin/_processed_/f/0/csm_syho_2412cb_26010139_9859be877b.jpg",
    "cat": "Kapsejlads"
   },
   {
@@ -246,7 +246,7 @@
    "date": "2026-12-16",
    "title": "Seksuelle overgreb: Jordomsejler Kevin Escoffier idømt to års betinget fængsel og udelukket fra kapsejlads",
    "url": "https://minbaad.dk/nyhed/archive/2026/16/december/article/seksuelle-overgreb-jordomsejler-kevin-escoffier-idoemt-to-aars-betinget-faengsel-og-udelukket-fra-kapsejlads/",
-   "img": "https://minbaad.dk/fileadmin/_processed_/9/f/csm_team_holcim_skipper_f201c154s904_brasilien_24904484de.jpg",
+   "img": "https://minbaad.dk/fileadmin/_processed_/9/f/csm_team_holcim_skipper_f201c154s904_brasilien_d4270b4be2.jpg",
    "cat": "Sikkerhed"
   },
   {
@@ -295,6 +295,15 @@
    "cat": "Foreninger"
   },
   {
+   "key": "kun-fire-imoca-baade-er-klar-til-the-ocean-race-2027-kun-fire-sejlere-om-bord",
+   "source": "Minbåd.dk",
+   "date": "2026-12-15",
+   "title": "Kun fire IMOCA-både er klar til The Ocean Race 2027 med fire sejlere plus PR-person om bord",
+   "url": "https://minbaad.dk/nyhed/archive/2026/15/december/article/kun-fire-imoca-baade-er-klar-til-the-ocean-race-2027-kun-fire-sejlere-om-bord/",
+   "img": "https://minbaad.dk/fileadmin/_processed_/1/3/csm_alicante_11_th_hour_stejlerh_6327a67cd1.jpg",
+   "cat": "Kapsejlads"
+  },
+  {
    "key": "ny-saver-35-gt-med-600-hk-og-seks-sovepladser-til-to-millioner",
    "source": "Minbåd.dk",
    "date": "2026-12-15",
@@ -302,15 +311,6 @@
    "url": "https://minbaad.dk/nyhed/archive/2026/15/december/article/ny-saver-35-gt-med-600-hk-og-seks-sovepladser-til-to-millioner/",
    "img": "https://minbaad.dk/fileadmin/_processed_/9/a/csm_s_35gt-9__1__85ab5c4870.jpg",
    "cat": "Udstyr & både"
-  },
-  {
-   "key": "kun-fire-imoca-baade-er-klar-til-the-ocean-race-2027-kun-fire-sejlere-om-bord",
-   "source": "Minbåd.dk",
-   "date": "2026-12-15",
-   "title": "Kun fire IMOCA-både er klar til The Ocean Race 2027 med fire sejlere plus PR-person om bord",
-   "url": "https://minbaad.dk/nyhed/archive/2026/15/december/article/kun-fire-imoca-baade-er-klar-til-the-ocean-race-2027-kun-fire-sejlere-om-bord/",
-   "img": "https://minbaad.dk/fileadmin/_processed_/1/3/csm_alicante_11_th_hour_stejlerh_da553987c0.jpg",
-   "cat": "Kapsejlads"
   },
   {
    "key": "alle-13-sejlere-faar-genvalg-paa-landsholdet-nu-jagtes-ol-billetter-til-los-angeles",
@@ -418,7 +418,7 @@
    "date": "2026-12-14",
    "title": "– Det føltes som et biluheld: Førende solosejler ramt af voldsom bølge i Sydhavet",
    "url": "https://minbaad.dk/nyhed/archive/2026/14/december/article/det-foeltes-som-et-biluheld-foerende-solosejler-ramt-af-voldsom-boelge-i-sydhavet/",
-   "img": "https://minbaad.dk/fileadmin/_processed_/8/6/csm_golden_572440_1540825918099158_3675279859624094849_n_724eb86e59.jpg",
+   "img": "https://minbaad.dk/fileadmin/_processed_/8/6/csm_golden_572440_1540825918099158_3675279859624094849_n_d0c1d246f0.jpg",
    "cat": "Kapsejlads"
   },
   {
@@ -476,22 +476,22 @@
    "cat": "Kapsejlads"
   },
   {
-   "key": "faurby-450-ds-i-yacht-test-luksusbaaden-overrasker-med-fart-og-let-styring",
-   "source": "Minbåd.dk",
-   "date": "2026-12-13",
-   "title": "Faurby 450 DS i Yacht-test: Luksusbåden overrasker med fart og let styring",
-   "url": "https://minbaad.dk/nyhed/archive/2026/13/december/article/faurby-450-ds-i-yacht-test-luksusbaaden-overrasker-med-fart-og-let-styring/",
-   "img": "https://minbaad.dk/fileadmin/_processed_/7/a/csm_faur_35553_1743844614416033_526619567789969276_n_362f9db205.jpg",
-   "cat": "Udstyr & både",
-   "tjek": "2026-12-20"
-  },
-  {
    "key": "fire-gode-julegaveideer-til-vinterens-friluftsliv",
    "source": "Minbåd.dk",
    "date": "2026-12-13",
    "title": "Fire gode julegaveidéer til vinterens friluftsliv",
    "url": "https://minbaad.dk/nyhed/archive/2026/13/december/article/fire-gode-julegaveideer-til-vinterens-friluftsliv/",
-   "img": "https://minbaad.dk/fileadmin/_processed_/0/7/csm_Helly_Hansen-jakke_paa_ren_hvid_baggrund_1fc8f0883f.png",
+   "img": "https://minbaad.dk/fileadmin/_processed_/0/7/csm_Helly_Hansen-jakke_paa_ren_hvid_baggrund_676a9d2ca3.png",
+   "cat": "Udstyr & både",
+   "tjek": "2026-12-20"
+  },
+  {
+   "key": "faurby-450-ds-i-yacht-test-luksusbaaden-overrasker-med-fart-og-let-styring",
+   "source": "Minbåd.dk",
+   "date": "2026-12-13",
+   "title": "Faurby 450 DS i Yacht-test: Luksusbåden overrasker med fart og let styring",
+   "url": "https://minbaad.dk/nyhed/archive/2026/13/december/article/faurby-450-ds-i-yacht-test-luksusbaaden-overrasker-med-fart-og-let-styring/",
+   "img": "https://minbaad.dk/fileadmin/_processed_/7/a/csm_faur_35553_1743844614416033_526619567789969276_n_bd20a73eff.jpg",
    "cat": "Udstyr & både",
    "tjek": "2026-12-20"
   },
