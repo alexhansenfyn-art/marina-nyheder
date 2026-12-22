@@ -1,10 +1,19 @@
 {
- "generated": "2026-12-22T01:28:56+00:00",
- "count": 1362,
+ "generated": "2026-12-22T07:59:46+00:00",
+ "count": 1363,
  "arkiv": "news-arkiv.json",
- "arkiv_antal": 1062,
+ "arkiv_antal": 1063,
  "errors": [],
  "items": [
+  {
+   "key": "baadmagasinet-34642",
+   "source": "Bådmagasinet",
+   "date": "2026-12-22",
+   "title": "Tabt VHF-radio drev 540 sømil over Nordsøen – og virker stadig",
+   "url": "https://www.baadmagasinet.dk/nyheder/kortnyt/34642-tabt-vhf-radio-drev-540-somil-over-nordsoen-og-virker-stadig",
+   "img": "https://www.baadmagasinet.dk/images/-----december26/whf_forside.jpg",
+   "cat": "Andet"
+  },
   {
    "key": "tempo-konkurs-i-greve-skaber-telefonstorm-paa-ishoej-havn-tre-baadfirmaer-fortsaetter-uaendret",
    "source": "Minbåd.dk",
@@ -816,7 +825,8 @@
    "title": "Svendborg Havn kan få status som Maritim Kulturhavn med frihavn for træskibe",
    "url": "https://www.baadmagasinet.dk/nyheder/tema/havne/34606-svendborg-havn-pa-vej-mod-status-som-maritim-kulturhavn-med-frihavn-for-traeskibe",
    "img": "https://www.baadmagasinet.dk/images/-----december26/foto_fremtidens_havn__svendborg_havn_2.jpeg",
-   "cat": "Kultur & folk"
+   "cat": "Kultur & folk",
+   "tjek": "2026-12-22"
   },
   {
    "key": "marinaguide-sejlere-og-autocampister-roser-servicen-i-vordingborgs-lystbaadehavne",
@@ -825,7 +835,8 @@
    "title": "Sejlere og autocampister roser servicen i Vordingborgs lystbådehavne",
    "url": "https://marinaguide.dk/nyhed/sejlere-og-autocampister-roser-servicen-i-vordingborgs-lystbaadehavne",
    "img": "https://marinaguide.dk/fileadmin/_processed_/2/e/csm_vordingborghavn_af4194edbf.jpg",
-   "cat": "Havneliv"
+   "cat": "Havneliv",
+   "tjek": "2026-12-22"
   },
   {
    "key": "rurer-paa-propellen-er-sejlerens-plage-seajet-pellerclean-er-loesning-i-tre-saesoner",
@@ -2885,16 +2896,6 @@
    "img": "https://www.baadmagasinet.dk/images/-----nov26/hs_afriggerfest.jpeg",
    "cat": "Jubilæum / priser",
    "tjek": "2026-11-16"
-  },
-  {
-   "key": "baadmagasinet-34539",
-   "source": "Bådmagasinet",
-   "date": "2026-11-04",
-   "title": "Route du Rhum udvikler sig til et mareridt – tre kæntrede \"flerskrogs\" og favoritter ude",
-   "url": "https://www.baadmagasinet.dk/nyheder/kapsejlads-2/34539-route-du-rhum-udvikler-sig-til-et-mareridt-tre-kaentrede-flerskrogsbade-og-favoritter-ude",
-   "img": "https://www.baadmagasinet.dk/images/-----nov26/banque.jpg",
-   "cat": "Kapsejlads",
-   "tjek": "2026-11-11"
   }
  ]
 }
