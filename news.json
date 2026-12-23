@@ -1,10 +1,19 @@
 {
- "generated": "2026-12-23T01:48:01+00:00",
- "count": 1367,
+ "generated": "2026-12-23T07:56:21+00:00",
+ "count": 1368,
  "arkiv": "news-arkiv.json",
- "arkiv_antal": 1067,
+ "arkiv_antal": 1068,
  "errors": [],
  "items": [
+  {
+   "key": "baadmagasinet-34647",
+   "source": "Bådmagasinet",
+   "date": "2026-12-23",
+   "title": "29er-VM 2027 på jagt efter ny værtsklub",
+   "url": "https://www.baadmagasinet.dk/nyheder/kortnyt/34647-29er-vm-2027-pa-jagt-efter-ny-vaertsklub",
+   "img": "https://www.baadmagasinet.dk/images/-----december26/29er_worlds_20240809_kj_kjr53680.jpg",
+   "cat": "Kapsejlads"
+  },
   {
    "key": "naar-havet-bliver-ens-hjem-15-lektioner-fra-et-liv-om-bord-et-liv-med-vaerktoejskassen",
    "source": "Minbåd.dk",
@@ -572,16 +581,6 @@
    "tjek": "2026-12-23"
   },
   {
-   "key": "baadmagasinet-34619",
-   "source": "Bådmagasinet",
-   "date": "2026-12-14",
-   "title": "Nyt design på sejlerbeviser og officiel skrivelse til udlandet",
-   "url": "https://www.baadmagasinet.dk/nyheder/kortnyt/34619-nyt-design-pa-digitale-fritidssejlerbeviser-og-officiel-flagstatsskrivelse-til-udenlandske-myndigheder",
-   "img": "https://www.baadmagasinet.dk/images/-----december26/cerfificat.jpg",
-   "cat": "Regler & takster",
-   "tjek": "2026-12-23"
-  },
-  {
    "key": "dansksejlunion.dk/nyheder/2026/ungdomslandet-er-klar-til-u-vm-i-portugal",
    "source": "Dansk Sejlunion",
    "date": "2026-12-14",
@@ -599,6 +598,16 @@
    "url": "https://dansksejlunion.dk/nyheder/2026/fire-nomineringer-til-sejlsporten-ved-sport-2026",
    "img": "https://dansksejlunion.dk/media/nxykqfn2/260912_sailingenergy_iqfoilworldsweymouth__c1_6116_den-37-johan-soee-iqfoil-worlds.jpg?width=1200&height=630",
    "cat": "Jubilæum / priser",
+   "tjek": "2026-12-23"
+  },
+  {
+   "key": "baadmagasinet-34619",
+   "source": "Bådmagasinet",
+   "date": "2026-12-14",
+   "title": "Nyt design på sejlerbeviser og officiel skrivelse til udlandet",
+   "url": "https://www.baadmagasinet.dk/nyheder/kortnyt/34619-nyt-design-pa-digitale-fritidssejlerbeviser-og-officiel-flagstatsskrivelse-til-udenlandske-myndigheder",
+   "img": "https://www.baadmagasinet.dk/images/-----december26/cerfificat.jpg",
+   "cat": "Regler & takster",
    "tjek": "2026-12-23"
   },
   {
@@ -818,7 +827,8 @@
    "title": "Rasmus Taatø røg over bord i Rio men Danmark fører nu gruppe ved Nations-VM",
    "url": "https://minbaad.dk/nyhed/archive/2026/09/december/article/rasmus-taatoe-roeg-over-bord-i-rio-men-danmark-foerer-nu-gruppe-ved-nations-vm/",
    "cat": "Kapsejlads",
-   "img": "https://minbaad.dk/fileadmin/_processed_/f/4/csm_SSL_Gold_Cup__c__Martina_g_Orsini-6203_6387f1c170.jpg"
+   "img": "https://minbaad.dk/fileadmin/_processed_/f/4/csm_SSL_Gold_Cup__c__Martina_g_Orsini-6203_6387f1c170.jpg",
+   "tjek": "2026-12-23"
   },
   {
    "key": "masteloes-svensk-solosejler-faar-diesel-fra-tankskib-naermer-sig-durban",
@@ -827,7 +837,8 @@
    "title": "Masteløs svensk solosejler får diesel fra tankskib – nærmer sig Durban",
    "url": "https://minbaad.dk/nyhed/archive/2026/09/december/article/masteloes-svensk-solosejler-faar-diesel-fra-tankskib-naermer-sig-durban/",
    "cat": "Kapsejlads",
-   "img": "https://minbaad.dk/fileadmin/_processed_/a/e/csm_jury_f-e29d-4ebe-8f99-77947a51e393-jpg_2579cc46c1.jpg"
+   "img": "https://minbaad.dk/fileadmin/_processed_/a/e/csm_jury_f-e29d-4ebe-8f99-77947a51e393-jpg_2579cc46c1.jpg",
+   "tjek": "2026-12-23"
   },
   {
    "key": "nyt-gebyr-paa-30000-kroner-kan-ramme-smaa-lystbaadehavne-haardt",
@@ -2887,15 +2898,6 @@
    "url": "https://minbaad.dk/nyhed/archive/2026/04/november/article/graedende-violette-blev-kastet-rundt-i-baaden-under-voldsom-kollision-i-route-du-rhum/",
    "img": "https://minbaad.dk/fileadmin/_processed_/6/6/csm_koll_baad_16159_28715202178152442_2917780164728299285_n_9c0c91de01.jpg",
    "cat": "Kapsejlads"
-  },
-  {
-   "key": "bloedt-daek-paa-baaden-saadan-reparerer-du-skader-under-glasfiberen",
-   "source": "Minbåd.dk",
-   "date": "2026-11-04",
-   "title": "Blødt dæk på båden? Sådan reparerer du skader under glasfiberen",
-   "url": "https://minbaad.dk/nyhed/archive/2026/04/november/article/bloedt-daek-paa-baaden-saadan-reparerer-du-skader-under-glasfiberen/",
-   "img": "https://minbaad.dk/fileadmin/_processed_/0/1/csm_hh_top_fe8-3763-4728-8125-e398bbef9868_553cb8982e.png",
-   "cat": "Udstyr & både"
   }
  ]
 }
