@@ -1,17 +1,26 @@
 {
- "generated": "2026-12-24T16:32:24+00:00",
- "count": 1374,
+ "generated": "2026-12-24T21:37:12+00:00",
+ "count": 1375,
  "arkiv": "news-arkiv.json",
- "arkiv_antal": 1074,
+ "arkiv_antal": 1075,
  "errors": [],
  "items": [
+  {
+   "key": "24-aarig-finne-sejler-paa-37-doegn-alene-over-atlanten-i-selvbygget-19-fods-baad",
+   "source": "Minbåd.dk",
+   "date": "2026-12-24",
+   "title": "24-årig finne sejler på 37 døgn alene over Atlanten i selvbygget 19-fods båd",
+   "url": "https://minbaad.dk/nyhed/archive/2026/24/december/article/24-aarig-finne-sejler-paa-37-doegn-alene-over-atlanten-i-selvbygget-19-fods-baad/",
+   "img": "https://minbaad.dk/fileadmin/_processed_/c/f/csm_finn_top_7658627816814_2814172739876673678_n_c8973c43ea.jpg",
+   "cat": "Kapsejlads"
+  },
   {
    "key": "australien-goer-comeback-i-americas-cup-med-tidligere-newzealandsk-vinderbaad",
    "source": "Minbåd.dk",
    "date": "2026-12-24",
    "title": "Australien gør comeback i America's Cup med tidligere newzealandsk vinderbåd",
    "url": "https://minbaad.dk/nyhed/archive/2026/24/december/article/australien-goer-comeback-i-americas-cup-med-tidligere-newzealandsk-vinderbaad/",
-   "img": "https://minbaad.dk/fileadmin/_processed_/5/9/csm_Sort_og_groen_AC75_i_vaerkstedet_566b244556.png",
+   "img": "https://minbaad.dk/fileadmin/_processed_/5/9/csm_Sort_og_groen_AC75_i_vaerkstedet_12d7b62ae1.png",
    "cat": "Kapsejlads"
   },
   {
@@ -33,15 +42,6 @@
    "cat": "Udstyr & både"
   },
   {
-   "key": "foerende-franskmand-taet-paa-at-miste-forstaget-i-golden-globe-race",
-   "source": "Minbåd.dk",
-   "date": "2026-12-23",
-   "title": "Førende franskmand tæt på at miste forstaget i Golden Globe Race",
-   "url": "https://minbaad.dk/nyhed/archive/2026/23/december/article/foerende-franskmand-taet-paa-at-miste-forstaget-i-golden-globe-race/",
-   "img": "https://minbaad.dk/fileadmin/_processed_/5/2/csm_damin_foerende_93950293497764_1920984087620868579_n_93d28e97dc.jpg",
-   "cat": "Kapsejlads"
-  },
-  {
    "key": "cayenne-42-min-baad-med-vincent-baguley-money-penny-sejler-hurtigt-og-har-meget-komfort",
    "source": "Minbåd.dk",
    "date": "2026-12-23",
@@ -51,12 +51,21 @@
    "cat": "Udstyr & både"
   },
   {
+   "key": "foerende-franskmand-taet-paa-at-miste-forstaget-i-golden-globe-race",
+   "source": "Minbåd.dk",
+   "date": "2026-12-23",
+   "title": "Førende franskmand tæt på at miste forstaget i Golden Globe Race",
+   "url": "https://minbaad.dk/nyhed/archive/2026/23/december/article/foerende-franskmand-taet-paa-at-miste-forstaget-i-golden-globe-race/",
+   "img": "https://minbaad.dk/fileadmin/_processed_/5/2/csm_damin_foerende_93950293497764_1920984087620868579_n_5fc0a08fc1.jpg",
+   "cat": "Kapsejlads"
+  },
+  {
    "key": "amerikansk-mini-650-letter-med-over-25-knob",
    "source": "Minbåd.dk",
    "date": "2026-12-23",
    "title": "Amerikansk Mini 6.50 letter med over 25 knob",
    "url": "https://minbaad.dk/nyhed/archive/2026/23/december/article/amerikansk-mini-650-letter-med-over-25-knob/",
-   "img": "https://minbaad.dk/fileadmin/_processed_/c/2/csm_n_PGN_Ocean_Racings_tekniske_3D-rendering_310a3eeb68.png",
+   "img": "https://minbaad.dk/fileadmin/_processed_/c/2/csm_n_PGN_Ocean_Racings_tekniske_3D-rendering_7aeda16263.png",
    "cat": "Udstyr & både"
   },
   {
@@ -299,7 +308,7 @@
    "date": "2026-12-18",
    "title": "Bavaria-direktør øjner redning – investor fra forsvarsindustrien kan overtage værftet",
    "url": "https://minbaad.dk/nyhed/archive/2026/18/december/article/bavaria-direktoer-oejner-redning-investor-fra-forsvarsindustrien-kan-overtage-vaerftet/",
-   "img": "https://minbaad.dk/fileadmin/_processed_/7/c/csm_bav_03-Bavaria-02_9ec4469e19.jpg",
+   "img": "https://minbaad.dk/fileadmin/_processed_/7/c/csm_bav_03-Bavaria-02_df5d6ad68f.jpg",
    "cat": "Udstyr & både"
   },
   {
@@ -354,18 +363,8 @@
    "date": "2026-12-17",
    "title": "The Ocean Race: Fire sejlere på 14.000 sømil nonstop sejlads fra Spanien til New Zealand",
    "url": "https://minbaad.dk/nyhed/archive/2026/17/december/article/the-ocean-race-fire-sejlere-paa-14000-soemil-nonstop-sejlads-fra-spanien-til-new-zealand/",
-   "img": "https://minbaad.dk/fileadmin/_processed_/4/a/csm_re_FUC3jhAw_1c0083d76d.jpeg",
+   "img": "https://minbaad.dk/fileadmin/_processed_/4/a/csm_re_FUC3jhAw_7e990d2893.jpeg",
    "cat": "Kapsejlads",
-   "tjek": "2026-12-24"
-  },
-  {
-   "key": "saadan-vinterkonserverer-du-din-paahaengsmotor-undgaa-dyre-skader",
-   "source": "Minbåd.dk",
-   "date": "2026-12-17",
-   "title": "Sådan vinterkonserverer du din påhængsmotor – undgå dyre skader",
-   "url": "https://minbaad.dk/nyhed/archive/2026/17/december/article/saadan-vinterkonserverer-du-din-paahaengsmotor-undgaa-dyre-skader/",
-   "img": "https://minbaad.dk/fileadmin/_processed_/5/0/csm_2bOikt6ZrQ4k2OG4zh_t5IjUZqfhoLlLbBlVDU7F0uqQSEdJR0ceu8hGnRSp9JF_157ac15579.jpg",
-   "cat": "Udstyr & både",
    "tjek": "2026-12-24"
   },
   {
@@ -376,6 +375,16 @@
    "url": "https://minbaad.dk/nyhed/archive/2026/17/december/article/columbus-marine-fortsaetter-stoetten-til-sejlsportsligaen-og-dansk-klubsejlads/",
    "img": "https://minbaad.dk/fileadmin/_processed_/6/2/csm_columbus_marine_0261118_141930_fd6675d64c.jpg",
    "cat": "Foreninger",
+   "tjek": "2026-12-24"
+  },
+  {
+   "key": "saadan-vinterkonserverer-du-din-paahaengsmotor-undgaa-dyre-skader",
+   "source": "Motorbådsnyt",
+   "date": "2026-12-17",
+   "title": "Sådan vinterkonserverer du din påhængsmotor – undgå dyre skader",
+   "url": "https://motorbaadsnyt.dk/nyhed/archive/2026/17/december/article/saadan-vinterkonserverer-du-din-paahaengsmotor-undgaa-dyre-skader/",
+   "img": "https://motorbaadsnyt.dk/fileadmin/_processed_/5/0/csm_2bOikt6ZrQ4k2OG4zh_t5IjUZqfhoLlLbBlVDU7F0uqQSEdJR0ceu8hGnRSp9JF_b2255c3898.jpg",
+   "cat": "Udstyr & både",
    "tjek": "2026-12-24"
   },
   {
@@ -445,7 +454,7 @@
    "date": "2026-12-16",
    "title": "Finsk værft skal bygge Baltic 128 fods katamaran",
    "url": "https://minbaad.dk/nyhed/archive/2026/16/december/article/finsk-vaerft-skal-bygge-baltic-128-fods-katamaran/",
-   "img": "https://minbaad.dk/fileadmin/_processed_/7/5/csm_Baltic-128-Catamaran_profile__1__40f1e6c389.jpg",
+   "img": "https://minbaad.dk/fileadmin/_processed_/7/5/csm_Baltic-128-Catamaran_profile__1__c04e70c563.jpg",
    "cat": "Udstyr & både",
    "tjek": "2026-12-24"
   },
@@ -455,7 +464,7 @@
    "date": "2026-12-16",
    "title": "Seksuelle overgreb: Jordomsejler Kevin Escoffier idømt to års betinget fængsel og udelukket fra kapsejlads",
    "url": "https://minbaad.dk/nyhed/archive/2026/16/december/article/seksuelle-overgreb-jordomsejler-kevin-escoffier-idoemt-to-aars-betinget-faengsel-og-udelukket-fra-kapsejlads/",
-   "img": "https://minbaad.dk/fileadmin/_processed_/9/f/csm_team_holcim_skipper_f201c154s904_brasilien_24904484de.jpg",
+   "img": "https://minbaad.dk/fileadmin/_processed_/9/f/csm_team_holcim_skipper_f201c154s904_brasilien_d4270b4be2.jpg",
    "cat": "Sikkerhed",
    "tjek": "2026-12-24"
   },
@@ -525,7 +534,7 @@
    "date": "2026-12-15",
    "title": "Tempo Bådudstyr erklæret konkurs efter 35 år i bådbranchen",
    "url": "https://minbaad.dk/nyhed/archive/2026/15/december/article/tempo-baadudstyr-erklaeret-konkurs-efter-35-aar-i-baadbranchen/",
-   "img": "https://minbaad.dk/fileadmin/_processed_/5/9/csm_greve_MG_20191212_120029_a4de3d7d7b.jpg",
+   "img": "https://minbaad.dk/fileadmin/_processed_/5/9/csm_greve_MG_20191212_120029_1487092cfd.jpg",
    "cat": "Udstyr & både",
    "tjek": "2026-12-24"
   },
@@ -545,7 +554,7 @@
    "date": "2026-12-15",
    "title": "Ny Saver 35 GT med 600 hk og seks sovepladser til to millioner",
    "url": "https://motorbaadsnyt.dk/nyhed/archive/2026/15/december/article/ny-saver-35-gt-med-600-hk-og-seks-sovepladser-til-to-millioner/",
-   "img": "https://motorbaadsnyt.dk/fileadmin/_processed_/9/a/csm_s_35gt-9__1__761a165010.jpg",
+   "img": "https://motorbaadsnyt.dk/fileadmin/_processed_/9/a/csm_s_35gt-9__1__b14c2a5d82.jpg",
    "cat": "Udstyr & både",
    "tjek": "2026-12-24"
   },
@@ -606,7 +615,7 @@
    "date": "2026-12-14",
    "title": "Spanien vinder SSL VM mens danske GPS-ure kostede semifinalen - Det var selvmål, siger Radich",
    "url": "https://minbaad.dk/nyhed/archive/2026/14/december/article/spanien-vinder-ssl-vm-mens-danske-gps-ure-kostede-semifinalen-det-var-selvmaal-siger-radich/",
-   "img": "https://minbaad.dk/fileadmin/_processed_/9/0/csm_ss_958153770_18657841546049615_1389554610818200247_n_5335281db0.jpg",
+   "img": "https://minbaad.dk/fileadmin/_processed_/9/0/csm_ss_958153770_18657841546049615_1389554610818200247_n_c8f235b263.jpg",
    "cat": "Kapsejlads",
    "tjek": "2026-12-24"
   },
@@ -711,16 +720,6 @@
    "tjek": "2026-12-21"
   },
   {
-   "key": "fire-gode-julegaveideer-til-vinterens-friluftsliv",
-   "source": "Minbåd.dk",
-   "date": "2026-12-13",
-   "title": "Fire gode julegaveidéer til vinterens friluftsliv",
-   "url": "https://minbaad.dk/nyhed/archive/2026/13/december/article/fire-gode-julegaveideer-til-vinterens-friluftsliv/",
-   "img": "https://minbaad.dk/fileadmin/_processed_/0/7/csm_Helly_Hansen-jakke_paa_ren_hvid_baggrund_1fc8f0883f.png",
-   "cat": "Udstyr & både",
-   "tjek": "2026-12-24"
-  },
-  {
    "key": "faurby-450-ds-i-yacht-test-luksusbaaden-overrasker-med-fart-og-let-styring",
    "source": "Minbåd.dk",
    "date": "2026-12-13",
@@ -728,6 +727,16 @@
    "url": "https://minbaad.dk/nyhed/archive/2026/13/december/article/faurby-450-ds-i-yacht-test-luksusbaaden-overrasker-med-fart-og-let-styring/",
    "cat": "Udstyr & både",
    "img": "https://minbaad.dk/fileadmin/_processed_/7/a/csm_faur_35553_1743844614416033_526619567789969276_n_bd20a73eff.jpg",
+   "tjek": "2026-12-24"
+  },
+  {
+   "key": "fire-gode-julegaveideer-til-vinterens-friluftsliv",
+   "source": "Minbåd.dk",
+   "date": "2026-12-13",
+   "title": "Fire gode julegaveidéer til vinterens friluftsliv",
+   "url": "https://minbaad.dk/nyhed/archive/2026/13/december/article/fire-gode-julegaveideer-til-vinterens-friluftsliv/",
+   "img": "https://minbaad.dk/fileadmin/_processed_/0/7/csm_Helly_Hansen-jakke_paa_ren_hvid_baggrund_1fc8f0883f.png",
+   "cat": "Udstyr & både",
    "tjek": "2026-12-24"
   },
   {
@@ -897,7 +906,8 @@
    "title": "Nyt gebyr på 30.000 kroner kan ramme små lystbådehavne hårdt",
    "url": "https://minbaad.dk/nyhed/archive/2026/09/december/article/nyt-gebyr-paa-30000-kroner-kan-ramme-smaa-lystbaadehavne-haardt/",
    "img": "https://minbaad.dk/fileadmin/_processed_/1/1/csm_IMG20260114155923_38d9093b9d.jpg",
-   "cat": "Regler & takster"
+   "cat": "Regler & takster",
+   "tjek": "2026-12-24"
   },
   {
    "key": "superyacht-markedet-koeler-af-koeberne-faar-mere-at-forhandle-om-i-duesseldorf",
@@ -905,7 +915,7 @@
    "date": "2026-12-09",
    "title": "Superyacht-markedet køler af – køberne får mere at forhandle om i Düsseldorf",
    "url": "https://motorbaadsnyt.dk/nyhed/archive/2026/09/december/article/superyacht-markedet-koeler-af-koeberne-faar-mere-at-forhandle-om-i-duesseldorf/",
-   "img": "https://motorbaadsnyt.dk/fileadmin/_processed_/7/d/csm_boot_Halle_6_613069a783.jpg",
+   "img": "https://motorbaadsnyt.dk/fileadmin/_processed_/7/d/csm_boot_Halle_6_4163f60858.jpg",
    "cat": "Udstyr & både"
   },
   {
@@ -971,7 +981,7 @@
    "date": "2026-12-08",
    "title": "Rurer på propellen er sejlerens plage – Seajet Pellerclean er løsning i tre sæsoner",
    "url": "https://motorbaadsnyt.dk/nyhed/archive/2026/08/december/article/rurer-paa-propellen-er-sejlerens-plage-seajet-pellerclean-er-loesning-i-tre-saesoner/",
-   "img": "https://motorbaadsnyt.dk/fileadmin/_processed_/0/b/csm_propel_-MG_20260501_142439_f08072928a.jpg",
+   "img": "https://motorbaadsnyt.dk/fileadmin/_processed_/0/b/csm_propel_-MG_20260501_142439_e61d912ed0.jpg",
    "cat": "Udstyr & både",
    "sum": "Seajet Pellerclean er en biocidfri beskyttelse mod begroning på propeller, drev og trimflaps, som ifølge producenten holder op til tre sæsoner."
   },
@@ -1699,7 +1709,7 @@
    "date": "2026-11-26",
    "title": "Trådløs motorlanterne fra Scanstrut vinder stor DAME Award",
    "url": "https://motorbaadsnyt.dk/nyhed/archive/2026/26/november/article/traadloes-motorlanterne-fra-scanstrut-vinder-stor-dame-award/",
-   "img": "https://motorbaadsnyt.dk/fileadmin/_processed_/6/1/csm_Mand_peger_ved_oplyst_messepael_ee91d422e7.png",
+   "img": "https://motorbaadsnyt.dk/fileadmin/_processed_/6/1/csm_Mand_peger_ved_oplyst_messepael_b6d6ffbae9.png",
    "cat": "Udstyr & både"
   },
   {
@@ -1708,7 +1718,7 @@
    "date": "2026-11-26",
    "title": "Test: Yamarin Aura Cabin med 700 hk – 44 knob var rigeligt",
    "url": "https://motorbaadsnyt.dk/nyhed/archive/2026/26/november/article/test-yamarin-aura-cabin-med-700-hk-44-knob-var-rigeligt/",
-   "img": "https://motorbaadsnyt.dk/fileadmin/_processed_/1/7/csm_ya__ou26D_5acbaebf84.jpg",
+   "img": "https://motorbaadsnyt.dk/fileadmin/_processed_/1/7/csm_ya__ou26D_40e7177b60.jpg",
    "cat": "Udstyr & både"
   },
   {
@@ -2461,7 +2471,7 @@
    "date": "2026-11-13",
    "title": "Fortøjning er ikke bare fortøjning: Blød line med høj slidstyrke fra Robline",
    "url": "https://motorbaadsnyt.dk/nyhed/archive/2026/13/november/article/fortoejning-er-ikke-bare-fortoejning-bloed-line-med-hoej-slidstyrke-fra-robline/",
-   "img": "https://motorbaadsnyt.dk/fileadmin/user_upload/rob_mage_16._maj_2026__08.57.46.png",
+   "img": "https://motorbaadsnyt.dk/fileadmin/_processed_/6/e/csm_rob_mage_16._maj_2026__08.57.46_57608d5cff.png",
    "cat": "Udstyr & både",
    "sum": "Robline Rio er en blød fortøjningsline med høj slidstyrke og brudstyrke, velegnet til faste havnepladser og tungere både."
   },
@@ -2548,7 +2558,7 @@
    "date": "2026-11-11",
    "title": "Ny Beneteau Swift Trawler 43 med 640 hk, stor flybridge og plads til lange togter",
    "url": "https://motorbaadsnyt.dk/nyhed/archive/2026/11/november/article/ny-beneteau-swift-trawler-43-med-640-hk-stor-flybridge-og-plads-til-lange-togter/",
-   "img": "https://motorbaadsnyt.dk/fileadmin/_processed_/f/7/csm_SWIFT_TRAWLER_43_FLYBRIDGE_-_IMAGE_-_RENDERING__1__496e5a899b.jpg",
+   "img": "https://motorbaadsnyt.dk/fileadmin/_processed_/f/7/csm_SWIFT_TRAWLER_43_FLYBRIDGE_-_IMAGE_-_RENDERING__1__95569b2017.jpg",
    "cat": "Udstyr & både"
   },
   {
@@ -2710,7 +2720,7 @@
    "date": "2026-11-09",
    "title": "Ægtepar lever af æbler og fisk fra lille jolle på Fejø – bruger kun 2.700 kr. om måneden",
    "url": "https://motorbaadsnyt.dk/nyhed/archive/2026/09/november/article/aegtepar-lever-af-aebler-og-fisk-fra-lille-jolle-paa-fejoe-bruger-kun-2700-kr-om-maaneden/",
-   "img": "https://motorbaadsnyt.dk/fileadmin/_processed_/5/7/csm_map_joe_696e17ccbf.jpg",
+   "img": "https://motorbaadsnyt.dk/fileadmin/_processed_/5/7/csm_map_joe_bf378b66de.jpg",
    "cat": "Kultur & folk"
   },
   {
@@ -2804,7 +2814,7 @@
    "date": "2026-11-06",
    "title": "Ny Sargo 32 får mere plads og kan nøjes med én motor",
    "url": "https://motorbaadsnyt.dk/nyhed/archive/2026/06/november/article/ny-sargo-32-faar-mere-plads-og-kan-noejes-med-en-motor/",
-   "img": "https://motorbaadsnyt.dk/fileadmin/_processed_/d/f/csm_sargo32-crop_a1726d8a82.jpg",
+   "img": "https://motorbaadsnyt.dk/fileadmin/_processed_/d/f/csm_sargo32-crop_66bdcf4380.jpg",
    "cat": "Udstyr & både"
   },
   {
@@ -2892,15 +2902,6 @@
    "url": "https://motorbaadsnyt.dk/nyhed/archive/2026/05/november/article/finsk-kabinebaad-finnmaster-p7-til-helaarssejlads-til-spaendende-pris/",
    "img": "https://minbaad.dk/fileadmin/_processed_/3/9/csm_f_mirror-283-img-3466-1536x1024-1-1280x860_a0566384e6.jpg",
    "cat": "Udstyr & både"
-  },
-  {
-   "key": "baadmagasinet-34538",
-   "source": "Bådmagasinet",
-   "date": "2026-11-05",
-   "title": "Ny promenade skal skabe mere liv mellem Rønne by og havn",
-   "url": "https://www.baadmagasinet.dk/nyheder/tema/havne/34538-ny-promenade-skal-skabe-mere-liv-mellem-ronne-by-og-havn",
-   "img": "https://www.baadmagasinet.dk/images/-----nov26/888412046_1642502981010319_1218290652289510936_n.jpg",
-   "cat": "Havneliv"
   }
  ]
 }
