@@ -1,18 +1,27 @@
 {
- "generated": "2026-12-24T01:58:27+00:00",
- "count": 1372,
+ "generated": "2026-12-24T08:55:04+00:00",
+ "count": 1374,
  "arkiv": "news-arkiv.json",
- "arkiv_antal": 1072,
+ "arkiv_antal": 1074,
  "errors": [],
  "items": [
   {
-   "key": "foerende-franskmand-taet-paa-at-miste-forstaget-i-golden-globe-race",
+   "key": "australien-goer-comeback-i-americas-cup-med-tidligere-newzealandsk-vinderbaad",
    "source": "Minbåd.dk",
-   "date": "2026-12-23",
-   "title": "Førende franskmand tæt på at miste forstaget i Golden Globe Race",
-   "url": "https://minbaad.dk/nyhed/archive/2026/23/december/article/foerende-franskmand-taet-paa-at-miste-forstaget-i-golden-globe-race/",
-   "img": "https://minbaad.dk/fileadmin/_processed_/5/2/csm_damin_foerende_93950293497764_1920984087620868579_n_5fc0a08fc1.jpg",
+   "date": "2026-12-24",
+   "title": "Australien gør comeback i America's Cup med tidligere newzealandsk vinderbåd",
+   "url": "https://minbaad.dk/nyhed/archive/2026/24/december/article/australien-goer-comeback-i-americas-cup-med-tidligere-newzealandsk-vinderbaad/",
+   "img": "https://minbaad.dk/fileadmin/_processed_/5/9/csm_Sort_og_groen_AC75_i_vaerkstedet_566b244556.png",
    "cat": "Kapsejlads"
+  },
+  {
+   "key": "baadmagasinet-34643",
+   "source": "Bådmagasinet",
+   "date": "2026-12-24",
+   "title": "Årets julehilsen: Fra Santa til dig på Boot",
+   "url": "https://www.baadmagasinet.dk/nyheder/ba-dudstillinger/34643-fra-santa-til-dig-pa-boot-duesseldorf",
+   "img": "https://www.baadmagasinet.dk/images/-----december26/santa_boot.jpeg",
+   "cat": "Udstyr & både"
   },
   {
    "key": "tjek-dine-soeventiler-isaer-naar-der-er-is-i-havnen",
@@ -24,12 +33,21 @@
    "cat": "Udstyr & både"
   },
   {
+   "key": "foerende-franskmand-taet-paa-at-miste-forstaget-i-golden-globe-race",
+   "source": "Minbåd.dk",
+   "date": "2026-12-23",
+   "title": "Førende franskmand tæt på at miste forstaget i Golden Globe Race",
+   "url": "https://minbaad.dk/nyhed/archive/2026/23/december/article/foerende-franskmand-taet-paa-at-miste-forstaget-i-golden-globe-race/",
+   "img": "https://minbaad.dk/fileadmin/_processed_/5/2/csm_damin_foerende_93950293497764_1920984087620868579_n_93d28e97dc.jpg",
+   "cat": "Kapsejlads"
+  },
+  {
    "key": "cayenne-42-min-baad-med-vincent-baguley-money-penny-sejler-hurtigt-og-har-meget-komfort",
    "source": "Minbåd.dk",
    "date": "2026-12-23",
    "title": "Cayenne 42 - Min Båd med Vincent Baguley: Money Penny sejler hurtigt og har meget komfort",
    "url": "https://minbaad.dk/nyhed/archive/2026/23/december/article/cayenne-42-min-baad-med-vincent-baguley-money-penny-sejler-hurtigt-og-har-meget-komfort/",
-   "img": "https://minbaad.dk/fileadmin/_processed_/a/8/csm_money_penny_svendborg_f962d79e5f.jpg",
+   "img": "https://minbaad.dk/fileadmin/_processed_/a/8/csm_money_penny_svendborg_2e1bdb6b78.jpg",
    "cat": "Udstyr & både"
   },
   {
@@ -168,15 +186,6 @@
    "cat": "Udstyr & både"
   },
   {
-   "key": "baadmagasinet-34639",
-   "source": "Bådmagasinet",
-   "date": "2026-12-21",
-   "title": "UPWIND åbner døren til proff. kvindelig offshoresejlads",
-   "url": "https://www.baadmagasinet.dk/nyheder/kapsejlads-2/34639-upwind-abner-doren-til-professionel-offshoresejlads-for-kvinder",
-   "img": "https://www.baadmagasinet.dk/images/-----december26/kvinder_2.jpg",
-   "cat": "Kapsejlads"
-  },
-  {
    "key": "dansksejlunion.dk/nyheder/2026/ministeriet-gaar-imod-ankestyrelsen-i-principiel-sag-om-foreningers-oekonomi",
    "source": "Dansk Sejlunion",
    "date": "2026-12-21",
@@ -184,6 +193,15 @@
    "url": "https://dansksejlunion.dk/nyheder/2026/ministeriet-gaar-imod-ankestyrelsen-i-principiel-sag-om-foreningers-oekonomi",
    "img": "https://dansksejlunion.dk/media/refipyek/unavngivet-800-x-419-px.jpg?width=1200&height=630",
    "cat": "Regler & takster"
+  },
+  {
+   "key": "baadmagasinet-34639",
+   "source": "Bådmagasinet",
+   "date": "2026-12-21",
+   "title": "UPWIND åbner døren til proff. kvindelig offshoresejlads",
+   "url": "https://www.baadmagasinet.dk/nyheder/kapsejlads-2/34639-upwind-abner-doren-til-professionel-offshoresejlads-for-kvinder",
+   "img": "https://www.baadmagasinet.dk/images/-----december26/kvinder_2.jpg",
+   "cat": "Kapsejlads"
   },
   {
    "key": "selden-lancerer-alu-rullebom-til-sejlbaade-op-til-40-fod",
@@ -839,7 +857,8 @@
    "title": "Husky R7 med 200 hk Mercury: Rå alubåd med fart og komfort",
    "url": "https://motorbaadsnyt.dk/nyhed/archive/2026/10/december/article/husky-r7-med-200-hk-mercury-raa-alubaad-med-fart-og-komfort/",
    "img": "https://motorbaadsnyt.dk/fileadmin/_processed_/8/c/csm_r7-3_7879c7c5a2.jpg",
-   "cat": "Udstyr & både"
+   "cat": "Udstyr & både",
+   "tjek": "2026-12-24"
   },
   {
    "key": "flid-soeger-en-kommunikationsmedarbejder",
@@ -848,7 +867,8 @@
    "title": "FLID søger en kommunikationsmedarbejder",
    "url": "https://flidhavne.dk/flid-soeger-en-kommunikationsmedarbejder/",
    "img": "https://flidhavne.dk/wp-content/uploads/2026/05/PR-billede-rotated.jpg",
-   "cat": "Foreninger"
+   "cat": "Foreninger",
+   "tjek": "2026-12-24"
   },
   {
    "key": "baadmagasinet-34611",
@@ -857,7 +877,8 @@
    "title": "Flere kommuner skruer på prisen - mange havne i sløj forfatning",
    "url": "https://www.baadmagasinet.dk/nyheder/tema/havne/34611-flere-kommuner-skruer-pa-prisen-fastliggere-i-saeby-og-albaek-star-til-taksthop-pa-pladslejen",
    "img": "https://www.baadmagasinet.dk/images/-----december26/jakobs_fiskerestaurant_saeby_2.jpg",
-   "cat": "Regler & takster"
+   "cat": "Regler & takster",
+   "tjek": "2026-12-24"
   },
   {
    "key": "baadmagasinet-34616",
@@ -2880,26 +2901,6 @@
    "url": "https://www.baadmagasinet.dk/nyheder/tema/havne/34538-ny-promenade-skal-skabe-mere-liv-mellem-ronne-by-og-havn",
    "img": "https://www.baadmagasinet.dk/images/-----nov26/888412046_1642502981010319_1218290652289510936_n.jpg",
    "cat": "Havneliv"
-  },
-  {
-   "key": "vandsportsklubber-kan-soege-penge-til-skolesamarbejder-gennem-hempel-fondens-soesat-puljen",
-   "source": "Minbåd.dk",
-   "date": "2026-11-05",
-   "title": "Vandsportsklubber kan søge penge til skolesamarbejder gennem Hempel Fondens Søsat-puljen",
-   "url": "https://minbaad.dk/nyhed/archive/2026/05/november/article/vandsportsklubber-kan-soege-penge-til-skolesamarbejder-gennem-hempel-fondens-soesat-puljen/",
-   "cat": "Andet",
-   "img": "https://minbaad.dk/fileadmin/_processed_/9/a/csm_Foto_PerArnesen_DSC0052_0e8c17ac70.jpg",
-   "tjek": "2026-11-20"
-  },
-  {
-   "key": "tre-trimaraner-kaentret-i-route-du-rhum-alle-solosejlere-reddet-fra-atlanterhavet",
-   "source": "Minbåd.dk",
-   "date": "2026-11-05",
-   "title": "Tre trimaraner kæntret i Route du Rhum – alle solosejlere reddet fra Atlanterhavet",
-   "url": "https://minbaad.dk/nyhed/archive/2026/05/november/article/tre-trimaraner-kaentret-i-route-du-rhum-alle-solosejlere-reddet-fra-atlanterhavet/",
-   "cat": "Kapsejlads",
-   "img": "https://minbaad.dk/fileadmin/_processed_/f/c/csm_kaentre_leves_50nload_8e84267158.png",
-   "tjek": "2026-11-19"
   }
  ]
 }
