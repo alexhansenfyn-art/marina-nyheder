@@ -1,10 +1,19 @@
 {
- "generated": "2026-12-25T01:54:00+00:00",
+ "generated": "2026-12-25T09:03:24+00:00",
  "count": 1375,
  "arkiv": "news-arkiv.json",
  "arkiv_antal": 1075,
  "errors": [],
  "items": [
+  {
+   "key": "ny-kompakt-redningsplatform-fra-ocean-safety-til-sejlads-i-indre-farvande",
+   "source": "Motorbådsnyt",
+   "date": "2026-12-25",
+   "title": "Ny kompakt redningsplatform fra Ocean Safety til sejlads i indre farvande",
+   "url": "https://motorbaadsnyt.dk/nyhed/archive/2026/25/december/article/ny-kompakt-redningsplatform-fra-ocean-safety-til-sejlads-i-indre-farvande/",
+   "img": "https://minbaad.dk/fileadmin/_processed_/f/a/csm_JON_BUOY_EVAC__Fra_Taske_til_Redningsflaade_luft_ffff047386.png",
+   "cat": "Udstyr & både"
+  },
   {
    "key": "24-aarig-finne-sejler-paa-37-doegn-alene-over-atlanten-i-selvbygget-19-fods-baad",
    "source": "Minbåd.dk",
@@ -33,15 +42,6 @@
    "cat": "Udstyr & både"
   },
   {
-   "key": "tjek-dine-soeventiler-isaer-naar-der-er-is-i-havnen",
-   "source": "Motorbådsnyt",
-   "date": "2026-12-23",
-   "title": "Tjek dine søventiler - især når båden er i vandet året rundt",
-   "url": "https://motorbaadsnyt.dk/nyhed/archive/2026/23/december/article/tjek-dine-soeventiler-isaer-naar-der-er-is-i-havnen/",
-   "img": "https://minbaad.dk/fileadmin/_processed_/2/3/csm_seavalve_de085e271f.jpg",
-   "cat": "Udstyr & både"
-  },
-  {
    "key": "cayenne-42-min-baad-med-vincent-baguley-money-penny-sejler-hurtigt-og-har-meget-komfort",
    "source": "Minbåd.dk",
    "date": "2026-12-23",
@@ -66,6 +66,15 @@
    "title": "Amerikansk Mini 6.50 letter med over 25 knob",
    "url": "https://minbaad.dk/nyhed/archive/2026/23/december/article/amerikansk-mini-650-letter-med-over-25-knob/",
    "img": "https://minbaad.dk/fileadmin/_processed_/c/2/csm_n_PGN_Ocean_Racings_tekniske_3D-rendering_7aeda16263.png",
+   "cat": "Udstyr & både"
+  },
+  {
+   "key": "tjek-dine-soeventiler-isaer-naar-der-er-is-i-havnen",
+   "source": "Minbåd.dk",
+   "date": "2026-12-23",
+   "title": "Tjek dine søventiler - især når båden er i vandet året rundt",
+   "url": "https://minbaad.dk/nyhed/archive/2026/23/december/article/tjek-dine-soeventiler-isaer-naar-der-er-is-i-havnen/",
+   "img": "https://minbaad.dk/fileadmin/_processed_/2/3/csm_seavalve_796aff2df2.jpg",
    "cat": "Udstyr & både"
   },
   {
@@ -155,7 +164,7 @@
    "date": "2026-12-21",
    "title": "Tempo-konkurs i Greve skaber telefonstorm på Ishøj Havn: Tre bådfirmaer fortsætter uændret",
    "url": "https://minbaad.dk/nyhed/archive/2026/21/december/article/tempo-konkurs-i-greve-skaber-telefonstorm-paa-ishoej-havn-tre-baadfirmaer-fortsaetter-uaendret/",
-   "img": "https://minbaad.dk/fileadmin/_processed_/6/4/csm_tempo_20220825_192656_6862305634.jpg",
+   "img": "https://minbaad.dk/fileadmin/_processed_/6/4/csm_tempo_20220825_192656_76affc4a94.jpg",
    "cat": "Udstyr & både"
   },
   {
@@ -300,7 +309,7 @@
    "date": "2026-12-18",
    "title": "Shogun 50 i kulfiber til start i Vegvisir Race – 62 både tilmeldt i Nyborg",
    "url": "https://minbaad.dk/nyhed/archive/2026/18/december/article/shogun-50-i-kulfiber-til-start-i-vegvisir-race-62-baade-tilmeldt-i-nyborg/",
-   "img": "https://minbaad.dk/fileadmin/_processed_/9/0/csm_vegvis_med_-_2026-12-18T103442.692_a31811304a.jpg",
+   "img": "https://minbaad.dk/fileadmin/_processed_/9/0/csm_vegvis_med_-_2026-12-18T103442.692_543a1f2bcc.jpg",
    "cat": "Kapsejlads",
    "tjek": "2026-12-25"
   },
@@ -360,7 +369,7 @@
    "date": "2026-12-17",
    "title": "Fire 100-fods maxibåde klar til Sydney Hobart – Tom Slingsby gør comeback i rekordbåden",
    "url": "https://minbaad.dk/nyhed/archive/2026/17/december/article/fire-100-fods-maxibaade-klar-til-sydney-hobart-tom-slingsby-goer-comeback-i-rekordbaaden/",
-   "img": "https://minbaad.dk/fileadmin/_processed_/f/0/csm_syho_2412cb_26010139_62108c7be4.jpg",
+   "img": "https://minbaad.dk/fileadmin/_processed_/f/0/csm_syho_2412cb_26010139_4cf0176d25.jpg",
    "cat": "Kapsejlads",
    "tjek": "2026-12-25"
   },
@@ -450,7 +459,7 @@
    "date": "2026-12-16",
    "title": "Det skal der være i værktøjskassen på en sejlbåd - læserne har talt",
    "url": "https://minbaad.dk/nyhed/archive/2026/16/december/article/det-skal-der-vaere-i-vaerktoejskassen-paa-en-sejlbaad-laeserne-har-talt/",
-   "img": "https://minbaad.dk/fileadmin/_processed_/0/3/csm_ikea__20200503_093058_2b41fe1b27.jpg",
+   "img": "https://minbaad.dk/fileadmin/_processed_/0/3/csm_ikea__20200503_093058_ed1a3419a1.jpg",
    "cat": "Udstyr & både",
    "sum": "En bådejer havde kun en spisekniv som værktøj. Læsere giver råd om vigtigt værktøj til motor, el og rig, samt gaffatape og strips.",
    "tjek": "2026-12-25"
@@ -461,7 +470,7 @@
    "date": "2026-12-16",
    "title": "Finsk værft skal bygge Baltic 128 fods katamaran",
    "url": "https://minbaad.dk/nyhed/archive/2026/16/december/article/finsk-vaerft-skal-bygge-baltic-128-fods-katamaran/",
-   "img": "https://minbaad.dk/fileadmin/_processed_/7/5/csm_Baltic-128-Catamaran_profile__1__c04e70c563.jpg",
+   "img": "https://minbaad.dk/fileadmin/_processed_/7/5/csm_Baltic-128-Catamaran_profile__1__40f1e6c389.jpg",
    "cat": "Udstyr & både",
    "tjek": "2026-12-25"
   },
@@ -531,7 +540,7 @@
    "date": "2026-12-15",
    "title": "Alle 13 sejlere får genvalg på landsholdet – nu jagtes OL-billetter til Los Angeles",
    "url": "https://minbaad.dk/nyhed/archive/2026/15/december/article/alle-13-sejlere-faar-genvalg-paa-landsholdet-nu-jagtes-ol-billetter-til-los-angeles/",
-   "img": "https://minbaad.dk/fileadmin/_processed_/6/8/csm_rindom_unnamed_-_2026-12-15T104916.874_43a5992c2f.jpg",
+   "img": "https://minbaad.dk/fileadmin/_processed_/6/8/csm_rindom_unnamed_-_2026-12-15T104916.874_30cc3c8455.jpg",
    "cat": "Kapsejlads",
    "tjek": "2026-12-25"
   },
@@ -551,7 +560,7 @@
    "date": "2026-12-15",
    "title": "Danske sejltalenter i kamp mod verdenseliten ved U-VM i Portugal",
    "url": "https://minbaad.dk/nyhed/archive/2026/15/december/article/danske-sejltalenter-i-kamp-mod-verdenseliten-ved-u-vm-i-portugal/",
-   "img": "https://minbaad.dk/fileadmin/_processed_/0/d/csm_unge_-_2026-12-15T075837.127_5881695f4a.jpg",
+   "img": "https://minbaad.dk/fileadmin/_processed_/0/d/csm_unge_-_2026-12-15T075837.127_34928a6f18.jpg",
    "cat": "Kapsejlads",
    "tjek": "2026-12-25"
   },
@@ -652,8 +661,8 @@
    "date": "2026-12-14",
    "title": "– Det føltes som et biluheld: Førende solosejler ramt af voldsom bølge i Sydhavet",
    "url": "https://minbaad.dk/nyhed/archive/2026/14/december/article/det-foeltes-som-et-biluheld-foerende-solosejler-ramt-af-voldsom-boelge-i-sydhavet/",
-   "img": "https://minbaad.dk/fileadmin/_processed_/8/6/csm_golden_572440_1540825918099158_3675279859624094849_n_d0c1d246f0.jpg",
    "cat": "Kapsejlads",
+   "img": "https://minbaad.dk/fileadmin/_processed_/8/6/csm_golden_572440_1540825918099158_3675279859624094849_n_d0c1d246f0.jpg",
    "tjek": "2026-12-25"
   },
   {
@@ -797,6 +806,16 @@
    "tjek": "2026-12-25"
   },
   {
+   "key": "test-ukrainsk-grand-d600-overrasker-med-masser-af-koereglaede-med-blot-100-hk",
+   "source": "Motorbådsnyt",
+   "date": "2026-12-11",
+   "title": "Test: Ukrainsk Grand D600 overrasker med masser af køreglæde med blot 100 hk",
+   "url": "https://motorbaadsnyt.dk/nyhed/archive/2026/11/december/article/test-ukrainsk-grand-d600-overrasker-med-masser-af-koereglaede-med-blot-100-hk/",
+   "img": "https://motorbaadsnyt.dk/fileadmin/_processed_/8/1/csm_a_IMG_20261021_114825_ba49d6c1d9.jpg",
+   "cat": "Udstyr & både",
+   "tjek": "2026-12-25"
+  },
+  {
    "key": "kastrup-sejlere-krydsede-atlanten-efter-16-dages-laens-nu-maa-de-gaa-med-roede-bukser",
    "source": "Minbåd.dk",
    "date": "2026-12-11",
@@ -805,15 +824,6 @@
    "cat": "Tursejlads",
    "img": "https://minbaad.dk/fileadmin/_processed_/8/0/csm_ac_1706_10245945603515542_5932422561320604601_n_6cfc098386.jpg",
    "tjek": "2026-12-25"
-  },
-  {
-   "key": "test-ukrainsk-grand-d600-overrasker-med-masser-af-koereglaede-med-blot-100-hk",
-   "source": "Motorbådsnyt",
-   "date": "2026-12-11",
-   "title": "Test: Ukrainsk Grand D600 overrasker med masser af køreglæde med blot 100 hk",
-   "url": "https://motorbaadsnyt.dk/nyhed/archive/2026/11/december/article/test-ukrainsk-grand-d600-overrasker-med-masser-af-koereglaede-med-blot-100-hk/",
-   "img": "https://motorbaadsnyt.dk/fileadmin/_processed_/8/1/csm_a_IMG_20261021_114825_ba49d6c1d9.jpg",
-   "cat": "Udstyr & både"
   },
   {
    "key": "verdens-mest-vindende-ol-sejler-sir-ben-ainslie-vender-tilbage-som-skipper-og-rorsmand-paa-den-britiske-ac75e",
@@ -852,7 +862,8 @@
    "title": "Hallberg-Rassy 44 Mk II – se 50 minutters film fra den svenske skærgård",
    "url": "https://minbaad.dk/nyhed/archive/2026/10/december/article/hallberg-rassy-44-mk-ii-se-50-minutters-film-fra-den-svenske-skaergaard/",
    "cat": "Udstyr & både",
-   "img": "https://minbaad.dk/fileadmin/_processed_/1/1/csm_Hallberg-Rassy44MkIIsailing696ABylund_42ba99fe5d_2d65ea2d8d.jpg"
+   "img": "https://minbaad.dk/fileadmin/_processed_/1/1/csm_Hallberg-Rassy44MkIIsailing696ABylund_42ba99fe5d_2d65ea2d8d.jpg",
+   "tjek": "2026-12-25"
   },
   {
    "key": "michael-damsgaard-fra-lemvig-sejlklub-er-en-af-hverdagens-helte",
@@ -2893,15 +2904,6 @@
    "url": "https://minbaad.dk/nyhed/archive/2026/05/november/article/fragtskib-smadrede-elan-45-i-korsoer-nu-repareret-for-673000-kroner/",
    "img": "https://minbaad.dk/fileadmin/_processed_/3/0/csm_fragtskib_sejlbaad_korsoer_dt_c6b63a00a5.jpg",
    "cat": "Sikkerhed"
-  },
-  {
-   "key": "finsk-kabinebaad-finnmaster-p7-til-helaarssejlads-til-spaendende-pris",
-   "source": "Motorbådsnyt",
-   "date": "2026-11-05",
-   "title": "Finsk kabinebåd Finnmaster P7 til helårssejlads til spændende pris",
-   "url": "https://motorbaadsnyt.dk/nyhed/archive/2026/05/november/article/finsk-kabinebaad-finnmaster-p7-til-helaarssejlads-til-spaendende-pris/",
-   "img": "https://minbaad.dk/fileadmin/_processed_/3/9/csm_f_mirror-283-img-3466-1536x1024-1-1280x860_a0566384e6.jpg",
-   "cat": "Udstyr & både"
   }
  ]
 }
