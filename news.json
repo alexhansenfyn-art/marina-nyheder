@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-26T08:41:55+00:00",
+ "generated": "2026-12-26T15:19:12+00:00",
  "count": 1379,
  "arkiv": "news-arkiv.json",
  "arkiv_antal": 1079,
@@ -365,6 +365,16 @@
    "tjek": "2026-12-26"
   },
   {
+   "key": "nyt-projekt-skal-udvikle-danske-lystbaadehavne-som-baeredygtige-turismedrivere",
+   "source": "FLID Havne",
+   "date": "2026-12-18",
+   "title": "Nyt projekt skal udvikle danske lystbådehavne som bæredygtige turismedrivere",
+   "url": "https://flidhavne.dk/nyt-projekt-skal-udvikle-danske-lystbaadehavne-som-baeredygtige-turismedrivere/",
+   "img": "https://flidhavne.dk/wp-content/uploads/2026/12/Forsideforslag-6-scaled.jpg",
+   "cat": "Havneliv",
+   "tjek": "2026-12-26"
+  },
+  {
    "key": "baadmagasinet-34634",
    "source": "Bådmagasinet",
    "date": "2026-12-18",
@@ -382,16 +392,6 @@
    "url": "https://www.baadmagasinet.dk/nyheder/kortnyt/34635-gammelt-handvaerk-sikrer-aalborgs-over-100-ar-gamle-sejlskib-loa",
    "img": "https://www.baadmagasinet.dk/images/-----december26/loa_aalborg.jpeg",
    "cat": "Kultur & folk",
-   "tjek": "2026-12-26"
-  },
-  {
-   "key": "nyt-projekt-skal-udvikle-danske-lystbaadehavne-som-baeredygtige-turismedrivere",
-   "source": "FLID Havne",
-   "date": "2026-12-18",
-   "title": "Nyt projekt skal udvikle danske lystbådehavne som bæredygtige turismedrivere",
-   "url": "https://flidhavne.dk/nyt-projekt-skal-udvikle-danske-lystbaadehavne-som-baeredygtige-turismedrivere/",
-   "img": "https://flidhavne.dk/wp-content/uploads/2026/12/Forsideforslag-6-scaled.jpg",
-   "cat": "Havneliv",
    "tjek": "2026-12-26"
   },
   {
@@ -526,16 +526,6 @@
    "tjek": "2026-12-26"
   },
   {
-   "key": "baadmagasinet-34628",
-   "source": "Bådmagasinet",
-   "date": "2026-12-16",
-   "title": "Millionstøtte sikrer Skoleskibets kurs mod OL i Los Angeles",
-   "url": "https://www.baadmagasinet.dk/nyheder/kortnyt/34628-millionstotte-sikrer-skoleskibets-kurs-mod-ol-i-los-angeles",
-   "img": "https://www.baadmagasinet.dk/images/-----december26/skib_015-scaled.jpeg",
-   "cat": "Kultur & folk",
-   "tjek": "2026-12-26"
-  },
-  {
    "key": "dansketursejlere-thomas-og-tursejlerne-fra-nord-til-syd-fra-droem-til-afgang",
    "source": "Danske Tursejlere",
    "date": "2026-12-16",
@@ -543,6 +533,16 @@
    "url": "https://dansketursejlere.dk/thomas-og-tursejlerne-fra-nord-til-syd-fra-droem-til-afgang/",
    "img": "https://dansketursejlere.dk/wp-content/uploads/2026/12/Fra-nord-til-syd-1024x576.jpg",
    "cat": "Tursejlads",
+   "tjek": "2026-12-26"
+  },
+  {
+   "key": "baadmagasinet-34628",
+   "source": "Bådmagasinet",
+   "date": "2026-12-16",
+   "title": "Millionstøtte sikrer Skoleskibets kurs mod OL i Los Angeles",
+   "url": "https://www.baadmagasinet.dk/nyheder/kortnyt/34628-millionstotte-sikrer-skoleskibets-kurs-mod-ol-i-los-angeles",
+   "img": "https://www.baadmagasinet.dk/images/-----december26/skib_015-scaled.jpeg",
+   "cat": "Kultur & folk",
    "tjek": "2026-12-26"
   },
   {
@@ -843,8 +843,7 @@
    "title": "Martin Rasmussen: “Bådejerne må ikke ende som gidsler i kommunens boligplaner”",
    "url": "https://www.baadmagasinet.dk/nyheder/tema/havne/34622-martin-rasmussen-shipshape-badejerne-ma-ikke-ende-som-gidsler-i-kommunens-boligplaner",
    "img": "https://www.baadmagasinet.dk/images/-----december26/img_7185.jpeg",
-   "cat": "Havneliv",
-   "tjek": "2026-12-26"
+   "cat": "Havneliv"
   },
   {
    "key": "test-ukrainsk-grand-d600-overrasker-med-masser-af-koereglaede-med-blot-100-hk",
@@ -853,8 +852,7 @@
    "title": "Test: Ukrainsk Grand D600 overrasker med masser af køreglæde med blot 100 hk",
    "url": "https://motorbaadsnyt.dk/nyhed/archive/2026/11/december/article/test-ukrainsk-grand-d600-overrasker-med-masser-af-koereglaede-med-blot-100-hk/",
    "img": "https://motorbaadsnyt.dk/fileadmin/_processed_/8/1/csm_a_IMG_20261021_114825_ba49d6c1d9.jpg",
-   "cat": "Udstyr & både",
-   "tjek": "2026-12-26"
+   "cat": "Udstyr & både"
   },
   {
    "key": "kastrup-sejlere-krydsede-atlanten-efter-16-dages-laens-nu-maa-de-gaa-med-roede-bukser",
@@ -924,15 +922,6 @@
    "cat": "Udstyr & både"
   },
   {
-   "key": "baadmagasinet-34611",
-   "source": "Bådmagasinet",
-   "date": "2026-12-10",
-   "title": "Flere kommuner skruer på prisen - mange havne i sløj forfatning",
-   "url": "https://www.baadmagasinet.dk/nyheder/tema/havne/34611-flere-kommuner-skruer-pa-prisen-fastliggere-i-saeby-og-albaek-star-til-taksthop-pa-pladslejen",
-   "img": "https://www.baadmagasinet.dk/images/-----december26/jakobs_fiskerestaurant_saeby_2.jpg",
-   "cat": "Regler & takster"
-  },
-  {
    "key": "flid-soeger-en-kommunikationsmedarbejder",
    "source": "FLID Havne",
    "date": "2026-12-10",
@@ -940,6 +929,15 @@
    "url": "https://flidhavne.dk/flid-soeger-en-kommunikationsmedarbejder/",
    "img": "https://flidhavne.dk/wp-content/uploads/2026/05/PR-billede-rotated.jpg",
    "cat": "Foreninger"
+  },
+  {
+   "key": "baadmagasinet-34611",
+   "source": "Bådmagasinet",
+   "date": "2026-12-10",
+   "title": "Flere kommuner skruer på prisen - mange havne i sløj forfatning",
+   "url": "https://www.baadmagasinet.dk/nyheder/tema/havne/34611-flere-kommuner-skruer-pa-prisen-fastliggere-i-saeby-og-albaek-star-til-taksthop-pa-pladslejen",
+   "img": "https://www.baadmagasinet.dk/images/-----december26/jakobs_fiskerestaurant_saeby_2.jpg",
+   "cat": "Regler & takster"
   },
   {
    "key": "baadmagasinet-34616",
@@ -1508,15 +1506,6 @@
    "tjek": "2026-12-08"
   },
   {
-   "key": "dansksejlunion.dk/nyheder/2026/aarets-havn-2026-er-fundet",
-   "source": "Dansk Sejlunion",
-   "date": "2026-11-30",
-   "title": "Årets Havn 2026 er fundet",
-   "url": "https://dansksejlunion.dk/nyheder/2026/aarets-havn-2026-er-fundet",
-   "img": "https://dansksejlunion.dk/media/actf2q0d/a-rets-havn.jpg?width=1200&height=630",
-   "cat": "Jubilæum / priser"
-  },
-  {
    "key": "hent-praesentationerne-fra-efteraarsseminar-og-workshops-2026",
    "source": "FLID Havne",
    "date": "2026-11-30",
@@ -1524,6 +1513,15 @@
    "url": "https://flidhavne.dk/hent-praesentationerne-fra-efteraarsseminar-og-workshops-2026/",
    "img": "https://flidhavne.dk/wp-content/uploads/2026/11/Workshop-AI-Foto-Merete-Ettrup.jpg",
    "cat": "Havneliv"
+  },
+  {
+   "key": "dansksejlunion.dk/nyheder/2026/aarets-havn-2026-er-fundet",
+   "source": "Dansk Sejlunion",
+   "date": "2026-11-30",
+   "title": "Årets Havn 2026 er fundet",
+   "url": "https://dansksejlunion.dk/nyheder/2026/aarets-havn-2026-er-fundet",
+   "img": "https://dansksejlunion.dk/media/actf2q0d/a-rets-havn.jpg?width=1200&height=630",
+   "cat": "Jubilæum / priser"
   },
   {
    "key": "christensen-bagger-og-schmidt-tog-7-plads-ved-vm-i-drage-i-hongkong",
@@ -1909,21 +1907,21 @@
    "sum": "Sirena Yachts præsenterede deres 36 meter lange Sirena 118 på Cannes Yachting Festival. Rundvisning viste imponerende interiør med karbad, jacuzzi og madelevator."
   },
   {
-   "key": "baadmagasinet-34583",
-   "source": "Bådmagasinet",
-   "date": "2026-11-24",
-   "title": "Årets Havn - samt 'Skulderklap' er kåret",
-   "url": "https://www.baadmagasinet.dk/nyheder/tema/havne/34583-arets-havn-samt-skulderklap-er-karet",
-   "img": "https://www.baadmagasinet.dk/images/-----nov26/flid.jpg",
-   "cat": "Jubilæum / priser"
-  },
-  {
    "key": "dansketursejlere-aarets-havn-2026-er-fundet",
    "source": "Danske Tursejlere",
    "date": "2026-11-24",
    "title": "Årets Havn 2026 er fundet!",
    "url": "https://dansketursejlere.dk/aarets-havn-2026-er-fundet/",
    "img": "https://dansketursejlere.dk/wp-content/uploads/2026/11/DSC09939-2x1-1-1024x512.jpg",
+   "cat": "Jubilæum / priser"
+  },
+  {
+   "key": "baadmagasinet-34583",
+   "source": "Bådmagasinet",
+   "date": "2026-11-24",
+   "title": "Årets Havn - samt 'Skulderklap' er kåret",
+   "url": "https://www.baadmagasinet.dk/nyheder/tema/havne/34583-arets-havn-samt-skulderklap-er-karet",
+   "img": "https://www.baadmagasinet.dk/images/-----nov26/flid.jpg",
    "cat": "Jubilæum / priser"
   },
   {
@@ -2199,6 +2197,15 @@
    "cat": "Udstyr & både"
   },
   {
+   "key": "dansketursejlere-der-har-vaeret-gang-i-den-hos-danske-tursejlere",
+   "source": "Danske Tursejlere",
+   "date": "2026-11-18",
+   "title": "Der har været gang i den hos Danske Tursejlere",
+   "url": "https://dansketursejlere.dk/der-har-vaeret-gang-i-den-hos-danske-tursejlere/",
+   "img": "https://dansketursejlere.dk/wp-content/uploads/2026/11/20261112_154121-scaled-e1795010004592-1024x510.jpg",
+   "cat": "Foreninger"
+  },
+  {
    "key": "dansksejlunion.dk/nyheder/2026/windsurfing-til-de-yngste",
    "source": "Dansk Sejlunion",
    "date": "2026-11-18",
@@ -2214,15 +2221,6 @@
    "title": "Dansk Sejlunion: World Sailing mangler retning i afgørende spørgsmål om sejlsportens OL-fremtid",
    "url": "https://dansksejlunion.dk/nyheder/2026/dansk-sejlunion-world-sailing-mangler-retning-i-afgoerende-spoergsmaal-om-sejlsportens-ol-fremtid",
    "img": "https://dansksejlunion.dk/media/osrnivmn/image000000.jpeg?width=1200&height=630",
-   "cat": "Foreninger"
-  },
-  {
-   "key": "dansketursejlere-der-har-vaeret-gang-i-den-hos-danske-tursejlere",
-   "source": "Danske Tursejlere",
-   "date": "2026-11-18",
-   "title": "Der har været gang i den hos Danske Tursejlere",
-   "url": "https://dansketursejlere.dk/der-har-vaeret-gang-i-den-hos-danske-tursejlere/",
-   "img": "https://dansketursejlere.dk/wp-content/uploads/2026/11/20261112_154121-scaled-e1795010004592-1024x510.jpg",
    "cat": "Foreninger"
   },
   {
