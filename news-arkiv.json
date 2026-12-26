@@ -1,7 +1,27 @@
 {
- "generated": "2026-12-26T01:49:28+00:00",
- "count": 1077,
+ "generated": "2026-12-26T08:41:55+00:00",
+ "count": 1079,
  "items": [
+  {
+   "key": "baadmagasinet-34542",
+   "source": "Bådmagasinet",
+   "date": "2026-11-06",
+   "title": "Fyn Cup sænker deltagergebyret – sejlerne spiser alligevel ikke deres morgenmad!",
+   "url": "https://www.baadmagasinet.dk/nyheder/kapsejlads-2/34542-fyn-cup-saenker-deltagergebyret-sejlerne-spiser-alligevel-ikke-deres-morgenmad",
+   "img": "https://www.baadmagasinet.dk/images/----april25/skippermoede_2024_2.jpg",
+   "cat": "Kapsejlads",
+   "tjek": "2026-11-13"
+  },
+  {
+   "key": "baadmagasinet-34543",
+   "source": "Bådmagasinet",
+   "date": "2026-11-06",
+   "title": "Vejret driller også ARC+ - udskyder starten fra Gran Canaria",
+   "url": "https://www.baadmagasinet.dk/nyheder/kapsejlads-2/34543-vejret-driller-ogsa-arc-udskyder-starten-fra-gran-canaria",
+   "img": "https://www.baadmagasinet.dk/images/-----nov26/jesús__de_león_011126_arc_opening_ceremony_aq5a4270_2.jpg",
+   "cat": "Sikkerhed",
+   "tjek": "2026-11-13"
+  },
   {
    "key": "selden-mast-lancerer-ny-rullefoksystem-til-mindre-sejlbaade",
    "source": "Minbåd.dk",
@@ -6875,21 +6895,21 @@
    "img": "https://minbaad.dk/fileadmin/_processed_/5/5/csm_claus_hoej_top_354036_1238748077943529_4564479711143957985_n_8e7386c2ff.jpg"
   },
   {
-   "key": "90-unge-i-22-baade-indtager-havnene-i-uge-29",
-   "source": "FLID Havne",
-   "date": "2026-07-06",
-   "title": "90 unge i 22 både indtager havnene i uge 29",
-   "url": "https://flidhavne.dk/90-unge-i-22-baade-indtager-havnene-i-uge-29/",
-   "img": "https://flidhavne.dk/wp-content/uploads/2026/07/Emil-Seerup-Friendship-186.jpg",
-   "cat": "Havneliv"
-  },
-  {
    "key": "marinaguide-renoveret-betonbro-og-ny-flydebro-giver-flere-pladser-i-struer-havn",
    "source": "MarinaGuide",
    "date": "2026-07-06",
    "title": "Renoveret betonbro og ny flydebro skaber flere pladser i Struer Havn",
    "url": "https://marinaguide.dk/nyhed/renoveret-betonbro-og-ny-flydebro-giver-flere-pladser-i-struer-havn",
    "img": "https://marinaguide.dk/fileadmin/_processed_/7/b/csm_struer_ny_flydebro_4ecc80184e.jpg",
+   "cat": "Havneliv"
+  },
+  {
+   "key": "90-unge-i-22-baade-indtager-havnene-i-uge-29",
+   "source": "FLID Havne",
+   "date": "2026-07-06",
+   "title": "90 unge i 22 både indtager havnene i uge 29",
+   "url": "https://flidhavne.dk/90-unge-i-22-baade-indtager-havnene-i-uge-29/",
+   "img": "https://flidhavne.dk/wp-content/uploads/2026/07/Emil-Seerup-Friendship-186.jpg",
    "cat": "Havneliv"
   },
   {
