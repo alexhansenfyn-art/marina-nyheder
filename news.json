@@ -1,27 +1,36 @@
 {
- "generated": "2026-12-27T09:29:23+00:00",
- "count": 1382,
+ "generated": "2026-12-27T16:40:21+00:00",
+ "count": 1383,
  "arkiv": "news-arkiv.json",
- "arkiv_antal": 1082,
+ "arkiv_antal": 1083,
  "errors": [],
  "items": [
+  {
+   "key": "ronstan-orbit-el-spil-hal-din-spiler-eller-genua-hjem-paa-faa-sekunder",
+   "source": "Minbåd.dk",
+   "date": "2026-12-27",
+   "title": "Ronstan Orbit el-spil: Hal din spiler eller genua hjem på få sekunder",
+   "url": "https://minbaad.dk/nyhed/archive/2026/27/december/article/ronstan-orbit-el-spil-hal-din-spiler-eller-genua-hjem-paa-faa-sekunder/",
+   "img": "https://minbaad.dk/fileadmin/_processed_/5/8/csm_ronstan_fast_20261118_131608_192abf4b89.jpg",
+   "cat": "Udstyr & både"
+  },
+  {
+   "key": "steiner-navigator-7x50-giver-et-lyst-og-stabilt-billede",
+   "source": "Motorbådsnyt",
+   "date": "2026-12-27",
+   "title": "Steiner Navigator 7x50 giver et lyst og stabilt billede",
+   "url": "https://motorbaadsnyt.dk/nyhed/archive/2026/27/december/article/steiner-navigator-7x50-giver-et-lyst-og-stabilt-billede/",
+   "img": "https://minbaad.dk/fileadmin/_processed_/8/2/csm_69944e1295d75862458194-img_6d3c8d4d3c.jpeg",
+   "cat": "Udstyr & både"
+  },
   {
    "key": "lynnedslag-og-oedelagte-sejl-i-sydney-hobart-favorit-holder-foeringen",
    "source": "Minbåd.dk",
    "date": "2026-12-27",
    "title": "Lynnedslag og ødelagte sejl i Sydney Hobart – favorit holder føringen",
    "url": "https://minbaad.dk/nyhed/archive/2026/27/december/article/lynnedslag-og-oedelagte-sejl-i-sydney-hobart-favorit-holder-foeringen/",
-   "img": "https://minbaad.dk/fileadmin/_processed_/b/0/csm_r_81575334_1592798526017832_2216419738492328129_n_25160d49ee.jpg",
+   "img": "https://minbaad.dk/fileadmin/_processed_/b/0/csm_r_81575334_1592798526017832_2216419738492328129_n_e7325ec5af.jpg",
    "cat": "Kapsejlads"
-  },
-  {
-   "key": "steiner-navigator-7x50-giver-et-lyst-og-stabilt-billede",
-   "source": "Minbåd.dk",
-   "date": "2026-12-27",
-   "title": "Steiner Navigator 7x50 giver et lyst og stabilt billede",
-   "url": "https://minbaad.dk/nyhed/archive/2026/27/december/article/steiner-navigator-7x50-giver-et-lyst-og-stabilt-billede/",
-   "img": "https://minbaad.dk/fileadmin/_processed_/8/2/csm_69944e1295d75862458194-img_6d3c8d4d3c.jpeg",
-   "cat": "Udstyr & både"
   },
   {
    "key": "baadmagasinet-34649",
@@ -38,7 +47,7 @@
    "date": "2026-12-26",
    "title": "Gulddrengen Slingsby i front i Sydney Hobart – 91 både sendt ud i julestorm - se flot video fra starten",
    "url": "https://minbaad.dk/nyhed/archive/2026/26/december/article/gulddrengen-slingsby-i-front-i-sydney-hobart-91-baade-sendt-ud-i-julestorm-se-flot-video-fra-starten/",
-   "img": "https://minbaad.dk/fileadmin/_processed_/2/e/csm_s9tttttttttttt71670032_1186352621051873_3783275556963628604_n_9f5d1695a2.jpg",
+   "img": "https://minbaad.dk/fileadmin/_processed_/2/e/csm_s9tttttttttttt71670032_1186352621051873_3783275556963628604_n_a76b49725b.jpg",
    "cat": "Kapsejlads"
   },
   {
@@ -51,22 +60,22 @@
    "cat": "Foreninger"
   },
   {
-   "key": "ny-kompakt-redningsplatform-fra-ocean-safety-til-sejlads-i-indre-farvande",
-   "source": "Motorbådsnyt",
-   "date": "2026-12-25",
-   "title": "Ny kompakt redningsplatform fra Ocean Safety til sejlads i indre farvande",
-   "url": "https://motorbaadsnyt.dk/nyhed/archive/2026/25/december/article/ny-kompakt-redningsplatform-fra-ocean-safety-til-sejlads-i-indre-farvande/",
-   "img": "https://minbaad.dk/fileadmin/_processed_/f/a/csm_JON_BUOY_EVAC__Fra_Taske_til_Redningsflaade_luft_ffff047386.png",
-   "cat": "Udstyr & både"
-  },
-  {
    "key": "19-aarig-iqfoil-sejler-udvikler-gratis-spil-med-foilracing",
    "source": "Minbåd.dk",
    "date": "2026-12-25",
    "title": "19-årig iQFOiL-sejler udvikler gratis spil med foilracing",
    "url": "https://minbaad.dk/nyhed/archive/2026/25/december/article/19-aarig-iqfoil-sejler-udvikler-gratis-spil-med-foilracing/",
-   "img": "https://minbaad.dk/fileadmin/_processed_/3/5/csm_iq_spil_unnamed_1dac0c1a52.jpg",
+   "img": "https://minbaad.dk/fileadmin/_processed_/3/5/csm_iq_spil_unnamed_21a27789e7.jpg",
    "cat": "Kapsejlads"
+  },
+  {
+   "key": "ny-kompakt-redningsplatform-fra-ocean-safety-til-sejlads-i-indre-farvande",
+   "source": "Minbåd.dk",
+   "date": "2026-12-25",
+   "title": "Ny kompakt redningsplatform fra Ocean Safety til sejlads i indre farvande",
+   "url": "https://minbaad.dk/nyhed/archive/2026/25/december/article/ny-kompakt-redningsplatform-fra-ocean-safety-til-sejlads-i-indre-farvande/",
+   "img": "https://minbaad.dk/fileadmin/_processed_/f/a/csm_JON_BUOY_EVAC__Fra_Taske_til_Redningsflaade_luft_2ccb1e577f.png",
+   "cat": "Udstyr & både"
   },
   {
    "key": "baadmagasinet-34650",
@@ -195,15 +204,6 @@
    "cat": "Udstyr & både"
   },
   {
-   "key": "baadmagasinet-34644",
-   "source": "Bådmagasinet",
-   "date": "2026-12-22",
-   "title": "Tempo-konkurs skaber navneforvirring – men på Ishøj Havn fortsætter alt som hidtil",
-   "url": "https://www.baadmagasinet.dk/nyheder/branchenyt/34644-tempo-konkurs-skaber-navneforvirring-men-pa-ishoj-havn-fortsaetter-alt-som-hidtil",
-   "img": "https://www.baadmagasinet.dk/images/-----december26/tempo_navnet.jpg",
-   "cat": "Udstyr & både"
-  },
-  {
    "key": "baadmagasinet-34642",
    "source": "Bådmagasinet",
    "date": "2026-12-22",
@@ -211,6 +211,15 @@
    "url": "https://www.baadmagasinet.dk/nyheder/kortnyt/34642-tabt-vhf-radio-drev-540-somil-over-nordsoen-og-virker-stadig",
    "img": "https://www.baadmagasinet.dk/images/-----december26/whf_forside.jpg",
    "cat": "Andet"
+  },
+  {
+   "key": "baadmagasinet-34644",
+   "source": "Bådmagasinet",
+   "date": "2026-12-22",
+   "title": "Tempo-konkurs skaber navneforvirring – men på Ishøj Havn fortsætter alt som hidtil",
+   "url": "https://www.baadmagasinet.dk/nyheder/branchenyt/34644-tempo-konkurs-skaber-navneforvirring-men-pa-ishoj-havn-fortsaetter-alt-som-hidtil",
+   "img": "https://www.baadmagasinet.dk/images/-----december26/tempo_navnet.jpg",
+   "cat": "Udstyr & både"
   },
   {
    "key": "norsk-solosejler-helga-marie-i-haardt-opgoer-med-golden-globe-race",
@@ -320,7 +329,7 @@
    "date": "2026-12-19",
    "title": "68-årig solosejler slynget hen over bommen i ni meter høje bølger og hang med hoved nedad",
    "url": "https://minbaad.dk/nyhed/archive/2026/19/december/article/68-aarig-solosejler-slynget-hen-over-bommen-i-ni-meter-hoeje-boelger-og-hang-med-hoved-nedad/",
-   "img": "https://minbaad.dk/fileadmin/_processed_/b/5/csm_golden_0_1036837758826764_7554262287841255471_n_9a2d0eeea0.jpg",
+   "img": "https://minbaad.dk/fileadmin/_processed_/b/5/csm_golden_0_1036837758826764_7554262287841255471_n_a15443612e.jpg",
    "cat": "Sikkerhed",
    "tjek": "2026-12-27"
   },
@@ -340,7 +349,7 @@
    "date": "2026-12-19",
    "title": "FLID får del i millionprojekt, der skal skabe helårsturisme i danske lystbådehavne",
    "url": "https://minbaad.dk/nyhed/archive/2026/19/december/article/flid-faar-del-i-millionprojekt-der-skal-skabe-helaarsturisme-i-danske-lystbaadehavne/",
-   "img": "https://minbaad.dk/fileadmin/_processed_/5/b/csm_sv_MG_20180812_103056_4cd5f6375d.jpg",
+   "img": "https://minbaad.dk/fileadmin/_processed_/5/b/csm_sv_MG_20180812_103056_9c9f723cb1.jpg",
    "cat": "Havneliv",
    "tjek": "2026-12-27"
   },
@@ -450,7 +459,7 @@
    "date": "2026-12-17",
    "title": "The Ocean Race: Fire sejlere på 14.000 sømil nonstop sejlads fra Spanien til New Zealand",
    "url": "https://minbaad.dk/nyhed/archive/2026/17/december/article/the-ocean-race-fire-sejlere-paa-14000-soemil-nonstop-sejlads-fra-spanien-til-new-zealand/",
-   "img": "https://minbaad.dk/fileadmin/_processed_/4/a/csm_re_FUC3jhAw_1c0083d76d.jpeg",
+   "img": "https://minbaad.dk/fileadmin/_processed_/4/a/csm_re_FUC3jhAw_7e990d2893.jpeg",
    "cat": "Kapsejlads",
    "tjek": "2026-12-27"
   },
@@ -460,7 +469,7 @@
    "date": "2026-12-17",
    "title": "Columbus Marine fortsætter støtten til Sejlsportsligaen og dansk klubsejlads",
    "url": "https://minbaad.dk/nyhed/archive/2026/17/december/article/columbus-marine-fortsaetter-stoetten-til-sejlsportsligaen-og-dansk-klubsejlads/",
-   "img": "https://minbaad.dk/fileadmin/_processed_/6/2/csm_columbus_marine_0261118_141930_fd6675d64c.jpg",
+   "img": "https://minbaad.dk/fileadmin/_processed_/6/2/csm_columbus_marine_0261118_141930_168ae11154.jpg",
    "cat": "Foreninger",
    "tjek": "2026-12-27"
   },
@@ -541,7 +550,7 @@
    "date": "2026-12-16",
    "title": "Finsk værft skal bygge Baltic 128 fods katamaran",
    "url": "https://minbaad.dk/nyhed/archive/2026/16/december/article/finsk-vaerft-skal-bygge-baltic-128-fods-katamaran/",
-   "img": "https://minbaad.dk/fileadmin/_processed_/7/5/csm_Baltic-128-Catamaran_profile__1__c04e70c563.jpg",
+   "img": "https://minbaad.dk/fileadmin/_processed_/7/5/csm_Baltic-128-Catamaran_profile__1__40f1e6c389.jpg",
    "cat": "Udstyr & både",
    "tjek": "2026-12-27"
   },
@@ -591,7 +600,7 @@
    "date": "2026-12-15",
    "title": "Formand Anne Sofie Munk-Hansen bliver ny direktør for Kongelig Dansk Yachtklub",
    "url": "https://minbaad.dk/nyhed/archive/2026/15/december/article/formand-anne-sofie-munk-hansen-bliver-ny-direktoer-for-kongelig-dansk-yachtklub/",
-   "img": "https://minbaad.dk/fileadmin/_processed_/c/2/csm_anne_sofie_G_20260321_150025_ab4f79230d.jpg",
+   "img": "https://minbaad.dk/fileadmin/_processed_/c/2/csm_anne_sofie_G_20260321_150025_947f01a400.jpg",
    "cat": "Foreninger",
    "tjek": "2026-12-27"
   },
@@ -631,8 +640,8 @@
    "date": "2026-12-15",
    "title": "Danske sejltalenter i kamp mod verdenseliten ved U-VM i Portugal",
    "url": "https://minbaad.dk/nyhed/archive/2026/15/december/article/danske-sejltalenter-i-kamp-mod-verdenseliten-ved-u-vm-i-portugal/",
-   "cat": "Kapsejlads",
    "img": "https://minbaad.dk/fileadmin/_processed_/0/d/csm_unge_-_2026-12-15T075837.127_34928a6f18.jpg",
+   "cat": "Kapsejlads",
    "tjek": "2026-12-27"
   },
   {
@@ -837,6 +846,16 @@
    "tjek": "2026-12-20"
   },
   {
+   "key": "svenske-paer-nyman-er-sikkert-i-havn-efter-18-doegn-med-noedrig-i-det-indiske-ocean",
+   "source": "Minbåd.dk",
+   "date": "2026-12-12",
+   "title": "Svenske Pär Nyman er sikkert i havn efter 18 døgn med nødrig i Det Indiske Ocean",
+   "url": "https://minbaad.dk/nyhed/archive/2026/12/december/article/svenske-paer-nyman-er-sikkert-i-havn-efter-18-doegn-med-noedrig-i-det-indiske-ocean/",
+   "cat": "Kapsejlads",
+   "img": "https://minbaad.dk/fileadmin/_processed_/0/4/csm_sv_945638581_17921683065541579_785677012694421023_n_6e060014c4.jpg",
+   "tjek": "2026-12-27"
+  },
+  {
    "key": "drop-tung-vinterpresenning-toptex-vejer-kun-160-gram-pr-kvadratmeter-og-lader-baaden-aande",
    "source": "Motorbådsnyt",
    "date": "2026-12-12",
@@ -853,17 +872,7 @@
    "title": "Martin Rasmussen: “Bådejerne må ikke ende som gidsler i kommunens boligplaner”",
    "url": "https://www.baadmagasinet.dk/nyheder/tema/havne/34622-martin-rasmussen-shipshape-badejerne-ma-ikke-ende-som-gidsler-i-kommunens-boligplaner",
    "img": "https://www.baadmagasinet.dk/images/-----december26/img_7185.jpeg",
-   "cat": "Havneliv",
-   "tjek": "2026-12-27"
-  },
-  {
-   "key": "svenske-paer-nyman-er-sikkert-i-havn-efter-18-doegn-med-noedrig-i-det-indiske-ocean",
-   "source": "Minbåd.dk",
-   "date": "2026-12-12",
-   "title": "Svenske Pär Nyman er sikkert i havn efter 18 døgn med nødrig i Det Indiske Ocean",
-   "url": "https://minbaad.dk/nyhed/archive/2026/12/december/article/svenske-paer-nyman-er-sikkert-i-havn-efter-18-doegn-med-noedrig-i-det-indiske-ocean/",
-   "cat": "Kapsejlads",
-   "img": "https://minbaad.dk/fileadmin/_processed_/0/4/csm_sv_945638581_17921683065541579_785677012694421023_n_6e060014c4.jpg"
+   "cat": "Havneliv"
   },
   {
    "key": "bitter-afslutning-i-rio-ulovlige-gps-ure-sendte-danske-sejlere-ud-af-ssl-gold-cup",
@@ -2894,15 +2903,6 @@
    "url": "https://motorbaadsnyt.dk/nyhed/archive/2026/06/november/article/ny-sargo-32-faar-mere-plads-og-kan-noejes-med-en-motor/",
    "img": "https://motorbaadsnyt.dk/fileadmin/_processed_/d/f/csm_sargo32-crop_66bdcf4380.jpg",
    "cat": "Udstyr & både"
-  },
-  {
-   "key": "ny-x-15-klasse-skal-goere-wingfoil-til-kapsejlads-med-ens-udstyr",
-   "source": "Minbåd.dk",
-   "date": "2026-11-06",
-   "title": "Ny X-15-klasse skal gøre wingfoil til tættere kapsejlads med ens udstyr",
-   "url": "https://minbaad.dk/nyhed/archive/2026/06/november/article/ny-x-15-klasse-skal-goere-wingfoil-til-kapsejlads-med-ens-udstyr/",
-   "cat": "Kapsejlads",
-   "img": "https://minbaad.dk/fileadmin/_processed_/f/7/csm_X-15-CLASS-IBIZA-WORLDS-03-11-2764-of-158_ebc3ba6271.jpg"
   }
  ]
 }
