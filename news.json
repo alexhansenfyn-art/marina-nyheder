@@ -1,18 +1,27 @@
 {
- "generated": "2026-12-28T01:09:04+00:00",
- "count": 1383,
+ "generated": "2026-12-28T08:10:15+00:00",
+ "count": 1385,
  "arkiv": "news-arkiv.json",
- "arkiv_antal": 1083,
+ "arkiv_antal": 1085,
  "errors": [],
  "items": [
   {
-   "key": "ronstan-orbit-el-spil-hal-din-spiler-eller-genua-hjem-paa-faa-sekunder",
+   "key": "tribeca-loyal-kun-24-soemil-fra-sejr-i-sydney-hobart-rival-syv-soemil-efter",
    "source": "Minbåd.dk",
-   "date": "2026-12-27",
-   "title": "Ronstan Orbit el-spil: Hal din spiler eller genua hjem på få sekunder",
-   "url": "https://minbaad.dk/nyhed/archive/2026/27/december/article/ronstan-orbit-el-spil-hal-din-spiler-eller-genua-hjem-paa-faa-sekunder/",
-   "img": "https://minbaad.dk/fileadmin/_processed_/5/8/csm_ronstan_fast_20261118_131608_192abf4b89.jpg",
-   "cat": "Udstyr & både"
+   "date": "2026-12-28",
+   "title": "Tribeca LOYAL kun 24 sømil fra sejr i Sydney Hobart – rival syv sømil efter",
+   "url": "https://minbaad.dk/nyhed/archive/2026/28/december/article/tribeca-loyal-kun-24-soemil-fra-sejr-i-sydney-hobart-rival-syv-soemil-efter/",
+   "img": "https://minbaad.dk/fileadmin/_processed_/c/c/csm_rol_ttttooo_1708852764062586_76693418255391022_n.jp_g_b6ac7d97d4.jpg",
+   "cat": "Kapsejlads"
+  },
+  {
+   "key": "baadmagasinet-34656",
+   "source": "Bådmagasinet",
+   "date": "2026-12-28",
+   "title": "Hvorfor betyder rødt STOP på land – men SEJL på vand?",
+   "url": "https://www.baadmagasinet.dk/nyheder/kortnyt/34656-hvorfor-betyder-rodt-stop-pa-land-men-sejl-pa-vand",
+   "img": "https://www.baadmagasinet.dk/images/-----december26/limfjordens_broer.jpeg",
+   "cat": "Regler & takster"
   },
   {
    "key": "steiner-navigator-7x50-giver-et-lyst-og-stabilt-billede",
@@ -24,12 +33,21 @@
    "cat": "Udstyr & både"
   },
   {
+   "key": "ronstan-orbit-el-spil-hal-din-spiler-eller-genua-hjem-paa-faa-sekunder",
+   "source": "Minbåd.dk",
+   "date": "2026-12-27",
+   "title": "Ronstan Orbit el-spil: Hal din spiler eller genua hjem på få sekunder",
+   "url": "https://minbaad.dk/nyhed/archive/2026/27/december/article/ronstan-orbit-el-spil-hal-din-spiler-eller-genua-hjem-paa-faa-sekunder/",
+   "img": "https://minbaad.dk/fileadmin/_processed_/5/8/csm_ronstan_fast_20261118_131608_b43a51e787.jpg",
+   "cat": "Udstyr & både"
+  },
+  {
    "key": "lynnedslag-og-oedelagte-sejl-i-sydney-hobart-favorit-holder-foeringen",
    "source": "Minbåd.dk",
    "date": "2026-12-27",
    "title": "Lynnedslag og ødelagte sejl i Sydney Hobart – favorit holder føringen",
    "url": "https://minbaad.dk/nyhed/archive/2026/27/december/article/lynnedslag-og-oedelagte-sejl-i-sydney-hobart-favorit-holder-foeringen/",
-   "img": "https://minbaad.dk/fileadmin/_processed_/b/0/csm_r_81575334_1592798526017832_2216419738492328129_n_e7325ec5af.jpg",
+   "img": "https://minbaad.dk/fileadmin/_processed_/b/0/csm_r_81575334_1592798526017832_2216419738492328129_n_25160d49ee.jpg",
    "cat": "Kapsejlads"
   },
   {
@@ -65,7 +83,7 @@
    "date": "2026-12-25",
    "title": "19-årig iQFOiL-sejler udvikler gratis spil med foilracing",
    "url": "https://minbaad.dk/nyhed/archive/2026/25/december/article/19-aarig-iqfoil-sejler-udvikler-gratis-spil-med-foilracing/",
-   "img": "https://minbaad.dk/fileadmin/_processed_/3/5/csm_iq_spil_unnamed_21a27789e7.jpg",
+   "img": "https://minbaad.dk/fileadmin/_processed_/3/5/csm_iq_spil_unnamed_1dac0c1a52.jpg",
    "cat": "Kapsejlads"
   },
   {
@@ -337,7 +355,7 @@
    "date": "2026-12-19",
    "title": "68-årig solosejler slynget hen over bommen i ni meter høje bølger og hang med hoved nedad",
    "url": "https://minbaad.dk/nyhed/archive/2026/19/december/article/68-aarig-solosejler-slynget-hen-over-bommen-i-ni-meter-hoeje-boelger-og-hang-med-hoved-nedad/",
-   "img": "https://minbaad.dk/fileadmin/_processed_/b/5/csm_golden_0_1036837758826764_7554262287841255471_n_a15443612e.jpg",
+   "img": "https://minbaad.dk/fileadmin/_processed_/b/5/csm_golden_0_1036837758826764_7554262287841255471_n_9a2d0eeea0.jpg",
    "cat": "Sikkerhed",
    "tjek": "2026-12-28"
   },
@@ -357,7 +375,7 @@
    "date": "2026-12-19",
    "title": "FLID får del i millionprojekt, der skal skabe helårsturisme i danske lystbådehavne",
    "url": "https://minbaad.dk/nyhed/archive/2026/19/december/article/flid-faar-del-i-millionprojekt-der-skal-skabe-helaarsturisme-i-danske-lystbaadehavne/",
-   "img": "https://minbaad.dk/fileadmin/_processed_/5/b/csm_sv_MG_20180812_103056_9c9f723cb1.jpg",
+   "img": "https://minbaad.dk/fileadmin/_processed_/5/b/csm_sv_MG_20180812_103056_4cd5f6375d.jpg",
    "cat": "Havneliv",
    "tjek": "2026-12-28"
   },
@@ -467,7 +485,7 @@
    "date": "2026-12-17",
    "title": "The Ocean Race: Fire sejlere på 14.000 sømil nonstop sejlads fra Spanien til New Zealand",
    "url": "https://minbaad.dk/nyhed/archive/2026/17/december/article/the-ocean-race-fire-sejlere-paa-14000-soemil-nonstop-sejlads-fra-spanien-til-new-zealand/",
-   "img": "https://minbaad.dk/fileadmin/_processed_/4/a/csm_re_FUC3jhAw_7e990d2893.jpeg",
+   "img": "https://minbaad.dk/fileadmin/_processed_/4/a/csm_re_FUC3jhAw_1c0083d76d.jpeg",
    "cat": "Kapsejlads",
    "tjek": "2026-12-28"
   },
@@ -477,7 +495,7 @@
    "date": "2026-12-17",
    "title": "Columbus Marine fortsætter støtten til Sejlsportsligaen og dansk klubsejlads",
    "url": "https://minbaad.dk/nyhed/archive/2026/17/december/article/columbus-marine-fortsaetter-stoetten-til-sejlsportsligaen-og-dansk-klubsejlads/",
-   "img": "https://minbaad.dk/fileadmin/_processed_/6/2/csm_columbus_marine_0261118_141930_168ae11154.jpg",
+   "img": "https://minbaad.dk/fileadmin/_processed_/6/2/csm_columbus_marine_0261118_141930_fd6675d64c.jpg",
    "cat": "Foreninger",
    "tjek": "2026-12-28"
   },
@@ -558,7 +576,7 @@
    "date": "2026-12-16",
    "title": "Finsk værft skal bygge Baltic 128 fods katamaran",
    "url": "https://minbaad.dk/nyhed/archive/2026/16/december/article/finsk-vaerft-skal-bygge-baltic-128-fods-katamaran/",
-   "img": "https://minbaad.dk/fileadmin/_processed_/7/5/csm_Baltic-128-Catamaran_profile__1__40f1e6c389.jpg",
+   "img": "https://minbaad.dk/fileadmin/_processed_/7/5/csm_Baltic-128-Catamaran_profile__1__c04e70c563.jpg",
    "cat": "Udstyr & både",
    "tjek": "2026-12-28"
   },
@@ -608,7 +626,7 @@
    "date": "2026-12-15",
    "title": "Formand Anne Sofie Munk-Hansen bliver ny direktør for Kongelig Dansk Yachtklub",
    "url": "https://minbaad.dk/nyhed/archive/2026/15/december/article/formand-anne-sofie-munk-hansen-bliver-ny-direktoer-for-kongelig-dansk-yachtklub/",
-   "img": "https://minbaad.dk/fileadmin/_processed_/c/2/csm_anne_sofie_G_20260321_150025_947f01a400.jpg",
+   "img": "https://minbaad.dk/fileadmin/_processed_/c/2/csm_anne_sofie_G_20260321_150025_ab4f79230d.jpg",
    "cat": "Foreninger",
    "tjek": "2026-12-28"
   },
@@ -648,8 +666,8 @@
    "date": "2026-12-15",
    "title": "Danske sejltalenter i kamp mod verdenseliten ved U-VM i Portugal",
    "url": "https://minbaad.dk/nyhed/archive/2026/15/december/article/danske-sejltalenter-i-kamp-mod-verdenseliten-ved-u-vm-i-portugal/",
-   "img": "https://minbaad.dk/fileadmin/_processed_/0/d/csm_unge_-_2026-12-15T075837.127_34928a6f18.jpg",
    "cat": "Kapsejlads",
+   "img": "https://minbaad.dk/fileadmin/_processed_/0/d/csm_unge_-_2026-12-15T075837.127_34928a6f18.jpg",
    "tjek": "2026-12-28"
   },
   {
@@ -730,7 +748,8 @@
    "title": "– Det føltes som et biluheld: Førende solosejler ramt af voldsom bølge i Sydhavet",
    "url": "https://minbaad.dk/nyhed/archive/2026/14/december/article/det-foeltes-som-et-biluheld-foerende-solosejler-ramt-af-voldsom-boelge-i-sydhavet/",
    "cat": "Kapsejlads",
-   "img": "https://minbaad.dk/fileadmin/_processed_/8/6/csm_golden_572440_1540825918099158_3675279859624094849_n_d0c1d246f0.jpg"
+   "img": "https://minbaad.dk/fileadmin/_processed_/8/6/csm_golden_572440_1540825918099158_3675279859624094849_n_d0c1d246f0.jpg",
+   "tjek": "2026-12-28"
   },
   {
    "key": "sponsorindhold-live-casino-spil-i-havnen-forbindelse-og-spilleregler",
@@ -739,7 +758,8 @@
    "title": "Sponsorindhold: Live casino spil i havnen: Forbindelse og spilleregler",
    "url": "https://minbaad.dk/nyhed/archive/2026/14/december/article/sponsorindhold-live-casino-spil-i-havnen-forbindelse-og-spilleregler/",
    "cat": "Andet",
-   "img": "https://minbaad.dk/fileadmin/_processed_/7/e/csm_sp_1206_105103_29295d7124.jpg"
+   "img": "https://minbaad.dk/fileadmin/_processed_/7/e/csm_sp_1206_105103_29295d7124.jpg",
+   "tjek": "2026-12-28"
   },
   {
    "key": "maa-baaden-ligge-i-vandet-hele-vinteren-pantaenius-svarer-paa-sejlernes-bekymringer",
@@ -848,15 +868,6 @@
    "tjek": "2026-12-20"
   },
   {
-   "key": "svenske-paer-nyman-er-sikkert-i-havn-efter-18-doegn-med-noedrig-i-det-indiske-ocean",
-   "source": "Minbåd.dk",
-   "date": "2026-12-12",
-   "title": "Svenske Pär Nyman er sikkert i havn efter 18 døgn med nødrig i Det Indiske Ocean",
-   "url": "https://minbaad.dk/nyhed/archive/2026/12/december/article/svenske-paer-nyman-er-sikkert-i-havn-efter-18-doegn-med-noedrig-i-det-indiske-ocean/",
-   "cat": "Kapsejlads",
-   "img": "https://minbaad.dk/fileadmin/_processed_/0/4/csm_sv_945638581_17921683065541579_785677012694421023_n_6e060014c4.jpg"
-  },
-  {
    "key": "drop-tung-vinterpresenning-toptex-vejer-kun-160-gram-pr-kvadratmeter-og-lader-baaden-aande",
    "source": "Motorbådsnyt",
    "date": "2026-12-12",
@@ -873,6 +884,15 @@
    "url": "https://www.baadmagasinet.dk/nyheder/tema/havne/34622-martin-rasmussen-shipshape-badejerne-ma-ikke-ende-som-gidsler-i-kommunens-boligplaner",
    "img": "https://www.baadmagasinet.dk/images/-----december26/img_7185.jpeg",
    "cat": "Havneliv"
+  },
+  {
+   "key": "svenske-paer-nyman-er-sikkert-i-havn-efter-18-doegn-med-noedrig-i-det-indiske-ocean",
+   "source": "Minbåd.dk",
+   "date": "2026-12-12",
+   "title": "Svenske Pär Nyman er sikkert i havn efter 18 døgn med nødrig i Det Indiske Ocean",
+   "url": "https://minbaad.dk/nyhed/archive/2026/12/december/article/svenske-paer-nyman-er-sikkert-i-havn-efter-18-doegn-med-noedrig-i-det-indiske-ocean/",
+   "cat": "Kapsejlads",
+   "img": "https://minbaad.dk/fileadmin/_processed_/0/4/csm_sv_945638581_17921683065541579_785677012694421023_n_6e060014c4.jpg"
   },
   {
    "key": "bitter-afslutning-i-rio-ulovlige-gps-ure-sendte-danske-sejlere-ud-af-ssl-gold-cup",
@@ -2884,25 +2904,6 @@
    "url": "https://minbaad.dk/nyhed/archive/2026/07/november/article/29-aarige-laperche-paa-vej-mod-sejr-i-route-du-rhum-med-megatrimaran-men-de-sidste-soemil-kan-blive-farlige/",
    "cat": "Kapsejlads",
    "img": "https://minbaad.dk/fileadmin/_processed_/e/b/csm_SVR-Lazartigue_372f1d48f0.png"
-  },
-  {
-   "key": "baadmagasinet-34547",
-   "source": "Bådmagasinet",
-   "date": "2026-11-07",
-   "title": "Francesco Bruni sluttede på VM-podiet i Cannes",
-   "url": "https://www.baadmagasinet.dk/nyheder/kapsejlads-2/34547-francesco-bruni-sluttede-pa-vm-podiet-i-cannes",
-   "img": "https://www.baadmagasinet.dk/images/-----nov26/rs21_world_championship_2026__code_zero_digital_for_rs_sailing_3.jpg",
-   "cat": "Kapsejlads",
-   "tjek": "2026-11-14"
-  },
-  {
-   "key": "ny-sargo-32-faar-mere-plads-og-kan-noejes-med-en-motor",
-   "source": "Motorbådsnyt",
-   "date": "2026-11-06",
-   "title": "Ny Sargo 32 får mere plads og kan nøjes med én motor",
-   "url": "https://motorbaadsnyt.dk/nyhed/archive/2026/06/november/article/ny-sargo-32-faar-mere-plads-og-kan-noejes-med-en-motor/",
-   "img": "https://motorbaadsnyt.dk/fileadmin/_processed_/d/f/csm_sargo32-crop_66bdcf4380.jpg",
-   "cat": "Udstyr & både"
   }
  ]
 }
