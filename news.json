@@ -1,18 +1,18 @@
 {
- "generated": "2026-12-30T11:21:12+00:00",
- "count": 1390,
+ "generated": "2026-12-30T18:45:02+00:00",
+ "count": 1391,
  "arkiv": "news-arkiv.json",
- "arkiv_antal": 1090,
+ "arkiv_antal": 1091,
  "errors": [],
  "items": [
   {
-   "key": "sun-fast-3300-snupper-irc-sejr-i-sydney-hobart-foran-tomandsbaaden-jpk-1050",
+   "key": "fra-en-til-170-j-70ere-nu-gaar-sejlsportsligaens-fader-peter-wolsing-paa-pension",
    "source": "Minbåd.dk",
    "date": "2026-12-30",
-   "title": "Sun Fast 3300 snupper IRC-sejr i Sydney Hobart foran tomandsbåden JPK 10.50",
-   "url": "https://minbaad.dk/nyhed/archive/2026/30/december/article/sun-fast-3300-snupper-irc-sejr-i-sydney-hobart-foran-tomandsbaaden-jpk-1050/",
-   "img": "https://minbaad.dk/fileadmin/_processed_/b/2/csm_a_m4451_SYHO_2612sg_30081235_18e64cd8d7.jpg",
-   "cat": "Kapsejlads"
+   "title": "Fra én til 170 J/70'ere - nu går Sejlsportsligaens fader Peter Wolsing på pension",
+   "url": "https://minbaad.dk/nyhed/archive/2026/30/december/article/fra-en-til-170-j-70ere-nu-gaar-sejlsportsligaens-fader-peter-wolsing-paa-pension/",
+   "img": "https://minbaad.dk/fileadmin/_processed_/7/1/csm_csm_wolsing23805524_10155761118653955_1778616074_hghn_7d357583c5_f13d328a89.jpg",
+   "cat": "Kultur & folk"
   },
   {
    "key": "ny-spinlock-redningsvest-med-3d-lunge-holder-munden-hoejere-over-vandet",
@@ -24,6 +24,15 @@
    "cat": "Udstyr & både"
   },
   {
+   "key": "sun-fast-3300-snupper-irc-sejr-i-sydney-hobart-foran-tomandsbaaden-jpk-1050",
+   "source": "Minbåd.dk",
+   "date": "2026-12-30",
+   "title": "Sun Fast 3300 snupper IRC-sejr i Sydney Hobart foran tomandsbåden JPK 10.50",
+   "url": "https://minbaad.dk/nyhed/archive/2026/30/december/article/sun-fast-3300-snupper-irc-sejr-i-sydney-hobart-foran-tomandsbaaden-jpk-1050/",
+   "img": "https://minbaad.dk/fileadmin/_processed_/b/2/csm_a_m4451_SYHO_2612sg_30081235_c43f729b73.jpg",
+   "cat": "Kapsejlads"
+  },
+  {
    "key": "baadmagasinet-34654",
    "source": "Bådmagasinet",
    "date": "2026-12-30",
@@ -33,15 +42,6 @@
    "cat": "Udstyr & både"
   },
   {
-   "key": "trimaran-rammer-klipper-70-aarig-solosejler-reddet-i-spanien",
-   "source": "Minbåd.dk",
-   "date": "2026-12-29",
-   "title": "Trimaran rammer klipper – 70-årig solosejler reddet i Spanien",
-   "url": "https://minbaad.dk/nyhed/archive/2026/29/december/article/trimaran-rammer-klipper-70-aarig-solosejler-reddet-i-spanien/",
-   "img": "https://minbaad.dk/fileadmin/_processed_/5/0/csm_trimaran_8732_2874857546788410032_n-1536x1152_4c27de6a91.jpg",
-   "cat": "Sikkerhed"
-  },
-  {
    "key": "ny-bog-fra-montenegro-til-danmark-i-flodbaad-med-kvindelig-fantasi-som-medpassager",
    "source": "Minbåd.dk",
    "date": "2026-12-29",
@@ -49,6 +49,15 @@
    "url": "https://minbaad.dk/nyhed/archive/2026/29/december/article/ny-bog-fra-montenegro-til-danmark-i-flodbaad-med-kvindelig-fantasi-som-medpassager/",
    "img": "https://minbaad.dk/fileadmin/_processed_/0/4/csm_l_80_Zell_am_See_og_vin_4e14fb661c.jpeg",
    "cat": "Kultur & folk"
+  },
+  {
+   "key": "trimaran-rammer-klipper-70-aarig-solosejler-reddet-i-spanien",
+   "source": "Minbåd.dk",
+   "date": "2026-12-29",
+   "title": "Trimaran rammer klipper – 70-årig solosejler reddet i Spanien",
+   "url": "https://minbaad.dk/nyhed/archive/2026/29/december/article/trimaran-rammer-klipper-70-aarig-solosejler-reddet-i-spanien/",
+   "img": "https://minbaad.dk/fileadmin/_processed_/5/0/csm_trimaran_8732_2874857546788410032_n-1536x1152_8fdb4a625c.jpg",
+   "cat": "Sikkerhed"
   },
   {
    "key": "koster-ikke-en-bondegaard-ny-vetus-dieselmotor-fra-47625-kroner",
@@ -83,7 +92,7 @@
    "date": "2026-12-28",
    "title": "Tribeca LOYAL vinder Sydney Hobart – InfoTrack fanget i vindstille",
    "url": "https://minbaad.dk/nyhed/archive/2026/28/december/article/tribeca-loyal-kun-24-soemil-fra-sejr-i-sydney-hobart-rival-syv-soemil-efter/",
-   "img": "https://minbaad.dk/fileadmin/_processed_/c/c/csm_rol_ttttooo_1708852764062586_76693418255391022_n.jp_g_b6ac7d97d4.jpg",
+   "img": "https://minbaad.dk/fileadmin/_processed_/c/c/csm_rol_ttttooo_1708852764062586_76693418255391022_n.jp_g_f4d158b2ef.jpg",
    "cat": "Kapsejlads"
   },
   {
@@ -234,16 +243,6 @@
    "tjek": "2026-12-30"
   },
   {
-   "key": "tjek-dine-soeventiler-isaer-naar-der-er-is-i-havnen",
-   "source": "Minbåd.dk",
-   "date": "2026-12-23",
-   "title": "Tjek dine søventiler - især når båden er i vandet året rundt",
-   "url": "https://minbaad.dk/nyhed/archive/2026/23/december/article/tjek-dine-soeventiler-isaer-naar-der-er-is-i-havnen/",
-   "img": "https://minbaad.dk/fileadmin/_processed_/2/3/csm_seavalve_796aff2df2.jpg",
-   "cat": "Udstyr & både",
-   "tjek": "2026-12-30"
-  },
-  {
    "key": "baadmagasinet-34648",
    "source": "Bådmagasinet",
    "date": "2026-12-23",
@@ -299,7 +298,7 @@
    "date": "2026-12-22",
    "title": "Når teakdækket trænger til renovering og omfugning - se hvordan",
    "url": "https://motorbaadsnyt.dk/nyhed/archive/2026/22/december/article/naar-teakdakket-tranger-til-renovering-og-omfugning-se-hvordan/",
-   "img": "https://motorbaadsnyt.dk/fileadmin/_processed_/a/5/csm_fugemasse_hf_marine_c944a0f646.jpg",
+   "img": "https://motorbaadsnyt.dk/fileadmin/_processed_/a/5/csm_fugemasse_hf_marine_4ab7979291.jpg",
    "cat": "Udstyr & både",
    "tjek": "2026-12-30"
   },
@@ -329,7 +328,7 @@
    "date": "2026-12-21",
    "title": "Tempo-konkurs i Greve skaber telefonstorm på Ishøj Havn: Tre bådfirmaer fortsætter uændret",
    "url": "https://minbaad.dk/nyhed/archive/2026/21/december/article/tempo-konkurs-i-greve-skaber-telefonstorm-paa-ishoej-havn-tre-baadfirmaer-fortsaetter-uaendret/",
-   "img": "https://minbaad.dk/fileadmin/_processed_/6/4/csm_tempo_20220825_192656_76affc4a94.jpg",
+   "img": "https://minbaad.dk/fileadmin/_processed_/6/4/csm_tempo_20220825_192656_b701386b29.jpg",
    "cat": "Udstyr & både",
    "tjek": "2026-12-30"
   },
@@ -349,7 +348,7 @@
    "date": "2026-12-21",
    "title": "Norsk solosejler Helga Marie i hårdt opgør med Golden Globe Race",
    "url": "https://minbaad.dk/nyhed/archive/2026/21/december/article/norsk-solosejler-helga-marie-i-haardt-opgoer-med-golden-globe-race/",
-   "img": "https://minbaad.dk/fileadmin/_processed_/1/4/csm_norg_rigt_144_29818320257764286_7159270507623831037_n.jp_3ef2d78500.jpg",
+   "img": "https://minbaad.dk/fileadmin/_processed_/1/4/csm_norg_rigt_144_29818320257764286_7159270507623831037_n.jp_971f22d5f2.jpg",
    "cat": "Kapsejlads",
    "tjek": "2026-12-30"
   },
@@ -459,7 +458,7 @@
    "date": "2026-12-19",
    "title": "FLID får del i millionprojekt, der skal skabe helårsturisme i danske lystbådehavne",
    "url": "https://minbaad.dk/nyhed/archive/2026/19/december/article/flid-faar-del-i-millionprojekt-der-skal-skabe-helaarsturisme-i-danske-lystbaadehavne/",
-   "img": "https://minbaad.dk/fileadmin/_processed_/5/b/csm_sv_MG_20180812_103056_4cd5f6375d.jpg",
+   "img": "https://minbaad.dk/fileadmin/_processed_/5/b/csm_sv_MG_20180812_103056_9c9f723cb1.jpg",
    "cat": "Havneliv",
    "tjek": "2026-12-30"
   },
@@ -489,7 +488,7 @@
    "date": "2026-12-18",
    "title": "Største Swan nogensinde er på 44 meter – aluminiumsskrog er ankommet til Italien",
    "url": "https://minbaad.dk/nyhed/archive/2026/18/december/article/stoerste-swan-nogensinde-er-paa-44-meter-aluminiumsskrog-er-ankommet-til-italien/",
-   "img": "https://minbaad.dk/fileadmin/_processed_/4/2/csm_TomVanOossanen-Swan44DSC_2381_Original-file-1536x864_d357454ba8.jpg",
+   "img": "https://minbaad.dk/fileadmin/_processed_/4/2/csm_TomVanOossanen-Swan44DSC_2381_Original-file-1536x864_ee7ca05ffe.jpg",
    "cat": "Udstyr & både",
    "tjek": "2026-12-30"
   },
@@ -569,7 +568,7 @@
    "date": "2026-12-17",
    "title": "The Ocean Race: Fire sejlere på 14.000 sømil nonstop sejlads fra Spanien til New Zealand",
    "url": "https://minbaad.dk/nyhed/archive/2026/17/december/article/the-ocean-race-fire-sejlere-paa-14000-soemil-nonstop-sejlads-fra-spanien-til-new-zealand/",
-   "img": "https://minbaad.dk/fileadmin/_processed_/4/a/csm_re_FUC3jhAw_7e990d2893.jpeg",
+   "img": "https://minbaad.dk/fileadmin/_processed_/4/a/csm_re_FUC3jhAw_1c0083d76d.jpeg",
    "cat": "Kapsejlads",
    "tjek": "2026-12-30"
   },
@@ -629,7 +628,7 @@
    "date": "2026-12-16",
    "title": "Dragonfly 35 sejlede Danmark rundt på 94,5 timer",
    "url": "https://minbaad.dk/nyhed/archive/2026/16/december/article/dragonfly-35-sejlede-danmark-rundt-paa-945-timer/",
-   "img": "https://minbaad.dk/fileadmin/_processed_/c/a/csm_tri_st_DJI_0836_848cbd5d3f.jpg",
+   "img": "https://minbaad.dk/fileadmin/_processed_/c/a/csm_tri_st_DJI_0836_9b59217c41.jpg",
    "cat": "Kapsejlads",
    "tjek": "2026-12-30"
   },
@@ -670,8 +669,8 @@
    "date": "2026-12-16",
    "title": "Seksuelle overgreb: Jordomsejler Kevin Escoffier idømt to års betinget fængsel og udelukket fra kapsejlads",
    "url": "https://minbaad.dk/nyhed/archive/2026/16/december/article/seksuelle-overgreb-jordomsejler-kevin-escoffier-idoemt-to-aars-betinget-faengsel-og-udelukket-fra-kapsejlads/",
-   "img": "https://minbaad.dk/fileadmin/_processed_/9/f/csm_team_holcim_skipper_f201c154s904_brasilien_d4270b4be2.jpg",
    "cat": "Sikkerhed",
+   "img": "https://minbaad.dk/fileadmin/_processed_/9/f/csm_team_holcim_skipper_f201c154s904_brasilien_d4270b4be2.jpg",
    "tjek": "2026-12-30"
   },
   {
@@ -711,7 +710,8 @@
    "title": "Kun fire IMOCA-både er klar til The Ocean Race 2027 med fire sejlere plus PR-person om bord",
    "url": "https://minbaad.dk/nyhed/archive/2026/15/december/article/kun-fire-imoca-baade-er-klar-til-the-ocean-race-2027-kun-fire-sejlere-om-bord/",
    "cat": "Kapsejlads",
-   "img": "https://minbaad.dk/fileadmin/_processed_/1/3/csm_alicante_11_th_hour_stejlerh_da553987c0.jpg"
+   "img": "https://minbaad.dk/fileadmin/_processed_/1/3/csm_alicante_11_th_hour_stejlerh_da553987c0.jpg",
+   "tjek": "2026-12-30"
   },
   {
    "key": "alle-13-sejlere-faar-genvalg-paa-landsholdet-nu-jagtes-ol-billetter-til-los-angeles",
@@ -721,15 +721,6 @@
    "url": "https://minbaad.dk/nyhed/archive/2026/15/december/article/alle-13-sejlere-faar-genvalg-paa-landsholdet-nu-jagtes-ol-billetter-til-los-angeles/",
    "cat": "Kapsejlads",
    "img": "https://minbaad.dk/fileadmin/_processed_/6/8/csm_rindom_unnamed_-_2026-12-15T104916.874_43a5992c2f.jpg"
-  },
-  {
-   "key": "danske-sejltalenter-i-kamp-mod-verdenseliten-ved-u-vm-i-portugal",
-   "source": "Minbåd.dk",
-   "date": "2026-12-15",
-   "title": "Danske sejltalenter i kamp mod verdenseliten ved U-VM i Portugal",
-   "url": "https://minbaad.dk/nyhed/archive/2026/15/december/article/danske-sejltalenter-i-kamp-mod-verdenseliten-ved-u-vm-i-portugal/",
-   "cat": "Kapsejlads",
-   "img": "https://minbaad.dk/fileadmin/_processed_/0/d/csm_unge_-_2026-12-15T075837.127_34928a6f18.jpg"
   },
   {
    "key": "formand-anne-sofie-munk-hansen-bliver-ny-direktoer-for-kongelig-dansk-yachtklub",
@@ -767,6 +758,15 @@
    "url": "https://dansksejlunion.dk/nyheder/2026/sejlerlandsholdet-er-udtaget-nu-begynder-kampen-om-ol-nationspladserne",
    "img": "https://dansksejlunion.dk/media/sengonbr/mandag-2-4.jpg?width=1200&height=630",
    "cat": "Kapsejlads"
+  },
+  {
+   "key": "danske-sejltalenter-i-kamp-mod-verdenseliten-ved-u-vm-i-portugal",
+   "source": "Minbåd.dk",
+   "date": "2026-12-15",
+   "title": "Danske sejltalenter i kamp mod verdenseliten ved U-VM i Portugal",
+   "url": "https://minbaad.dk/nyhed/archive/2026/15/december/article/danske-sejltalenter-i-kamp-mod-verdenseliten-ved-u-vm-i-portugal/",
+   "cat": "Kapsejlads",
+   "img": "https://minbaad.dk/fileadmin/_processed_/0/d/csm_unge_-_2026-12-15T075837.127_34928a6f18.jpg"
   },
   {
    "key": "tempo-baadudstyr-erklaeret-konkurs-efter-35-aar-i-baadbranchen",
@@ -823,7 +823,7 @@
    "date": "2026-12-14",
    "title": "Må båden ligge i vandet hele vinteren? Pantaenius svarer på sejlernes bekymringer",
    "url": "https://motorbaadsnyt.dk/nyhed/archive/2026/14/december/article/maa-baaden-ligge-i-vandet-hele-vinteren-pantaenius-svarer-paa-sejlernes-bekymringer/",
-   "img": "https://motorbaadsnyt.dk/fileadmin/_processed_/d/6/csm_kertminde_is_IMsssG_20260203_155221_b1a9a26ad9.jpg",
+   "img": "https://motorbaadsnyt.dk/fileadmin/_processed_/d/6/csm_kertminde_is_IMsssG_20260203_155221_0b3b7ebec2.jpg",
    "cat": "Regler & takster"
   },
   {
@@ -947,7 +947,7 @@
    "date": "2026-12-12",
    "title": "Drop tung vinterpresenning – Toptex vejer kun 160 gram pr. kvadratmeter og lader båden ånde",
    "url": "https://motorbaadsnyt.dk/nyhed/archive/2026/12/december/article/drop-tung-vinterpresenning-toptex-vejer-kun-160-gram-pr-kvadratmeter-og-lader-baaden-aande/",
-   "img": "https://motorbaadsnyt.dk/fileadmin/_processed_/d/f/csm_toptex1107_125731_a63f1d413f.jpg",
+   "img": "https://motorbaadsnyt.dk/fileadmin/_processed_/d/f/csm_toptex1107_125731_6e7f824420.jpg",
    "cat": "Udstyr & både"
   },
   {
@@ -1427,7 +1427,7 @@
    "date": "2026-12-03",
    "title": "Cranchi A48 går all-in med 3 x 600 hk på hækken",
    "url": "https://motorbaadsnyt.dk/nyhed/archive/2026/03/december/article/cranchi-a48-gaar-all-in-med-3-x-600-hk-paa-haekken/",
-   "img": "https://motorbaadsnyt.dk/fileadmin/_processed_/f/d/csm_s_G_20260908_140953_2410bb0270.jpg",
+   "img": "https://motorbaadsnyt.dk/fileadmin/_processed_/f/d/csm_s_G_20260908_140953_2fa87be388.jpg",
    "cat": "Udstyr & både",
    "sum": "Cranchi A48 O/B er en ny 14,56 meter luksusbåd med tre Mercury V12-motorer på hver 600 hk, i alt 1.800 hk. Den koster cirka 12 mio. kr. og sælges i Danmark af ShipShape i Rungsted."
   },
@@ -1574,7 +1574,7 @@
    "date": "2026-12-01",
    "title": "Europas bedste motorbåde kåret i Berlin – Sirena og Marex blandt BOB-vinderne",
    "url": "https://motorbaadsnyt.dk/nyhed/archive/2026/01/december/article/europas-bedste-motorbaade-kaaret-i-berlin-sirena-og-marex-blandt-bob-vinderne/",
-   "img": "https://motorbaadsnyt.dk/fileadmin/_processed_/0/c/csm_bob_L5_6743_71fbea6762.jpg",
+   "img": "https://motorbaadsnyt.dk/fileadmin/_processed_/0/c/csm_bob_L5_6743_8e2ccfdf94.jpg",
    "cat": "Udstyr & både"
   },
   {
@@ -2315,7 +2315,7 @@
    "date": "2026-11-18",
    "title": "ShipShape overtager Viknes-forhandlingen i Danmark, Grønland og på Færøerne",
    "url": "https://motorbaadsnyt.dk/nyhed/archive/2026/18/november/article/shipshape-overtager-viknes-forhandlingen-i-danmark-groenland-og-paa-faeroeerne/",
-   "img": "https://motorbaadsnyt.dk/fileadmin/_processed_/a/7/csm_V10_-_nominasjoner_og_priser_V2_-_26_5a64284fb1.jpg",
+   "img": "https://motorbaadsnyt.dk/fileadmin/_processed_/a/7/csm_V10_-_nominasjoner_og_priser_V2_-_26_e4ed3ebbe1.jpg",
    "cat": "Udstyr & både"
   },
   {
@@ -2411,7 +2411,7 @@
    "date": "2026-11-17",
    "title": "Jobe Gravix gør det lettere at lære at foile bag en motorbåd",
    "url": "https://motorbaadsnyt.dk/nyhed/archive/2026/17/november/article/jobe-gravix-goer-det-lettere-at-laere-at-foile-bag-en-motorbaad/",
-   "img": "https://motorbaadsnyt.dk/fileadmin/_processed_/c/f/csm_foil_jO4UmxeCyCG7SM57kl8FmgRCed82lQtXS1fhAwLHjCvfO3nof9Pk5sAXNeFmpVGiZCMSdKqxuUMUg4pZVmr7rAR_pF56MV_cQSSRDeXbEeRVawbVx7HuoS65VBi1N2229029tqA-XWMf_d_xVGCqTUgnXUfSQMxH6312zuibmahxxfPy1Aj_cecd448dc5.jpg",
+   "img": "https://motorbaadsnyt.dk/fileadmin/_processed_/c/f/csm_foil_jO4UmxeCyCG7SM57kl8FmgRCed82lQtXS1fhAwLHjCvfO3nof9Pk5sAXNeFmpVGiZCMSdKqxuUMUg4pZVmr7rAR_pF56MV_cQSSRDeXbEeRVawbVx7HuoS65VBi1N2229029tqA-XWMf_d_xVGCqTUgnXUfSQMxH6312zuibmahxxfPy1Aj_7ae8f68bab.jpg",
    "cat": "Udstyr & både"
   },
   {
@@ -2642,7 +2642,7 @@
    "date": "2026-11-13",
    "title": "Fortøjning er ikke bare fortøjning: Blød line med høj slidstyrke fra Robline",
    "url": "https://motorbaadsnyt.dk/nyhed/archive/2026/13/november/article/fortoejning-er-ikke-bare-fortoejning-bloed-line-med-hoej-slidstyrke-fra-robline/",
-   "img": "https://motorbaadsnyt.dk/fileadmin/user_upload/rob_mage_16._maj_2026__08.57.46.png",
+   "img": "https://motorbaadsnyt.dk/fileadmin/_processed_/6/e/csm_rob_mage_16._maj_2026__08.57.46_57608d5cff.png",
    "cat": "Udstyr & både",
    "sum": "Robline Rio er en blød fortøjningsline med høj slidstyrke og brudstyrke, velegnet til faste havnepladser og tungere både."
   },
@@ -2729,7 +2729,7 @@
    "date": "2026-11-11",
    "title": "Ny Beneteau Swift Trawler 43 med 640 hk, stor flybridge og plads til lange togter",
    "url": "https://motorbaadsnyt.dk/nyhed/archive/2026/11/november/article/ny-beneteau-swift-trawler-43-med-640-hk-stor-flybridge-og-plads-til-lange-togter/",
-   "img": "https://motorbaadsnyt.dk/fileadmin/_processed_/f/7/csm_SWIFT_TRAWLER_43_FLYBRIDGE_-_IMAGE_-_RENDERING__1__496e5a899b.jpg",
+   "img": "https://motorbaadsnyt.dk/fileadmin/_processed_/f/7/csm_SWIFT_TRAWLER_43_FLYBRIDGE_-_IMAGE_-_RENDERING__1__95569b2017.jpg",
    "cat": "Udstyr & både"
   },
   {
