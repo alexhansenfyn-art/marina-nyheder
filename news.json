@@ -1,27 +1,45 @@
 {
- "generated": "2026-12-30T03:46:31+00:00",
- "count": 1388,
+ "generated": "2026-12-30T11:21:12+00:00",
+ "count": 1390,
  "arkiv": "news-arkiv.json",
- "arkiv_antal": 1088,
+ "arkiv_antal": 1090,
  "errors": [],
  "items": [
+  {
+   "key": "sun-fast-3300-snupper-irc-sejr-i-sydney-hobart-foran-tomandsbaaden-jpk-1050",
+   "source": "Minbåd.dk",
+   "date": "2026-12-30",
+   "title": "Sun Fast 3300 snupper IRC-sejr i Sydney Hobart foran tomandsbåden JPK 10.50",
+   "url": "https://minbaad.dk/nyhed/archive/2026/30/december/article/sun-fast-3300-snupper-irc-sejr-i-sydney-hobart-foran-tomandsbaaden-jpk-1050/",
+   "img": "https://minbaad.dk/fileadmin/_processed_/b/2/csm_a_m4451_SYHO_2612sg_30081235_18e64cd8d7.jpg",
+   "cat": "Kapsejlads"
+  },
+  {
+   "key": "ny-spinlock-redningsvest-med-3d-lunge-holder-munden-hoejere-over-vandet",
+   "source": "Motorbådsnyt",
+   "date": "2026-12-30",
+   "title": "Ny Spinlock redningsvest med 3D-lunge holder munden højere over vandet",
+   "url": "https://motorbaadsnyt.dk/nyhed/archive/2026/30/december/article/ny-spinlock-redningsvest-med-3d-lunge-holder-munden-hoejere-over-vandet/",
+   "img": "https://minbaad.dk/fileadmin/_processed_/2/4/csm_spinlock_114014961392310_8409203127165323850_n_b1d71b4696.jpg",
+   "cat": "Udstyr & både"
+  },
+  {
+   "key": "baadmagasinet-34654",
+   "source": "Bådmagasinet",
+   "date": "2026-12-30",
+   "title": "Beneteau vil tjene penge på de både, de allerede har solgt",
+   "url": "https://www.baadmagasinet.dk/nyheder/branchenyt/34654-brugte-bade-far-nyt-liv-producenter-gar-ind-pa-markedet",
+   "img": "https://www.baadmagasinet.dk/images/-----december26/neo-site-web-1536x1024_2.jpg",
+   "cat": "Udstyr & både"
+  },
   {
    "key": "trimaran-rammer-klipper-70-aarig-solosejler-reddet-i-spanien",
    "source": "Minbåd.dk",
    "date": "2026-12-29",
    "title": "Trimaran rammer klipper – 70-årig solosejler reddet i Spanien",
    "url": "https://minbaad.dk/nyhed/archive/2026/29/december/article/trimaran-rammer-klipper-70-aarig-solosejler-reddet-i-spanien/",
-   "img": "https://minbaad.dk/fileadmin/_processed_/5/0/csm_trimaran_8732_2874857546788410032_n-1536x1152_8fdb4a625c.jpg",
+   "img": "https://minbaad.dk/fileadmin/_processed_/5/0/csm_trimaran_8732_2874857546788410032_n-1536x1152_4c27de6a91.jpg",
    "cat": "Sikkerhed"
-  },
-  {
-   "key": "koster-ikke-en-bondegaard-ny-vetus-dieselmotor-fra-47625-kroner",
-   "source": "Motorbådsnyt",
-   "date": "2026-12-29",
-   "title": "Koster ikke en bondegård: Ny VETUS dieselmotor fra 47.625 kroner",
-   "url": "https://motorbaadsnyt.dk/nyhed/archive/2026/29/december/article/koster-ikke-en-bondegaard-ny-vetus-dieselmotor-fra-47625-kroner/",
-   "img": "https://minbaad.dk/fileadmin/_processed_/2/7/csm_michael_vitus_60830_111445_2d05a6429f.jpg",
-   "cat": "Udstyr & både"
   },
   {
    "key": "ny-bog-fra-montenegro-til-danmark-i-flodbaad-med-kvindelig-fantasi-som-medpassager",
@@ -29,8 +47,17 @@
    "date": "2026-12-29",
    "title": "Ny bog: Fra Montenegro til Danmark i flodbåd - med kvindelig fantasi som medpassager",
    "url": "https://minbaad.dk/nyhed/archive/2026/29/december/article/ny-bog-fra-montenegro-til-danmark-i-flodbaad-med-kvindelig-fantasi-som-medpassager/",
-   "img": "https://minbaad.dk/fileadmin/_processed_/0/4/csm_l_80_Zell_am_See_og_vin_4e57089242.jpeg",
+   "img": "https://minbaad.dk/fileadmin/_processed_/0/4/csm_l_80_Zell_am_See_og_vin_4e14fb661c.jpeg",
    "cat": "Kultur & folk"
+  },
+  {
+   "key": "koster-ikke-en-bondegaard-ny-vetus-dieselmotor-fra-47625-kroner",
+   "source": "Minbåd.dk",
+   "date": "2026-12-29",
+   "title": "Koster ikke en bondegård: Ny VETUS dieselmotor fra 47.625 kroner",
+   "url": "https://minbaad.dk/nyhed/archive/2026/29/december/article/koster-ikke-en-bondegaard-ny-vetus-dieselmotor-fra-47625-kroner/",
+   "img": "https://minbaad.dk/fileadmin/_processed_/2/7/csm_michael_vitus_60830_111445_cbd5f92c01.jpg",
+   "cat": "Udstyr & både"
   },
   {
    "key": "baadmagasinet-34657",
@@ -69,6 +96,15 @@
    "cat": "Regler & takster"
   },
   {
+   "key": "lynnedslag-og-oedelagte-sejl-i-sydney-hobart-favorit-holder-foeringen",
+   "source": "Minbåd.dk",
+   "date": "2026-12-27",
+   "title": "Lynnedslag og ødelagte sejl i Sydney Hobart – favorit holder føringen",
+   "url": "https://minbaad.dk/nyhed/archive/2026/27/december/article/lynnedslag-og-oedelagte-sejl-i-sydney-hobart-favorit-holder-foeringen/",
+   "img": "https://minbaad.dk/fileadmin/_processed_/b/0/csm_r_81575334_1592798526017832_2216419738492328129_n_c26b315e00.jpg",
+   "cat": "Kapsejlads"
+  },
+  {
    "key": "ronstan-orbit-el-spil-hal-din-spiler-eller-genua-hjem-paa-faa-sekunder",
    "source": "Minbåd.dk",
    "date": "2026-12-27",
@@ -76,15 +112,6 @@
    "url": "https://minbaad.dk/nyhed/archive/2026/27/december/article/ronstan-orbit-el-spil-hal-din-spiler-eller-genua-hjem-paa-faa-sekunder/",
    "img": "https://minbaad.dk/fileadmin/_processed_/5/8/csm_ronstan_fast_20261118_131608_b43a51e787.jpg",
    "cat": "Udstyr & både"
-  },
-  {
-   "key": "lynnedslag-og-oedelagte-sejl-i-sydney-hobart-favorit-holder-foeringen",
-   "source": "Minbåd.dk",
-   "date": "2026-12-27",
-   "title": "Lynnedslag og ødelagte sejl i Sydney Hobart – favorit holder føringen",
-   "url": "https://minbaad.dk/nyhed/archive/2026/27/december/article/lynnedslag-og-oedelagte-sejl-i-sydney-hobart-favorit-holder-foeringen/",
-   "img": "https://minbaad.dk/fileadmin/_processed_/b/0/csm_r_81575334_1592798526017832_2216419738492328129_n_e7325ec5af.jpg",
-   "cat": "Kapsejlads"
   },
   {
    "key": "steiner-navigator-7x50-giver-et-lyst-og-stabilt-billede",
@@ -164,7 +191,7 @@
    "date": "2026-12-24",
    "title": "Australien gør comeback i America's Cup med tidligere newzealandsk vinderbåd",
    "url": "https://minbaad.dk/nyhed/archive/2026/24/december/article/australien-goer-comeback-i-americas-cup-med-tidligere-newzealandsk-vinderbaad/",
-   "img": "https://minbaad.dk/fileadmin/_processed_/5/9/csm_Sort_og_groen_AC75_i_vaerkstedet_12d7b62ae1.png",
+   "img": "https://minbaad.dk/fileadmin/_processed_/5/9/csm_Sort_og_groen_AC75_i_vaerkstedet_9525d61a55.png",
    "cat": "Kapsejlads"
   },
   {
@@ -187,23 +214,23 @@
    "tjek": "2026-12-30"
   },
   {
-   "key": "amerikansk-mini-650-letter-med-over-25-knob",
-   "source": "Minbåd.dk",
-   "date": "2026-12-23",
-   "title": "Amerikansk Mini 6.50 letter med over 25 knob",
-   "url": "https://minbaad.dk/nyhed/archive/2026/23/december/article/amerikansk-mini-650-letter-med-over-25-knob/",
-   "img": "https://minbaad.dk/fileadmin/_processed_/c/2/csm_n_PGN_Ocean_Racings_tekniske_3D-rendering_76f6a3775b.png",
-   "cat": "Udstyr & både",
-   "tjek": "2026-12-30"
-  },
-  {
    "key": "foerende-franskmand-taet-paa-at-miste-forstaget-i-golden-globe-race",
    "source": "Minbåd.dk",
    "date": "2026-12-23",
    "title": "Førende franskmand tæt på at miste forstaget i Golden Globe Race",
    "url": "https://minbaad.dk/nyhed/archive/2026/23/december/article/foerende-franskmand-taet-paa-at-miste-forstaget-i-golden-globe-race/",
-   "img": "https://minbaad.dk/fileadmin/_processed_/5/2/csm_damin_foerende_93950293497764_1920984087620868579_n_93d28e97dc.jpg",
+   "img": "https://minbaad.dk/fileadmin/_processed_/5/2/csm_damin_foerende_93950293497764_1920984087620868579_n_d2b750e2b1.jpg",
    "cat": "Kapsejlads",
+   "tjek": "2026-12-30"
+  },
+  {
+   "key": "amerikansk-mini-650-letter-med-over-25-knob",
+   "source": "Minbåd.dk",
+   "date": "2026-12-23",
+   "title": "Amerikansk Mini 6.50 letter med over 25 knob",
+   "url": "https://minbaad.dk/nyhed/archive/2026/23/december/article/amerikansk-mini-650-letter-med-over-25-knob/",
+   "img": "https://minbaad.dk/fileadmin/_processed_/c/2/csm_n_PGN_Ocean_Racings_tekniske_3D-rendering_7aeda16263.png",
+   "cat": "Udstyr & både",
    "tjek": "2026-12-30"
   },
   {
@@ -242,7 +269,7 @@
    "date": "2026-12-22",
    "title": "Når havet bliver ens hjem: 15 lektioner fra et liv om bord - værktøjskassen ofte i brug",
    "url": "https://minbaad.dk/nyhed/archive/2026/22/december/article/naar-havet-bliver-ens-hjem-15-lektioner-fra-et-liv-om-bord-et-liv-med-vaerktoejskassen/",
-   "img": "https://minbaad.dk/fileadmin/_processed_/2/4/csm_sommer_0719_210250_7b08e63cfe_42d6b1e716.jpg",
+   "img": "https://minbaad.dk/fileadmin/_processed_/2/4/csm_sommer_0719_210250_7b08e63cfe_e57e10edd0.jpg",
    "cat": "Kultur & folk",
    "tjek": "2026-12-30"
   },
@@ -252,7 +279,7 @@
    "date": "2026-12-22",
    "title": "Varm din 40-fods båd op med et kompakt, flytbart dieselfyr",
    "url": "https://minbaad.dk/nyhed/archive/2026/22/december/article/varm-din-40-fods-baad-op-med-et-kompakt-flytbart-dieselfyr/",
-   "img": "https://minbaad.dk/fileadmin/_processed_/c/5/csm_Gul_Sunster-varmer_med_to_fjernbetjeninger_c6b266bcbb.png",
+   "img": "https://minbaad.dk/fileadmin/_processed_/c/5/csm_Gul_Sunster-varmer_med_to_fjernbetjeninger_981ae2e1b8.png",
    "cat": "Udstyr & både",
    "tjek": "2026-12-30"
   },
@@ -1768,16 +1795,6 @@
    "cat": "Udstyr & både"
   },
   {
-   "key": "ny-spinlock-redningsvest-med-3d-lunge-holder-munden-hoejere-over-vandet",
-   "source": "Minbåd.dk",
-   "date": "2026-11-28",
-   "title": "Ny Spinlock redningsvest med 3D-lunge holder munden højere over vandet",
-   "url": "https://minbaad.dk/nyhed/archive/2026/28/november/article/ny-spinlock-redningsvest-med-3d-lunge-holder-munden-hoejere-over-vandet/",
-   "img": "https://minbaad.dk/fileadmin/_processed_/2/4/csm_spinlock_114014961392310_8409203127165323850_n_b1d71b4696.jpg",
-   "cat": "Udstyr & både",
-   "tjek": "2026-12-10"
-  },
-  {
    "key": "baadmagasinet-34591",
    "source": "Bådmagasinet",
    "date": "2026-11-28",
@@ -2885,26 +2902,6 @@
    "img": "https://minbaad.dk/fileadmin/_processed_/d/8/csm_Selden_CXe15-komponenter_i_studieopsaetning_71fe139015.png",
    "cat": "Udstyr & både",
    "tjek": "2026-11-21"
-  },
-  {
-   "key": "baadmagasinet-34548",
-   "source": "Bådmagasinet",
-   "date": "2026-11-09",
-   "title": "21 J/70'ere på vandet i november – vintertræningen lever i bedste velgående",
-   "url": "https://www.baadmagasinet.dk/nyheder/kortnyt/34548-21-j-70-ere-pa-vandet-i-november-vintertraeningen-lever-i-bedste-velgaende",
-   "img": "https://www.baadmagasinet.dk/images/-----nov26/vintertraeningen_hs.jpeg",
-   "cat": "Kapsejlads",
-   "tjek": "2026-11-21"
-  },
-  {
-   "key": "baadmagasinet-34549",
-   "source": "Bådmagasinet",
-   "date": "2026-11-09",
-   "title": "Gør som Moitessier: Forlader Golden Globe Race – men sejler videre",
-   "url": "https://www.baadmagasinet.dk/nyheder/kapsejlads-2/34549-golden-globe-race-norsk-kvinde-traekker-sig-men-fortsaetter-jorden-rundt",
-   "img": "https://www.baadmagasinet.dk/images/-----nov26/987334.jpg",
-   "cat": "Kapsejlads",
-   "tjek": "2026-11-16"
   }
  ]
 }
