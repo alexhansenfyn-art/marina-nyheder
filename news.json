@@ -1,10 +1,19 @@
 {
- "generated": "2026-12-31T00:07:57+00:00",
- "count": 1391,
+ "generated": "2026-12-31T06:27:43+00:00",
+ "count": 1392,
  "arkiv": "news-arkiv.json",
- "arkiv_antal": 1091,
+ "arkiv_antal": 1092,
  "errors": [],
  "items": [
+  {
+   "key": "baadmagasinet-34653",
+   "source": "Bådmagasinet",
+   "date": "2026-12-31",
+   "title": "STORT TILLYKKE til årets Danmarksmestre 2026",
+   "url": "https://www.baadmagasinet.dk/nyheder/kapsejlads-2/34653-stort-tillykke-til-arets-danmarksmestre-2026",
+   "img": "https://www.baadmagasinet.dk/images/---dec24/medaljer.jpg",
+   "cat": "Kapsejlads"
+  },
   {
    "key": "fra-en-til-170-j-70ere-nu-gaar-sejlsportsligaens-fader-peter-wolsing-paa-pension",
    "source": "Minbåd.dk",
@@ -516,16 +525,6 @@
    "tjek": "2026-12-31"
   },
   {
-   "key": "nyt-projekt-skal-udvikle-danske-lystbaadehavne-som-baeredygtige-turismedrivere",
-   "source": "FLID Havne",
-   "date": "2026-12-18",
-   "title": "Nyt projekt skal udvikle danske lystbådehavne som bæredygtige turismedrivere",
-   "url": "https://flidhavne.dk/nyt-projekt-skal-udvikle-danske-lystbaadehavne-som-baeredygtige-turismedrivere/",
-   "img": "https://flidhavne.dk/wp-content/uploads/2026/12/Forsideforslag-6-scaled.jpg",
-   "cat": "Havneliv",
-   "tjek": "2026-12-31"
-  },
-  {
    "key": "baadmagasinet-34634",
    "source": "Bådmagasinet",
    "date": "2026-12-18",
@@ -543,6 +542,16 @@
    "url": "https://www.baadmagasinet.dk/nyheder/kortnyt/34635-gammelt-handvaerk-sikrer-aalborgs-over-100-ar-gamle-sejlskib-loa",
    "img": "https://www.baadmagasinet.dk/images/-----december26/loa_aalborg.jpeg",
    "cat": "Kultur & folk",
+   "tjek": "2026-12-31"
+  },
+  {
+   "key": "nyt-projekt-skal-udvikle-danske-lystbaadehavne-som-baeredygtige-turismedrivere",
+   "source": "FLID Havne",
+   "date": "2026-12-18",
+   "title": "Nyt projekt skal udvikle danske lystbådehavne som bæredygtige turismedrivere",
+   "url": "https://flidhavne.dk/nyt-projekt-skal-udvikle-danske-lystbaadehavne-som-baeredygtige-turismedrivere/",
+   "img": "https://flidhavne.dk/wp-content/uploads/2026/12/Forsideforslag-6-scaled.jpg",
+   "cat": "Havneliv",
    "tjek": "2026-12-31"
   },
   {
@@ -673,7 +682,8 @@
    "title": "Seksuelle overgreb: Jordomsejler Kevin Escoffier idømt to års betinget fængsel og udelukket fra kapsejlads",
    "url": "https://minbaad.dk/nyhed/archive/2026/16/december/article/seksuelle-overgreb-jordomsejler-kevin-escoffier-idoemt-to-aars-betinget-faengsel-og-udelukket-fra-kapsejlads/",
    "cat": "Sikkerhed",
-   "img": "https://minbaad.dk/fileadmin/_processed_/9/f/csm_team_holcim_skipper_f201c154s904_brasilien_d4270b4be2.jpg"
+   "img": "https://minbaad.dk/fileadmin/_processed_/9/f/csm_team_holcim_skipper_f201c154s904_brasilien_d4270b4be2.jpg",
+   "tjek": "2026-12-31"
   },
   {
    "key": "dansketursejlere-thomas-og-tursejlerne-fra-nord-til-syd-fra-droem-til-afgang",
@@ -682,7 +692,8 @@
    "title": "Thomas og Tursejlerne – Fra nord til syd – Fra drøm til afgang",
    "url": "https://dansketursejlere.dk/thomas-og-tursejlerne-fra-nord-til-syd-fra-droem-til-afgang/",
    "img": "https://dansketursejlere.dk/wp-content/uploads/2026/12/Fra-nord-til-syd-1024x576.jpg",
-   "cat": "Tursejlads"
+   "cat": "Tursejlads",
+   "tjek": "2026-12-31"
   },
   {
    "key": "baadmagasinet-34628",
@@ -1054,15 +1065,6 @@
    "cat": "Udstyr & både"
   },
   {
-   "key": "flid-soeger-en-kommunikationsmedarbejder",
-   "source": "FLID Havne",
-   "date": "2026-12-10",
-   "title": "FLID søger en kommunikationsmedarbejder",
-   "url": "https://flidhavne.dk/flid-soeger-en-kommunikationsmedarbejder/",
-   "img": "https://flidhavne.dk/wp-content/uploads/2026/05/PR-billede-rotated.jpg",
-   "cat": "Foreninger"
-  },
-  {
    "key": "baadmagasinet-34611",
    "source": "Bådmagasinet",
    "date": "2026-12-10",
@@ -1070,6 +1072,15 @@
    "url": "https://www.baadmagasinet.dk/nyheder/tema/havne/34611-flere-kommuner-skruer-pa-prisen-fastliggere-i-saeby-og-albaek-star-til-taksthop-pa-pladslejen",
    "img": "https://www.baadmagasinet.dk/images/-----december26/jakobs_fiskerestaurant_saeby_2.jpg",
    "cat": "Regler & takster"
+  },
+  {
+   "key": "flid-soeger-en-kommunikationsmedarbejder",
+   "source": "FLID Havne",
+   "date": "2026-12-10",
+   "title": "FLID søger en kommunikationsmedarbejder",
+   "url": "https://flidhavne.dk/flid-soeger-en-kommunikationsmedarbejder/",
+   "img": "https://flidhavne.dk/wp-content/uploads/2026/05/PR-billede-rotated.jpg",
+   "cat": "Foreninger"
   },
   {
    "key": "baadmagasinet-34616",
@@ -1638,15 +1649,6 @@
    "tjek": "2026-12-08"
   },
   {
-   "key": "hent-praesentationerne-fra-efteraarsseminar-og-workshops-2026",
-   "source": "FLID Havne",
-   "date": "2026-11-30",
-   "title": "Hent præsentationerne fra Efterårsseminar og workshops 24. og 25. nov. 2026",
-   "url": "https://flidhavne.dk/hent-praesentationerne-fra-efteraarsseminar-og-workshops-2026/",
-   "img": "https://flidhavne.dk/wp-content/uploads/2026/11/Workshop-AI-Foto-Merete-Ettrup.jpg",
-   "cat": "Havneliv"
-  },
-  {
    "key": "dansksejlunion.dk/nyheder/2026/aarets-havn-2026-er-fundet",
    "source": "Dansk Sejlunion",
    "date": "2026-11-30",
@@ -1654,6 +1656,15 @@
    "url": "https://dansksejlunion.dk/nyheder/2026/aarets-havn-2026-er-fundet",
    "img": "https://dansksejlunion.dk/media/actf2q0d/a-rets-havn.jpg?width=1200&height=630",
    "cat": "Jubilæum / priser"
+  },
+  {
+   "key": "hent-praesentationerne-fra-efteraarsseminar-og-workshops-2026",
+   "source": "FLID Havne",
+   "date": "2026-11-30",
+   "title": "Hent præsentationerne fra Efterårsseminar og workshops 24. og 25. nov. 2026",
+   "url": "https://flidhavne.dk/hent-praesentationerne-fra-efteraarsseminar-og-workshops-2026/",
+   "img": "https://flidhavne.dk/wp-content/uploads/2026/11/Workshop-AI-Foto-Merete-Ettrup.jpg",
+   "cat": "Havneliv"
   },
   {
    "key": "christensen-bagger-og-schmidt-tog-7-plads-ved-vm-i-drage-i-hongkong",
@@ -2029,21 +2040,21 @@
    "sum": "Sirena Yachts præsenterede deres 36 meter lange Sirena 118 på Cannes Yachting Festival. Rundvisning viste imponerende interiør med karbad, jacuzzi og madelevator."
   },
   {
-   "key": "dansketursejlere-aarets-havn-2026-er-fundet",
-   "source": "Danske Tursejlere",
-   "date": "2026-11-24",
-   "title": "Årets Havn 2026 er fundet!",
-   "url": "https://dansketursejlere.dk/aarets-havn-2026-er-fundet/",
-   "img": "https://dansketursejlere.dk/wp-content/uploads/2026/11/DSC09939-2x1-1-1024x512.jpg",
-   "cat": "Jubilæum / priser"
-  },
-  {
    "key": "baadmagasinet-34583",
    "source": "Bådmagasinet",
    "date": "2026-11-24",
    "title": "Årets Havn - samt 'Skulderklap' er kåret",
    "url": "https://www.baadmagasinet.dk/nyheder/tema/havne/34583-arets-havn-samt-skulderklap-er-karet",
    "img": "https://www.baadmagasinet.dk/images/-----nov26/flid.jpg",
+   "cat": "Jubilæum / priser"
+  },
+  {
+   "key": "dansketursejlere-aarets-havn-2026-er-fundet",
+   "source": "Danske Tursejlere",
+   "date": "2026-11-24",
+   "title": "Årets Havn 2026 er fundet!",
+   "url": "https://dansketursejlere.dk/aarets-havn-2026-er-fundet/",
+   "img": "https://dansketursejlere.dk/wp-content/uploads/2026/11/DSC09939-2x1-1-1024x512.jpg",
    "cat": "Jubilæum / priser"
   },
   {
@@ -2319,15 +2330,6 @@
    "cat": "Udstyr & både"
   },
   {
-   "key": "dansketursejlere-der-har-vaeret-gang-i-den-hos-danske-tursejlere",
-   "source": "Danske Tursejlere",
-   "date": "2026-11-18",
-   "title": "Der har været gang i den hos Danske Tursejlere",
-   "url": "https://dansketursejlere.dk/der-har-vaeret-gang-i-den-hos-danske-tursejlere/",
-   "img": "https://dansketursejlere.dk/wp-content/uploads/2026/11/20261112_154121-scaled-e1795010004592-1024x510.jpg",
-   "cat": "Foreninger"
-  },
-  {
    "key": "dansksejlunion.dk/nyheder/2026/windsurfing-til-de-yngste",
    "source": "Dansk Sejlunion",
    "date": "2026-11-18",
@@ -2343,6 +2345,15 @@
    "title": "Dansk Sejlunion: World Sailing mangler retning i afgørende spørgsmål om sejlsportens OL-fremtid",
    "url": "https://dansksejlunion.dk/nyheder/2026/dansk-sejlunion-world-sailing-mangler-retning-i-afgoerende-spoergsmaal-om-sejlsportens-ol-fremtid",
    "img": "https://dansksejlunion.dk/media/osrnivmn/image000000.jpeg?width=1200&height=630",
+   "cat": "Foreninger"
+  },
+  {
+   "key": "dansketursejlere-der-har-vaeret-gang-i-den-hos-danske-tursejlere",
+   "source": "Danske Tursejlere",
+   "date": "2026-11-18",
+   "title": "Der har været gang i den hos Danske Tursejlere",
+   "url": "https://dansketursejlere.dk/der-har-vaeret-gang-i-den-hos-danske-tursejlere/",
+   "img": "https://dansketursejlere.dk/wp-content/uploads/2026/11/20261112_154121-scaled-e1795010004592-1024x510.jpg",
    "cat": "Foreninger"
   },
   {
@@ -2892,16 +2903,6 @@
    "url": "https://minbaad.dk/nyhed/archive/2026/09/november/article/70-aarig-solosejler-slog-hovedet-paa-atlanten-og-mistede-foerligheden-i-venstre-arm/",
    "cat": "Sikkerhed",
    "img": "https://minbaad.dk/fileadmin/_processed_/8/7/csm_gg_4736_f6d21ca062.png"
-  },
-  {
-   "key": "selden-goer-det-lettere-at-rulle-code-0-og-gennaker-ind-med-et-tryk-paa-en-knap",
-   "source": "Minbåd.dk",
-   "date": "2026-11-09",
-   "title": "Seldén gør det lettere at rulle Code 0 og gennaker ind med et tryk på en knap",
-   "url": "https://minbaad.dk/nyhed/archive/2026/09/november/article/selden-goer-det-lettere-at-rulle-code-0-og-gennaker-ind-med-et-tryk-paa-en-knap/",
-   "img": "https://minbaad.dk/fileadmin/_processed_/d/8/csm_Selden_CXe15-komponenter_i_studieopsaetning_71fe139015.png",
-   "cat": "Udstyr & både",
-   "tjek": "2026-11-21"
   }
  ]
 }
