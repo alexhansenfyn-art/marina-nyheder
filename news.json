@@ -1,5 +1,5 @@
 {
- "generated": "2027-01-01T09:50:00+00:00",
+ "generated": "2027-01-01T18:15:24+00:00",
  "count": 1406,
  "arkiv": "news-arkiv.json",
  "arkiv_antal": 1106,
@@ -15,21 +15,21 @@
    "cat": "Udstyr & både"
   },
   {
+   "key": "hankoe70-jakke-fra-elvstroem-sailwear-til-skiftende-vejr-ved-kysten",
+   "source": "Motorbådsnyt",
+   "date": "2027-01-01",
+   "title": "Hankø70-jakke fra Elvstrøm Sailwear til skiftende vejr ved kysten",
+   "url": "https://motorbaadsnyt.dk/nyhed/archive/2027/01/january/article/hankoe70-jakke-fra-elvstroem-sailwear-til-skiftende-vejr-ved-kysten/",
+   "img": "https://minbaad.dk/fileadmin/_processed_/a/5/csm_DSC01222_ff02b9b7ae.jpg",
+   "cat": "Udstyr & både"
+  },
+  {
    "key": "baadmagasinet-34659",
    "source": "Bådmagasinet",
    "date": "2027-01-01",
    "title": "Godt nytår – måske er det tid til at sætte en ny kurs?",
    "url": "https://www.baadmagasinet.dk/nyheder/kortnyt/34659-godt-nytar-maske-er-det-tid-til-at-saette-en-ny-kurs",
    "img": "https://www.baadmagasinet.dk/images/------jan27/nytaaar_2027.jpeg",
-   "cat": "Udstyr & både"
-  },
-  {
-   "key": "fortress-og-guardian-lav-vaegt-baaden-holder-position",
-   "source": "Motorbådsnyt",
-   "date": "2026-12-31",
-   "title": "Fortress og Guardian – selv lav vægt holder bådens position",
-   "url": "https://motorbaadsnyt.dk/nyhed/archive/2026/31/december/article/fortress-og-guardian-lav-vaegt-baaden-holder-position/",
-   "img": "https://minbaad.dk/fileadmin/_processed_/d/2/csm_anker09d711504906853294-PLASTIMO_39204-39206_HD_pdt_e126b5ddc6.jpg",
    "cat": "Udstyr & både"
   },
   {
@@ -40,6 +40,15 @@
    "url": "https://minbaad.dk/nyhed/archive/2026/31/december/article/langtursfamilie-mister-katamaran-efter-stranding-paa-gran-canaria/",
    "img": "https://minbaad.dk/fileadmin/_processed_/2/f/csm_cat_oedela_6f420bfd36.jpeg",
    "cat": "Sikkerhed"
+  },
+  {
+   "key": "fortress-og-guardian-lav-vaegt-baaden-holder-position",
+   "source": "Minbåd.dk",
+   "date": "2026-12-31",
+   "title": "Fortress og Guardian – selv lav vægt holder bådens position",
+   "url": "https://minbaad.dk/nyhed/archive/2026/31/december/article/fortress-og-guardian-lav-vaegt-baaden-holder-position/",
+   "img": "https://minbaad.dk/fileadmin/_processed_/d/2/csm_anker09d711504906853294-PLASTIMO_39204-39206_HD_pdt_c0de7ffb38.jpg",
+   "cat": "Udstyr & både"
   },
   {
    "key": "baadmagasinet-34658",
@@ -573,16 +582,6 @@
    "tjek": "2027-01-01"
   },
   {
-   "key": "nyt-projekt-skal-udvikle-danske-lystbaadehavne-som-baeredygtige-turismedrivere",
-   "source": "FLID Havne",
-   "date": "2026-12-18",
-   "title": "Nyt projekt skal udvikle danske lystbådehavne som bæredygtige turismedrivere",
-   "url": "https://flidhavne.dk/nyt-projekt-skal-udvikle-danske-lystbaadehavne-som-baeredygtige-turismedrivere/",
-   "img": "https://flidhavne.dk/wp-content/uploads/2026/12/Forsideforslag-6-scaled.jpg",
-   "cat": "Havneliv",
-   "tjek": "2027-01-01"
-  },
-  {
    "key": "baadmagasinet-34634",
    "source": "Bådmagasinet",
    "date": "2026-12-18",
@@ -590,6 +589,16 @@
    "url": "https://www.baadmagasinet.dk/nyheder/tema/havne/34634-tidlig-julegave-3-7-millioner-til-udvikling-af-danske-lystbadehavne",
    "img": "https://www.baadmagasinet.dk/images/-----december26/edited-photo_3.jpg",
    "cat": "Foreninger",
+   "tjek": "2027-01-01"
+  },
+  {
+   "key": "nyt-projekt-skal-udvikle-danske-lystbaadehavne-som-baeredygtige-turismedrivere",
+   "source": "FLID Havne",
+   "date": "2026-12-18",
+   "title": "Nyt projekt skal udvikle danske lystbådehavne som bæredygtige turismedrivere",
+   "url": "https://flidhavne.dk/nyt-projekt-skal-udvikle-danske-lystbaadehavne-som-baeredygtige-turismedrivere/",
+   "img": "https://flidhavne.dk/wp-content/uploads/2026/12/Forsideforslag-6-scaled.jpg",
+   "cat": "Havneliv",
    "tjek": "2027-01-01"
   },
   {
@@ -729,7 +738,8 @@
    "title": "Thomas og Tursejlerne – Fra nord til syd – Fra drøm til afgang",
    "url": "https://dansketursejlere.dk/thomas-og-tursejlerne-fra-nord-til-syd-fra-droem-til-afgang/",
    "img": "https://dansketursejlere.dk/wp-content/uploads/2026/12/Fra-nord-til-syd-1024x576.jpg",
-   "cat": "Tursejlads"
+   "cat": "Tursejlads",
+   "tjek": "2027-01-01"
   },
   {
    "key": "det-skal-der-vaere-i-vaerktoejskassen-paa-en-sejlbaad-laeserne-har-talt",
@@ -1102,15 +1112,6 @@
    "cat": "Udstyr & både"
   },
   {
-   "key": "flid-soeger-en-kommunikationsmedarbejder",
-   "source": "FLID Havne",
-   "date": "2026-12-10",
-   "title": "FLID søger en kommunikationsmedarbejder",
-   "url": "https://flidhavne.dk/flid-soeger-en-kommunikationsmedarbejder/",
-   "img": "https://flidhavne.dk/wp-content/uploads/2026/05/PR-billede-rotated.jpg",
-   "cat": "Foreninger"
-  },
-  {
    "key": "baadmagasinet-34611",
    "source": "Bådmagasinet",
    "date": "2026-12-10",
@@ -1118,6 +1119,15 @@
    "url": "https://www.baadmagasinet.dk/nyheder/tema/havne/34611-flere-kommuner-skruer-pa-prisen-fastliggere-i-saeby-og-albaek-star-til-taksthop-pa-pladslejen",
    "img": "https://www.baadmagasinet.dk/images/-----december26/jakobs_fiskerestaurant_saeby_2.jpg",
    "cat": "Regler & takster"
+  },
+  {
+   "key": "flid-soeger-en-kommunikationsmedarbejder",
+   "source": "FLID Havne",
+   "date": "2026-12-10",
+   "title": "FLID søger en kommunikationsmedarbejder",
+   "url": "https://flidhavne.dk/flid-soeger-en-kommunikationsmedarbejder/",
+   "img": "https://flidhavne.dk/wp-content/uploads/2026/05/PR-billede-rotated.jpg",
+   "cat": "Foreninger"
   },
   {
    "key": "hallberg-rassy-44-mk-ii-se-50-minutters-film-fra-den-svenske-skaergaard",
@@ -1144,8 +1154,8 @@
    "date": "2026-12-09",
    "title": "Nyt gebyr på 30.000 kroner kan ramme små lystbådehavne hårdt",
    "url": "https://minbaad.dk/nyhed/archive/2026/09/december/article/nyt-gebyr-paa-30000-kroner-kan-ramme-smaa-lystbaadehavne-haardt/",
-   "cat": "Regler & takster",
-   "img": "https://minbaad.dk/fileadmin/_processed_/1/1/csm_IMG20260114155923_38d9093b9d.jpg"
+   "img": "https://minbaad.dk/fileadmin/_processed_/1/1/csm_IMG20260114155923_38d9093b9d.jpg",
+   "cat": "Regler & takster"
   },
   {
    "key": "superyacht-markedet-koeler-af-koeberne-faar-mere-at-forhandle-om-i-duesseldorf",
@@ -1685,15 +1695,6 @@
    "tjek": "2026-12-08"
   },
   {
-   "key": "hent-praesentationerne-fra-efteraarsseminar-og-workshops-2026",
-   "source": "FLID Havne",
-   "date": "2026-11-30",
-   "title": "Hent præsentationerne fra Efterårsseminar og workshops 24. og 25. nov. 2026",
-   "url": "https://flidhavne.dk/hent-praesentationerne-fra-efteraarsseminar-og-workshops-2026/",
-   "img": "https://flidhavne.dk/wp-content/uploads/2026/11/Workshop-AI-Foto-Merete-Ettrup.jpg",
-   "cat": "Havneliv"
-  },
-  {
    "key": "dansksejlunion.dk/nyheder/2026/aarets-havn-2026-er-fundet",
    "source": "Dansk Sejlunion",
    "date": "2026-11-30",
@@ -1701,6 +1702,15 @@
    "url": "https://dansksejlunion.dk/nyheder/2026/aarets-havn-2026-er-fundet",
    "img": "https://dansksejlunion.dk/media/actf2q0d/a-rets-havn.jpg?width=1200&height=630",
    "cat": "Jubilæum / priser"
+  },
+  {
+   "key": "hent-praesentationerne-fra-efteraarsseminar-og-workshops-2026",
+   "source": "FLID Havne",
+   "date": "2026-11-30",
+   "title": "Hent præsentationerne fra Efterårsseminar og workshops 24. og 25. nov. 2026",
+   "url": "https://flidhavne.dk/hent-praesentationerne-fra-efteraarsseminar-og-workshops-2026/",
+   "img": "https://flidhavne.dk/wp-content/uploads/2026/11/Workshop-AI-Foto-Merete-Ettrup.jpg",
+   "cat": "Havneliv"
   },
   {
    "key": "christensen-bagger-og-schmidt-tog-7-plads-ved-vm-i-drage-i-hongkong",
@@ -1994,8 +2004,8 @@
    "date": "2026-11-25",
    "title": "FLID-havne: Kommunerne skal investere i lystbådehavnene",
    "url": "https://minbaad.dk/nyhed/archive/2026/25/november/article/flid-havne-kommunerne-skal-investere-i-lystbaadehavnene/",
-   "cat": "Foreninger",
-   "img": "https://minbaad.dk/fileadmin/_processed_/f/5/csm_rungsted_feb_25__95720_10164158446715000_5336690795811058004_n_42adb7bdb6.jpg"
+   "img": "https://minbaad.dk/fileadmin/_processed_/f/5/csm_rungsted_feb_25__95720_10164158446715000_5336690795811058004_n_42adb7bdb6.jpg",
+   "cat": "Foreninger"
   },
   {
    "key": "svensk-solosejler-mister-masten-bygger-noedrig-med-tre-spilerstager-og-kan-have-3500-soemil-til-australien",
@@ -2053,8 +2063,8 @@
    "date": "2026-11-24",
    "title": "Øer Maritime Havn vinder Årets Havn 2026 på venlighed",
    "url": "https://minbaad.dk/nyhed/archive/2026/24/november/article/oeer-maritime-havn-vinder-paa-venlighed-og-kaares-til-aarets-havn-2026/",
-   "cat": "Jubilæum / priser",
-   "img": "https://minbaad.dk/fileadmin/_processed_/8/d/csm_aaDSC09935_3ddd4fe449.jpg"
+   "img": "https://minbaad.dk/fileadmin/_processed_/8/d/csm_aaDSC09935_3ddd4fe449.jpg",
+   "cat": "Jubilæum / priser"
   },
   {
    "key": "shipman-28-bygget-om-til-langtursbaad-for-12000-kroner",
@@ -2076,21 +2086,21 @@
    "sum": "Sirena Yachts præsenterede deres 36 meter lange Sirena 118 på Cannes Yachting Festival. Rundvisning viste imponerende interiør med karbad, jacuzzi og madelevator."
   },
   {
-   "key": "dansketursejlere-aarets-havn-2026-er-fundet",
-   "source": "Danske Tursejlere",
-   "date": "2026-11-24",
-   "title": "Årets Havn 2026 er fundet!",
-   "url": "https://dansketursejlere.dk/aarets-havn-2026-er-fundet/",
-   "img": "https://dansketursejlere.dk/wp-content/uploads/2026/11/DSC09939-2x1-1-1024x512.jpg",
-   "cat": "Jubilæum / priser"
-  },
-  {
    "key": "baadmagasinet-34583",
    "source": "Bådmagasinet",
    "date": "2026-11-24",
    "title": "Årets Havn - samt 'Skulderklap' er kåret",
    "url": "https://www.baadmagasinet.dk/nyheder/tema/havne/34583-arets-havn-samt-skulderklap-er-karet",
    "img": "https://www.baadmagasinet.dk/images/-----nov26/flid.jpg",
+   "cat": "Jubilæum / priser"
+  },
+  {
+   "key": "dansketursejlere-aarets-havn-2026-er-fundet",
+   "source": "Danske Tursejlere",
+   "date": "2026-11-24",
+   "title": "Årets Havn 2026 er fundet!",
+   "url": "https://dansketursejlere.dk/aarets-havn-2026-er-fundet/",
+   "img": "https://dansketursejlere.dk/wp-content/uploads/2026/11/DSC09939-2x1-1-1024x512.jpg",
    "cat": "Jubilæum / priser"
   },
   {
@@ -2366,15 +2376,6 @@
    "cat": "Udstyr & både"
   },
   {
-   "key": "dansketursejlere-der-har-vaeret-gang-i-den-hos-danske-tursejlere",
-   "source": "Danske Tursejlere",
-   "date": "2026-11-18",
-   "title": "Der har været gang i den hos Danske Tursejlere",
-   "url": "https://dansketursejlere.dk/der-har-vaeret-gang-i-den-hos-danske-tursejlere/",
-   "img": "https://dansketursejlere.dk/wp-content/uploads/2026/11/20261112_154121-scaled-e1795010004592-1024x510.jpg",
-   "cat": "Foreninger"
-  },
-  {
    "key": "dansksejlunion.dk/nyheder/2026/windsurfing-til-de-yngste",
    "source": "Dansk Sejlunion",
    "date": "2026-11-18",
@@ -2390,6 +2391,15 @@
    "title": "Dansk Sejlunion: World Sailing mangler retning i afgørende spørgsmål om sejlsportens OL-fremtid",
    "url": "https://dansksejlunion.dk/nyheder/2026/dansk-sejlunion-world-sailing-mangler-retning-i-afgoerende-spoergsmaal-om-sejlsportens-ol-fremtid",
    "img": "https://dansksejlunion.dk/media/osrnivmn/image000000.jpeg?width=1200&height=630",
+   "cat": "Foreninger"
+  },
+  {
+   "key": "dansketursejlere-der-har-vaeret-gang-i-den-hos-danske-tursejlere",
+   "source": "Danske Tursejlere",
+   "date": "2026-11-18",
+   "title": "Der har været gang i den hos Danske Tursejlere",
+   "url": "https://dansketursejlere.dk/der-har-vaeret-gang-i-den-hos-danske-tursejlere/",
+   "img": "https://dansketursejlere.dk/wp-content/uploads/2026/11/20261112_154121-scaled-e1795010004592-1024x510.jpg",
    "cat": "Foreninger"
   },
   {
@@ -2409,16 +2419,6 @@
    "title": "Nu kan riggens belastning aflæses direkte på kortplotteren med Smart Rig Manager",
    "url": "https://minbaad.dk/nyhed/archive/2026/18/november/article/nu-kan-riggens-belastning-aflaeses-direkte-paa-kortplotteren-med-smart-rig-manager/",
    "img": "https://minbaad.dk/fileadmin/_processed_/b/8/csm_sm_qLaJtjHy7zjgBl8c7Rao_d5085b0c17.jpg",
-   "cat": "Udstyr & både",
-   "tjek": "2026-11-30"
-  },
-  {
-   "key": "hankoe70-jakke-fra-elvstroem-sailwear-til-skiftende-vejr-ved-kysten",
-   "source": "Minbåd.dk",
-   "date": "2026-11-18",
-   "title": "Hankø70-jakke fra Elvstrøm Sailwear til skiftende vejr ved kysten",
-   "url": "https://minbaad.dk/nyhed/archive/2026/18/november/article/hankoe70-jakke-fra-elvstroem-sailwear-til-skiftende-vejr-ved-kysten/",
-   "img": "https://minbaad.dk/fileadmin/_processed_/a/5/csm_DSC01222_ff02b9b7ae.jpg",
    "cat": "Udstyr & både",
    "tjek": "2026-11-30"
   },
@@ -2762,6 +2762,15 @@
    "tjek": "2026-11-24"
   },
   {
+   "key": "sejler-fik-ridser-i-sin-salona-37-paa-femoe-hvem-skal-betale",
+   "source": "Minbåd.dk",
+   "date": "2026-11-11",
+   "title": "Sejler fik ridser i sin Salona 37 på Femø: Hvem skal betale?",
+   "url": "https://minbaad.dk/nyhed/archive/2026/11/november/article/sejler-fik-ridser-i-sin-salona-37-paa-femoe-hvem-skal-betale/",
+   "img": "https://minbaad.dk/fileadmin/_processed_/4/2/csm_Roedt_markeret_havnekaedebeslag_ved_vandet_31043e6a15.png",
+   "cat": "Havneliv"
+  },
+  {
    "key": "ny-beneteau-swift-trawler-43-med-640-hk-stor-flybridge-og-plads-til-lange-togter",
    "source": "Motorbådsnyt",
    "date": "2026-11-11",
@@ -2787,15 +2796,6 @@
    "url": "https://dansketursejlere.dk/dan-cort-joergensen-er-aarets-instruktoer-2026/",
    "img": "https://dansketursejlere.dk/wp-content/uploads/2026/11/Aarets-instruktoerer-1-e1794384683958-1024x512.jpg",
    "cat": "Jubilæum / priser"
-  },
-  {
-   "key": "sejler-fik-ridser-i-sin-salona-37-paa-femoe-hvem-skal-betale",
-   "source": "Minbåd.dk",
-   "date": "2026-11-11",
-   "title": "Sejler fik ridser i sin Salona 37 på Femø: Hvem skal betale?",
-   "url": "https://minbaad.dk/nyhed/archive/2026/11/november/article/sejler-fik-ridser-i-sin-salona-37-paa-femoe-hvem-skal-betale/",
-   "img": "https://minbaad.dk/fileadmin/_processed_/4/2/csm_Roedt_markeret_havnekaedebeslag_ved_vandet_31043e6a15.png",
-   "cat": "Havneliv"
   },
   {
    "key": "horeau-vinder-route-du-rhum-i-imoca-60-og-barberer-over-to-doegn-af-rekorden",
